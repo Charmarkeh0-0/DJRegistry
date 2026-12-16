@@ -1,0 +1,42 @@
+[
+  {
+    "id": "registrar-1",
+    "name": "Registrar Example 1",
+    "country": "DJ",
+    "website": "https://registrar-1.example.com",
+    "email": "contact@registrar-1.example.com",
+    "phone": "+253 21 00 00 01",
+    "services": ["hosting", "email", "dnssec"],
+    "languages": ["fr", "ar"]
+  },
+  {
+    "id": "registrar-2",
+    "name": "Registrar Example 2",
+    "country": "DJ",
+    "website": "https://registrar-2.example.com",
+    "email": "contact@registrar-2.example.com",
+    "phone": "+253 21 00 00 02",
+    "services": ["hosting", "ssl"],
+    "languages": ["fr", "so"]
+  },
+  {
+    "id": "registrar-3",
+    "name": "Registrar Example 3",
+    "country": "FR",
+    "website": "https://registrar-3.example.com",
+    "email": "contact@registrar-3.example.com",
+    "phone": "+33 1 00 00 00 03",
+    "services": ["hosting", "email", "ssl", "dnssec"],
+    "languages": ["fr", "en"]
+  },
+  {
+    "id": "registrar-4",
+    "name": "Registrar Example 4",
+    "country": "KE",
+    "website": "https://registrar-4.example.com",
+    "email": "contact@registrar-4.example.com",
+    "phone": "+254 20 000 0004",
+    "services": ["email", "ssl"],
+    "languages": ["en"]
+  }
+]

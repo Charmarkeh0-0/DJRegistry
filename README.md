@@ -2,7 +2,51 @@
 
 Public website of the .dj registry (Djibouti Telecom). See the project plan: [English](PLAN.en.md) · [Français](PLAN.fr.md).
 
-> The application is not set up yet. Setup instructions will be added with the app skeleton (epic E-08).
+## Getting started
+
+Requirements: **Node.js 24** (see `.nvmrc`) and npm.
+
+```bash
+npm install        # first time only
+npm run dev        # http://localhost:3000 → redirects to /fr
+```
+
+| Command | What it does |
+|---|---|
+| `npm run lint` | Check code style (ESLint) |
+| `npm run typecheck` | Check TypeScript types |
+| `npm test` | Run unit tests (Vitest) |
+| `npm run build` | Build the production site |
+
+### Try it
+
+The registry is simulated (`REGISTRY_PROVIDER=mock`, see [`.env.example`](.env.example)). Test names:
+
+| Name | Result |
+|---|---|
+| `example.dj`, `example.com.dj` | Registered (organisation, shown in WHOIS) |
+| `boutique.dj` | Registered (private individual, name hidden in WHOIS) |
+| `nic.dj`, `whois.dj` | Reserved |
+| anything else | Available |
+
+## Editing content
+
+All texts are **placeholders** for now (`placeholder: true` in each file shows a banner on the page).
+
+- Pages: `content/fr/pages/…` and `content/en/pages/…` — the file path is the URL (`policies/naming-charter.md` → `/fr/policies/naming-charter`). Add a new file to create a new page.
+- News: `content/{fr,en}/news/<slug>.md`.
+- Registrars: `content/data/registrars.json`.
+- Interface texts (menus, buttons): `src/i18n/dictionaries/{fr,en}.json`.
+
+Every file must exist in **both** languages with the same name — `npm test` fails otherwise.
+
+The same checks run on every pull request (see [`.github/workflows/ci.yml`](.github/workflows/ci.yml)). Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening one.
+
+## Documentation
+
+- Decisions: [`docs/adr/`](docs/adr/)
+- Design (brand, user stories, wireframes): [`docs/design/`](docs/design/)
+- Operations: [`docs/runbooks/`](docs/runbooks/)
 
 ## Project structure
 

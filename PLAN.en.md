@@ -93,7 +93,7 @@ To be re-checked in Phase 0.
 | Language | **TypeScript** | One typed language for the whole project |
 | Framework | **Next.js** (App Router) | Pre-rendered pages (fast, SEO), small server part for search/WHOIS, built-in i18n routing (`/fr`, `/en`) |
 | Content | **Markdown + JSON/YAML** in `content/` | Versioned and reviewed like code |
-| Styling | **Tailwind CSS** + internal components | Consistent Djibouti Telecom branding |
+| Styling | **Tailwind CSS** + internal components | Consistent NIC Djibouti branding ([brand guide](docs/design/brand.md)) |
 | Tests | **Vitest**, **Playwright**, **axe** | Unit, end-to-end, accessibility |
 | Deployment | **Deploy script** (build, copy, restart) + **Nginx** (TLS, rate limiting) | Simple, no extra tooling on the server |
 | CI | **GitHub Actions** | Lint, typecheck, tests, build on every pull request |
@@ -140,7 +140,7 @@ Each workstream (WS) has one owner.
 | ID | Workstream | Owner | Deliverables |
 |---|---|---|---|
 | WS1 | DevOps | _TBD_ | Repo, CI, deploy script, server setup (Nginx, TLS), monitoring |
-| WS2 | Design & UX | _TBD_ | Wireframes, mockups, DT branding, components, accessibility |
+| WS2 | Design & UX | _TBD_ | Wireframes, mockups, NIC Djibouti branding, components, accessibility |
 | WS3 | Front-end & i18n | _TBD_ | Pages, FR/EN, SEO |
 | WS4 | Content structure | _TBD_ | `content/` format, validation, FR/EN completeness check, contribution guide |
 | WS5 | Registry services | _TBD_ | Adapter, mock, search & WHOIS, anti-abuse, CoCCA integration |
@@ -163,13 +163,31 @@ WS6 should be owned outside the dev team (communication/legal) and start in Phas
 
 No dates. Sizes: **S** ≈ weeks, **M** ≈ 1–2 months, **L** ≈ 2+ months.
 
-**Phase 0 — Setup (S)**
-Repo, templates, CI on an empty app; initial ADRs; DT brand guidelines; wireframes; infrastructure and site domain requested from DT IT; content inventory started with legal.
+> **Current status (2026-12-16): Phase 1 in progress — the site runs locally with placeholder content.** Phase 0 only waits for the first GitHub CI run and the benchmark check. Epic-level detail in the Status column of §8.
+
+**Phase 0 — Setup (S)** — 🟡 in progress
+Repo, templates, CI on an empty app; initial ADRs; NIC Djibouti brand guide; wireframes; infrastructure requested from DT IT; content inventory started with legal.
 *Done when:* CI runs, wireframes approved, infra requested, content owners named.
 
-**Phase 1 — MVP (L)**
+*Progress:*
+- ✅ Repo, conventions, templates ([CONTRIBUTING.md](CONTRIBUTING.md)), CODEOWNERS (placeholder owners to replace).
+- ✅ ADRs 0001–0005 ([docs/adr/](docs/adr/)).
+- ✅ CI workflow; lint, typecheck, tests and build pass locally. First GitHub run on the next push; branch protection still to configure.
+- ✅ Wireframes approved ([docs/design/wireframes.md](docs/design/wireframes.md)).
+- 🟡 Brand guide, user stories and benchmark drafted ([docs/design/](docs/design/)). Benchmark to verify on the live sites; SVG logo versions needed.
+- ✅ Server ready at Djibouti Telecom (deployment comes later, in Phase 2).
+- ⏸ Content owners, legal contact and content inventory: postponed until the first version of the site works. Until then, all texts are **placeholders**.
+
+**Phase 1 — MVP (L)** — 🟡 in progress
 Next.js skeleton with FR/EN; design system; `content/` structure; registry adapter + mock; availability search; WHOIS/RDAP with rate limiting & captcha; registrar directory; policies, FAQ, news, about, contact, legal pages.
 *Done when:* all pages exist in FR and EN and run locally, search and WHOIS work against the mock, tests pass.
+
+*Progress:*
+- ✅ Every page of the site map (§4) exists in FR and EN with **placeholder** content, except Statistics (Phase 3).
+- ✅ Domain search and WHOIS work against the mock registry (try `example.dj`, `boutique.dj`, `nic.dj`), also as JSON at `/api/search` and `/api/whois`.
+- ✅ Content in `content/` is checked by tests: same files in FR and EN, valid frontmatter, valid registrar list.
+- ✅ 43 unit tests; lint, typecheck and build pass.
+- ⬜ Still to do: captcha and rate limiting (E-14), RSS feed (E-17), contact form (E-18), self-hosted fonts and SVG logo (E-10), end-to-end and accessibility tests (E-20).
 
 **Phase 2 — Go-live (M)**
 Security, accessibility (WCAG 2.1 AA), performance and SEO audits; deploy script and server setup, monitoring, runbooks; DNSSEC/technical pages; content validated by legal; contribution guide.
@@ -186,42 +204,42 @@ Registrar extranet, newsletter, Arabic version, public API docs, open data stati
 
 ## 8. Epics
 
-Each epic becomes a GitHub milestone or parent issue. IDs are never reused.
+Each epic becomes a GitHub milestone or parent issue. IDs are never reused. Status: ✅ done · 🟡 in progress · ⬜ to do.
 
-| ID | Epic | WS | Phase |
-|---|---|---|---|
-| E-01 | Repo, conventions, templates, CODEOWNERS | WS1 | 0 |
-| E-02 | Initial ADRs | WS1 | 0 |
-| E-03 | CI pipeline | WS1 | 0 |
-| E-04 | Benchmark & user stories | WS2 | 0 |
-| E-05 | Wireframes & mockups | WS2 | 0 |
-| E-06 | Infrastructure request (DT IT) | WS1 | 0 |
-| E-07 | Content inventory | WS6 | 0 |
-| E-08 | App skeleton (Next.js) | WS1, WS3 | 1 |
-| E-09 | FR/EN internationalisation | WS3 | 1 |
-| E-10 | Design system & layout | WS2, WS3 | 1 |
-| E-11 | Content structure & validation | WS4 | 1 |
-| E-12 | Registry adapter, mock, domain validation | WS5 | 1 |
-| E-13 | Availability search | WS5, WS3 | 1 |
-| E-14 | WHOIS/RDAP lookup + anti-abuse | WS5, WS3 | 1 |
-| E-15 | Registrar directory & accreditation | WS3, WS6 | 1 |
-| E-16 | Policies, FAQ, documentation | WS3, WS6 | 1 |
-| E-17 | News & RSS | WS3 | 1 |
-| E-18 | About, contact, legal pages | WS3, WS6 | 1 |
-| E-19 | Deploy script & server setup | WS1 | 2 |
-| E-20 | E2E & accessibility tests | WS7 | 1 |
-| E-21 | Security audit | WS7 | 2 |
-| E-22 | Performance & SEO | WS3, WS7 | 2 |
-| E-23 | Production, monitoring, runbooks | WS1 | 2 |
-| E-24 | Contribution guide | WS4, WS6 | 2 |
-| E-25 | Content & translation validation | WS6 | 2 |
-| E-26 | Go-live | all | 2 |
-| E-27 | CoccaProvider & contract tests | WS5 | 3 |
-| E-28 | Caching & outage handling | WS5 | 3 |
-| E-29 | Statistics page | WS5, WS3 | 3 |
-| E-30 | Phase 4 prioritisation | all | 4 |
+| ID | Epic | WS | Phase | Status |
+|---|---|---|---|---|
+| E-01 | Repo, conventions, templates, CODEOWNERS | WS1 | 0 | ✅ |
+| E-02 | Initial ADRs | WS1 | 0 | ✅ |
+| E-03 | CI pipeline | WS1 | 0 | ✅ |
+| E-04 | Benchmark & user stories | WS2 | 0 | 🟡 |
+| E-05 | Wireframes & mockups | WS2 | 0 | ✅ |
+| E-06 | Infrastructure request (DT IT) | WS1 | 0 | ✅ |
+| E-07 | Content inventory | WS6 | 0 | ⬜ (after the first version) |
+| E-08 | App skeleton (Next.js) | WS1, WS3 | 1 | ✅ |
+| E-09 | FR/EN internationalisation | WS3 | 1 | ✅ |
+| E-10 | Design system & layout | WS2, WS3 | 1 | 🟡 |
+| E-11 | Content structure & validation | WS4 | 1 | ✅ |
+| E-12 | Registry adapter, mock, domain validation | WS5 | 1 | ✅ |
+| E-13 | Availability search | WS5, WS3 | 1 | ✅ |
+| E-14 | WHOIS/RDAP lookup + anti-abuse | WS5, WS3 | 1 | 🟡 |
+| E-15 | Registrar directory & accreditation | WS3, WS6 | 1 | ✅ |
+| E-16 | Policies, FAQ, documentation | WS3, WS6 | 1 | ✅ |
+| E-17 | News & RSS | WS3 | 1 | 🟡 |
+| E-18 | About, contact, legal pages | WS3, WS6 | 1 | 🟡 |
+| E-19 | Deploy script & server setup | WS1 | 2 | ⬜ |
+| E-20 | E2E & accessibility tests | WS7 | 1 | ⬜ |
+| E-21 | Security audit | WS7 | 2 | ⬜ |
+| E-22 | Performance & SEO | WS3, WS7 | 2 | ⬜ |
+| E-23 | Production, monitoring, runbooks | WS1 | 2 | ⬜ |
+| E-24 | Contribution guide | WS4, WS6 | 2 | ⬜ |
+| E-25 | Content & translation validation | WS6 | 2 | ⬜ |
+| E-26 | Go-live | all | 2 | ⬜ |
+| E-27 | CoccaProvider & contract tests | WS5 | 3 | ⬜ |
+| E-28 | Caching & outage handling | WS5 | 3 | ⬜ |
+| E-29 | Statistics page | WS5, WS3 | 3 | ⬜ |
+| E-30 | Phase 4 prioritisation | all | 4 | ⬜ |
 
-**Labels:** `ws:1`…`ws:7`, `phase:0`…`phase:4`, `type:feature|bug|chore|docs|adr`, `priority:high|medium|low`, `blocked`.
+**Labels:** `ws:1`…`ws:7`, `phase:0`…`phase:4`, `type:feature|bug|chore|docs|adr|content`, `priority:high|medium|low`, `blocked`.
 
 ---
 
@@ -262,7 +280,7 @@ Each epic becomes a GitHub milestone or parent issue. IDs are never reused.
 
 **To decide in Phase 0:**
 
-1. Site domain (`nic.dj`, `registry.dj`…)?
+1. ~~Site domain?~~ Decided: **`nic.dj`**, under the **NIC Djibouti** brand.
 2. Which second-level zones exist and who can register them?
 3. Are prices published, or set only by registrars?
 4. What do search/WHOIS show in production before CoCCA: mock, "coming soon", or a link to registrars?

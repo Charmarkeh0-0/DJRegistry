@@ -1,0 +1,180 @@
+{
+  "site": {
+    "name": "NIC Djibouti",
+    "tagline": "The official registry for .dj domain names"
+  },
+  "nav": {
+    "getDomain": "Get a .dj",
+    "registrars": "Registrars",
+    "policies": "Policies",
+    "resources": "Resources",
+    "news": "News",
+    "about": "About",
+    "whois": "WHOIS",
+    "menu": "Menu",
+    "skipToContent": "Skip to content",
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "switchLanguage": "Français",
+    "switchLanguageLabel": "Lire cette page en français"
+  },
+  "footer": {
+    "domainTitle": "The .dj domain",
+    "howItWorks": "How it works",
+    "policies": "Policies",
+    "registrarsTitle": "Registrars",
+    "directory": "Directory",
+    "becomeRegistrar": "Become a registrar",
+    "helpTitle": "Help",
+    "faq": "FAQ",
+    "documentation": "Documentation",
+    "contact": "Contact",
+    "legalNotice": "Legal notice",
+    "privacy": "Privacy",
+    "accessibility": "Accessibility",
+    "operatedBy": "A Djibouti Telecom service"
+  },
+  "home": {
+    "heroTitle": "Your name on the Djiboutian internet",
+    "heroSubtitle": "Find your .dj domain name",
+    "whoisHint": "Already registered? Look it up in the WHOIS",
+    "cards": {
+      "getDomain": {
+        "title": "Get a .dj",
+        "text": "The simple steps to register your name.",
+        "link": "Learn more"
+      },
+      "registrars": {
+        "title": "Find a registrar",
+        "text": "The list of accredited registrars.",
+        "link": "See the list"
+      },
+      "policies": {
+        "title": "Rules and policies",
+        "text": "Naming charter, disputes, data protection.",
+        "link": "Read"
+      }
+    },
+    "whyTitle": "Why .dj?",
+    "why": {
+      "identity": {
+        "title": "A local identity",
+        "text": "Show your connection to Djibouti. (Placeholder text)"
+      },
+      "trust": {
+        "title": "Trust",
+        "text": "A name managed by the country's official registry. (Placeholder text)"
+      },
+      "official": {
+        "title": "Clear rules",
+        "text": "A public charter and a dispute procedure. (Placeholder text)"
+      }
+    },
+    "latestNews": "Latest news",
+    "allNews": "All news",
+    "registrarCtaTitle": "Are you a company?",
+    "registrarCtaText": "Become an accredited registrar and sell .dj names.",
+    "registrarCtaButton": "Learn more"
+  },
+  "search": {
+    "title": "Search for a domain name",
+    "intro": "Check whether the name you want is available.",
+    "inputLabel": "Domain name",
+    "placeholder": "your-name",
+    "zoneLabel": "Extension",
+    "button": "Search",
+    "available": "{domain} is available",
+    "availableText": "Register it with an accredited registrar:",
+    "chooseRegistrar": "Choose a registrar",
+    "registered": "{domain} is already registered",
+    "seeWhois": "See WHOIS details",
+    "disputesText": "Think it infringes your rights?",
+    "disputesLink": "Dispute resolution",
+    "reserved": "{domain} is a reserved name",
+    "reservedText": "This name cannot be registered.",
+    "reservedLink": "See the rules on reserved names",
+    "otherOptions": "Other extensions",
+    "statusAvailable": "available",
+    "statusRegistered": "registered",
+    "statusReserved": "reserved",
+    "priceNote": "The registry does not sell names directly: prices are set by registrars.",
+    "invalidTitle": "This name is not valid",
+    "rules": "Allowed: letters a–z, digits, hyphens (not at the start or end), 2 to 63 characters.",
+    "errors": {
+      "empty": "Enter a domain name.",
+      "tooShort": "The name is too short (2 characters minimum).",
+      "tooLong": "The name is too long (63 characters maximum).",
+      "invalidCharacters": "The name contains characters that are not allowed.",
+      "hyphenPosition": "The name cannot start or end with a hyphen.",
+      "notDj": "This is not a .dj name.",
+      "idnNotSupported": "Names with accents or special characters are not supported yet."
+    }
+  },
+  "whois": {
+    "title": "WHOIS lookup",
+    "intro": "Look up public information about a registered .dj domain name.",
+    "inputLabel": "Domain name",
+    "placeholder": "example.dj",
+    "button": "Look up",
+    "notRegistered": "{domain} is not registered.",
+    "checkAvailability": "Check availability",
+    "fields": {
+      "status": "Status",
+      "registeredOn": "Registered on",
+      "expiresOn": "Expires on",
+      "updatedOn": "Updated on",
+      "registrar": "Registrar",
+      "holder": "Holder",
+      "nameservers": "Name servers",
+      "dnssec": "DNSSEC"
+    },
+    "hiddenIndividual": "Hidden — private individual",
+    "signed": "Signed",
+    "unsigned": "Not signed",
+    "privacyNote": "Personal data of private individuals is hidden under our data protection policy.",
+    "contactHolder": "To contact the holder, go through their registrar.",
+    "rawData": "Show raw data"
+  },
+  "registrars": {
+    "title": "Accredited registrars",
+    "intro": "These companies are authorised to sell .dj domain names. Placeholder list.",
+    "filterCountry": "Country",
+    "allCountries": "All countries",
+    "searchLabel": "Search",
+    "filterButton": "Filter",
+    "count": "{count} registrar(s)",
+    "website": "Website",
+    "languagesLabel": "Languages:",
+    "services": {
+      "hosting": "Hosting",
+      "email": "Email",
+      "ssl": "SSL certificates",
+      "dnssec": "DNSSEC"
+    },
+    "noResults": "No registrar matches your search.",
+    "orderNote": "Listed alphabetically. The registry does not recommend any registrar.",
+    "becomeTitle": "Want to become a registrar?",
+    "becomeButton": "See the accreditation process"
+  },
+  "news": {
+    "title": "News",
+    "intro": "News from the .dj registry.",
+    "back": "Back to news",
+    "categories": {
+      "registry": "Registry",
+      "registrars": "Registrars",
+      "events": "Events"
+    },
+    "empty": "No news yet."
+  },
+  "content": {
+    "updated": "Last updated: {date}",
+    "inThisSection": "In this section",
+    "placeholderNotice": "Placeholder text: this content will be written by the content team before launch.",
+    "sections": {
+      "policies": "Policies",
+      "resources": "Resources",
+      "registrars": "Registrars"
+    }
+  }
+}

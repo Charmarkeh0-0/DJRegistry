@@ -1,0 +1,36 @@
+# Each line maps paths to the owner(s) who must review changes.
+# Replace the @OWNER-WSx placeholders with GitHub usernames once workstream owners are assigned.
+# Later lines take precedence over earlier ones.
+
+*                       @OWNER-WS1
+
+# WS1 — DevOps
+/.github/               @OWNER-WS1
+/scripts/               @OWNER-WS1
+/nginx/                 @OWNER-WS1
+/docs/runbooks/         @OWNER-WS1
+/docs/adr/              @OWNER-WS1
+
+# WS2 — Design & UX
+/docs/design/           @OWNER-WS2
+/src/components/        @OWNER-WS2 @OWNER-WS3
+/src/app/globals.css    @OWNER-WS2
+
+# WS3 — Front-end & i18n
+/src/app/               @OWNER-WS3
+/src/i18n/              @OWNER-WS3
+
+# WS4 / WS6 — Content structure, content & legal
+/content/               @OWNER-WS4 @OWNER-WS6
+
+# WS5 — Registry services
+/src/lib/registry/      @OWNER-WS5
+/src/lib/domain/        @OWNER-WS5
+/src/app/api/           @OWNER-WS5
+
+# WS7 — Security & quality
+/tests/                 @OWNER-WS7
+
+# Project plans
+/PLAN.en.md             @OWNER-WS1
+/PLAN.fr.md             @OWNER-WS1

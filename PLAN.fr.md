@@ -93,7 +93,7 @@ Il doit être **bilingue (FR/EN)**, accessible, rapide, sécurisé et maintenabl
 | Langage | **TypeScript** | Un seul langage typé pour tout le projet |
 | Framework | **Next.js** (App Router) | Pages pré-générées (rapide, SEO), petite partie serveur pour recherche/WHOIS, routage i18n intégré (`/fr`, `/en`) |
 | Contenu | **Markdown + JSON/YAML** dans `content/` | Versionné et relu comme le code |
-| Styles | **Tailwind CSS** + composants internes | Charte Djibouti Telecom appliquée de façon cohérente |
+| Styles | **Tailwind CSS** + composants internes | Charte NIC Djibouti appliquée de façon cohérente ([guide de marque](docs/design/brand.md)) |
 | Tests | **Vitest**, **Playwright**, **axe** | Unitaires, bout en bout, accessibilité |
 | Déploiement | **Script de déploiement** (build, copie, redémarrage) + **Nginx** (TLS, limitation de débit) | Simple, aucun outil supplémentaire sur le serveur |
 | CI | **GitHub Actions** | Lint, types, tests, build à chaque pull request |
@@ -140,7 +140,7 @@ Chaque chantier (WS) a un responsable.
 | ID | Chantier | Responsable | Livrables |
 |---|---|---|---|
 | WS1 | DevOps | _À définir_ | Dépôt, CI, script de déploiement, configuration du serveur (Nginx, TLS), supervision |
-| WS2 | Design & UX | _À définir_ | Wireframes, maquettes, charte DT, composants, accessibilité |
+| WS2 | Design & UX | _À définir_ | Wireframes, maquettes, charte NIC Djibouti, composants, accessibilité |
 | WS3 | Front-end & i18n | _À définir_ | Pages, FR/EN, SEO |
 | WS4 | Structure du contenu | _À définir_ | Format de `content/`, validation, contrôle de complétude FR/EN, guide de contribution |
 | WS5 | Services registre | _À définir_ | Adaptateur, mock, recherche & WHOIS, anti-abus, intégration CoCCA |
@@ -163,13 +163,31 @@ Le WS6 doit être porté hors de l'équipe de développement (communication/juri
 
 Pas de dates. Tailles : **S** ≈ quelques semaines, **M** ≈ 1 à 2 mois, **L** ≈ plus de 2 mois.
 
-**Phase 0 — Mise en place (S)**
-Dépôt, modèles, CI sur une application vide ; premiers ADR ; charte graphique DT ; wireframes ; infrastructure et domaine du site demandés à la DSI ; inventaire du contenu lancé avec le juridique.
+> **État actuel (2026-12-16) : Phase 1 en cours — le site fonctionne en local avec des textes provisoires.** La Phase 0 n'attend plus que la première exécution de la CI sur GitHub et la vérification de l'analyse comparative. Détail par épopée dans la colonne Statut du §8.
+
+**Phase 0 — Mise en place (S)** — 🟡 en cours
+Dépôt, modèles, CI sur une application vide ; premiers ADR ; guide de marque NIC Djibouti ; wireframes ; infrastructure demandée à la DSI ; inventaire du contenu lancé avec le juridique.
 *Terminée quand :* la CI tourne, les wireframes sont validés, l'infra est demandée, les responsables du contenu sont nommés.
 
-**Phase 1 — MVP (L)**
+*Avancement :*
+- ✅ Dépôt, conventions, modèles ([CONTRIBUTING.md](CONTRIBUTING.md)), CODEOWNERS (responsables fictifs à remplacer).
+- ✅ ADR 0001 à 0005 ([docs/adr/](docs/adr/)).
+- ✅ Workflow CI ; lint, types, tests et build passent en local. Première exécution sur GitHub au prochain push ; protection de branche encore à configurer.
+- ✅ Wireframes validés ([docs/design/wireframes.md](docs/design/wireframes.md)).
+- 🟡 Guide de marque, user stories et analyse comparative rédigés ([docs/design/](docs/design/)). Analyse comparative à vérifier sur les sites ; versions SVG du logo nécessaires.
+- ✅ Serveur prêt chez Djibouti Telecom (le déploiement viendra plus tard, en Phase 2).
+- ⏸ Responsables du contenu, contact juridique et inventaire du contenu : reportés jusqu'à ce que la première version du site fonctionne. D'ici là, tous les textes sont des **textes provisoires**.
+
+**Phase 1 — MVP (L)** — 🟡 en cours
 Squelette Next.js FR/EN ; design system ; structure de `content/` ; adaptateur registre + mock ; recherche de disponibilité ; WHOIS/RDAP avec limitation de débit et captcha ; annuaire des registrars ; politiques, FAQ, actualités, à propos, contact, pages légales.
 *Terminée quand :* toutes les pages existent en FR et EN et fonctionnent en local, la recherche et le WHOIS fonctionnent avec le mock, les tests passent.
+
+*Avancement :*
+- ✅ Toutes les pages de l'arborescence (§4) existent en FR et EN avec des **textes provisoires**, sauf Statistiques (Phase 3).
+- ✅ La recherche de domaine et le WHOIS fonctionnent avec le registre simulé (essayez `example.dj`, `boutique.dj`, `nic.dj`), aussi en JSON via `/api/search` et `/api/whois`.
+- ✅ Le contenu de `content/` est vérifié par des tests : mêmes fichiers en FR et EN, en-têtes valides, liste des registrars valide.
+- ✅ 43 tests unitaires ; lint, types et build passent.
+- ⬜ Reste à faire : captcha et limitation de débit (E-14), flux RSS (E-17), formulaire de contact (E-18), polices auto-hébergées et logo SVG (E-10), tests bout en bout et d'accessibilité (E-20).
 
 **Phase 2 — Mise en ligne (M)**
 Audits sécurité, accessibilité (WCAG 2.1 AA), performance et SEO ; script de déploiement et configuration du serveur, supervision, runbooks ; pages DNSSEC/techniques ; contenu validé par le juridique ; guide de contribution.
@@ -186,42 +204,42 @@ Extranet registrars, lettre d'information, version arabe, documentation d'API pu
 
 ## 8. Épopées
 
-Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifiants ne sont jamais réutilisés.
+Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifiants ne sont jamais réutilisés. Statut : ✅ terminé · 🟡 en cours · ⬜ à faire.
 
-| ID | Épopée | WS | Phase |
-|---|---|---|---|
-| E-01 | Dépôt, conventions, modèles, CODEOWNERS | WS1 | 0 |
-| E-02 | Premiers ADR | WS1 | 0 |
-| E-03 | Pipeline CI | WS1 | 0 |
-| E-04 | Analyse comparative & user stories | WS2 | 0 |
-| E-05 | Wireframes & maquettes | WS2 | 0 |
-| E-06 | Demande d'infrastructure (DSI DT) | WS1 | 0 |
-| E-07 | Inventaire du contenu | WS6 | 0 |
-| E-08 | Squelette applicatif (Next.js) | WS1, WS3 | 1 |
-| E-09 | Internationalisation FR/EN | WS3 | 1 |
-| E-10 | Design system & mise en page | WS2, WS3 | 1 |
-| E-11 | Structure & validation du contenu | WS4 | 1 |
-| E-12 | Adaptateur registre, mock, validation des noms | WS5 | 1 |
-| E-13 | Recherche de disponibilité | WS5, WS3 | 1 |
-| E-14 | WHOIS/RDAP + anti-abus | WS5, WS3 | 1 |
-| E-15 | Annuaire des registrars & accréditation | WS3, WS6 | 1 |
-| E-16 | Politiques, FAQ, documentation | WS3, WS6 | 1 |
-| E-17 | Actualités & RSS | WS3 | 1 |
-| E-18 | À propos, contact, pages légales | WS3, WS6 | 1 |
-| E-19 | Script de déploiement & configuration du serveur | WS1 | 2 |
-| E-20 | Tests e2e & accessibilité | WS7 | 1 |
-| E-21 | Audit de sécurité | WS7 | 2 |
-| E-22 | Performance & SEO | WS3, WS7 | 2 |
-| E-23 | Production, supervision, runbooks | WS1 | 2 |
-| E-24 | Guide de contribution | WS4, WS6 | 2 |
-| E-25 | Validation du contenu & des traductions | WS6 | 2 |
-| E-26 | Mise en ligne | tous | 2 |
-| E-27 | CoccaProvider & tests de contrat | WS5 | 3 |
-| E-28 | Cache & gestion des pannes | WS5 | 3 |
-| E-29 | Page de statistiques | WS5, WS3 | 3 |
-| E-30 | Priorisation de la Phase 4 | tous | 4 |
+| ID | Épopée | WS | Phase | Statut |
+|---|---|---|---|---|
+| E-01 | Dépôt, conventions, modèles, CODEOWNERS | WS1 | 0 | ✅ |
+| E-02 | Premiers ADR | WS1 | 0 | ✅ |
+| E-03 | Pipeline CI | WS1 | 0 | ✅ |
+| E-04 | Analyse comparative & user stories | WS2 | 0 | 🟡 |
+| E-05 | Wireframes & maquettes | WS2 | 0 | ✅ |
+| E-06 | Demande d'infrastructure (DSI DT) | WS1 | 0 | ✅ |
+| E-07 | Inventaire du contenu | WS6 | 0 | ⬜ (après la première version) |
+| E-08 | Squelette applicatif (Next.js) | WS1, WS3 | 1 | ✅ |
+| E-09 | Internationalisation FR/EN | WS3 | 1 | ✅ |
+| E-10 | Design system & mise en page | WS2, WS3 | 1 | 🟡 |
+| E-11 | Structure & validation du contenu | WS4 | 1 | ✅ |
+| E-12 | Adaptateur registre, mock, validation des noms | WS5 | 1 | ✅ |
+| E-13 | Recherche de disponibilité | WS5, WS3 | 1 | ✅ |
+| E-14 | WHOIS/RDAP + anti-abus | WS5, WS3 | 1 | 🟡 |
+| E-15 | Annuaire des registrars & accréditation | WS3, WS6 | 1 | ✅ |
+| E-16 | Politiques, FAQ, documentation | WS3, WS6 | 1 | ✅ |
+| E-17 | Actualités & RSS | WS3 | 1 | 🟡 |
+| E-18 | À propos, contact, pages légales | WS3, WS6 | 1 | 🟡 |
+| E-19 | Script de déploiement & configuration du serveur | WS1 | 2 | ⬜ |
+| E-20 | Tests e2e & accessibilité | WS7 | 1 | ⬜ |
+| E-21 | Audit de sécurité | WS7 | 2 | ⬜ |
+| E-22 | Performance & SEO | WS3, WS7 | 2 | ⬜ |
+| E-23 | Production, supervision, runbooks | WS1 | 2 | ⬜ |
+| E-24 | Guide de contribution | WS4, WS6 | 2 | ⬜ |
+| E-25 | Validation du contenu & des traductions | WS6 | 2 | ⬜ |
+| E-26 | Mise en ligne | tous | 2 | ⬜ |
+| E-27 | CoccaProvider & tests de contrat | WS5 | 3 | ⬜ |
+| E-28 | Cache & gestion des pannes | WS5 | 3 | ⬜ |
+| E-29 | Page de statistiques | WS5, WS3 | 3 | ⬜ |
+| E-30 | Priorisation de la Phase 4 | tous | 4 | ⬜ |
 
-**Étiquettes :** `ws:1`…`ws:7`, `phase:0`…`phase:4`, `type:feature|bug|chore|docs|adr`, `priority:high|medium|low`, `blocked`.
+**Étiquettes :** `ws:1`…`ws:7`, `phase:0`…`phase:4`, `type:feature|bug|chore|docs|adr|content`, `priority:high|medium|low`, `blocked`.
 
 ---
 
@@ -262,7 +280,7 @@ Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifian
 
 **À décider en Phase 0 :**
 
-1. Domaine du site (`nic.dj`, `registry.dj`…) ?
+1. ~~Domaine du site ?~~ Décidé : **`nic.dj`**, sous la marque **NIC Djibouti**.
 2. Quelles zones de second niveau existent et qui peut y enregistrer ?
 3. Les tarifs sont-ils publiés ou fixés uniquement par les registrars ?
 4. Que montrent la recherche et le WHOIS en production avant CoCCA : mock, « bientôt disponible » ou lien vers les registrars ?

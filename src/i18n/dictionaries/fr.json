@@ -1,0 +1,180 @@
+{
+  "site": {
+    "name": "NIC Djibouti",
+    "tagline": "Le registre officiel des noms de domaine en .dj"
+  },
+  "nav": {
+    "getDomain": "Obtenir un .dj",
+    "registrars": "Registrars",
+    "policies": "Politiques",
+    "resources": "Ressources",
+    "news": "Actualités",
+    "about": "À propos",
+    "whois": "WHOIS",
+    "menu": "Menu",
+    "skipToContent": "Aller au contenu",
+    "home": "Accueil",
+    "breadcrumb": "Fil d'Ariane",
+    "switchLanguage": "English",
+    "switchLanguageLabel": "Read this page in English"
+  },
+  "footer": {
+    "domainTitle": "Le domaine .dj",
+    "howItWorks": "Comment ça marche",
+    "policies": "Politiques",
+    "registrarsTitle": "Registrars",
+    "directory": "Annuaire",
+    "becomeRegistrar": "Devenir registrar",
+    "helpTitle": "Aide",
+    "faq": "FAQ",
+    "documentation": "Documentation",
+    "contact": "Contact",
+    "legalNotice": "Mentions légales",
+    "privacy": "Confidentialité",
+    "accessibility": "Accessibilité",
+    "operatedBy": "Un service de Djibouti Telecom"
+  },
+  "home": {
+    "heroTitle": "Votre nom sur l'internet djiboutien",
+    "heroSubtitle": "Trouvez votre nom de domaine en .dj",
+    "whoisHint": "Déjà enregistré ? Consultez le WHOIS",
+    "cards": {
+      "getDomain": {
+        "title": "Obtenir un .dj",
+        "text": "Les étapes simples pour enregistrer votre nom.",
+        "link": "En savoir plus"
+      },
+      "registrars": {
+        "title": "Trouver un registrar",
+        "text": "La liste des bureaux d'enregistrement accrédités.",
+        "link": "Voir la liste"
+      },
+      "policies": {
+        "title": "Règles et politiques",
+        "text": "Charte de nommage, litiges, protection des données.",
+        "link": "Lire"
+      }
+    },
+    "whyTitle": "Pourquoi un .dj ?",
+    "why": {
+      "identity": {
+        "title": "Une identité locale",
+        "text": "Montrez votre attachement à Djibouti. (Texte provisoire)"
+      },
+      "trust": {
+        "title": "La confiance",
+        "text": "Un nom géré par le registre officiel du pays. (Texte provisoire)"
+      },
+      "official": {
+        "title": "Des règles claires",
+        "text": "Une charte publique et une procédure de litiges. (Texte provisoire)"
+      }
+    },
+    "latestNews": "Dernières actualités",
+    "allNews": "Toutes les actualités",
+    "registrarCtaTitle": "Vous êtes une entreprise ?",
+    "registrarCtaText": "Devenez registrar accrédité et vendez des noms en .dj.",
+    "registrarCtaButton": "En savoir plus"
+  },
+  "search": {
+    "title": "Rechercher un nom de domaine",
+    "intro": "Vérifiez si le nom que vous souhaitez est disponible.",
+    "inputLabel": "Nom de domaine",
+    "placeholder": "votre-nom",
+    "zoneLabel": "Extension",
+    "button": "Rechercher",
+    "available": "{domain} est disponible",
+    "availableText": "Enregistrez-le auprès d'un registrar accrédité :",
+    "chooseRegistrar": "Choisir un registrar",
+    "registered": "{domain} est déjà enregistré",
+    "seeWhois": "Voir les informations WHOIS",
+    "disputesText": "Vous pensez qu'il porte atteinte à vos droits ?",
+    "disputesLink": "Résolution des litiges",
+    "reserved": "{domain} est un nom réservé",
+    "reservedText": "Ce nom ne peut pas être enregistré.",
+    "reservedLink": "Voir les règles sur les noms réservés",
+    "otherOptions": "Autres extensions",
+    "statusAvailable": "disponible",
+    "statusRegistered": "enregistré",
+    "statusReserved": "réservé",
+    "priceNote": "Le registre ne vend pas de noms directement : les prix sont fixés par les registrars.",
+    "invalidTitle": "Ce nom n'est pas valide",
+    "rules": "Autorisé : lettres a–z, chiffres, tirets (sauf au début et à la fin), 2 à 63 caractères.",
+    "errors": {
+      "empty": "Saisissez un nom de domaine.",
+      "tooShort": "Le nom est trop court (2 caractères minimum).",
+      "tooLong": "Le nom est trop long (63 caractères maximum).",
+      "invalidCharacters": "Le nom contient des caractères non autorisés.",
+      "hyphenPosition": "Le nom ne peut pas commencer ni finir par un tiret.",
+      "notDj": "Ce n'est pas un nom en .dj.",
+      "idnNotSupported": "Les noms avec accents ou caractères spéciaux ne sont pas encore pris en charge."
+    }
+  },
+  "whois": {
+    "title": "Recherche WHOIS",
+    "intro": "Consultez les informations publiques d'un nom de domaine en .dj enregistré.",
+    "inputLabel": "Nom de domaine",
+    "placeholder": "exemple.dj",
+    "button": "Rechercher",
+    "notRegistered": "{domain} n'est pas enregistré.",
+    "checkAvailability": "Vérifier la disponibilité",
+    "fields": {
+      "status": "Statut",
+      "registeredOn": "Enregistré le",
+      "expiresOn": "Expire le",
+      "updatedOn": "Mis à jour le",
+      "registrar": "Registrar",
+      "holder": "Titulaire",
+      "nameservers": "Serveurs de noms",
+      "dnssec": "DNSSEC"
+    },
+    "hiddenIndividual": "Masqué — personne physique",
+    "signed": "Signé",
+    "unsigned": "Non signé",
+    "privacyNote": "Les données personnelles des particuliers sont masquées conformément à notre politique de protection des données.",
+    "contactHolder": "Pour contacter le titulaire, passez par son registrar.",
+    "rawData": "Afficher les données brutes"
+  },
+  "registrars": {
+    "title": "Registrars accrédités",
+    "intro": "Ces entreprises sont autorisées à vendre des noms de domaine en .dj. Liste provisoire.",
+    "filterCountry": "Pays",
+    "allCountries": "Tous les pays",
+    "searchLabel": "Rechercher",
+    "filterButton": "Filtrer",
+    "count": "{count} registrar(s)",
+    "website": "Site web",
+    "languagesLabel": "Langues :",
+    "services": {
+      "hosting": "Hébergement",
+      "email": "E-mail",
+      "ssl": "Certificats SSL",
+      "dnssec": "DNSSEC"
+    },
+    "noResults": "Aucun registrar ne correspond à votre recherche.",
+    "orderNote": "Liste par ordre alphabétique. Le registre ne recommande aucun registrar.",
+    "becomeTitle": "Vous voulez devenir registrar ?",
+    "becomeButton": "Voir la procédure d'accréditation"
+  },
+  "news": {
+    "title": "Actualités",
+    "intro": "Les nouvelles du registre .dj.",
+    "back": "Retour aux actualités",
+    "categories": {
+      "registry": "Registre",
+      "registrars": "Registrars",
+      "events": "Événements"
+    },
+    "empty": "Aucune actualité pour le moment."
+  },
+  "content": {
+    "updated": "Dernière mise à jour : {date}",
+    "inThisSection": "Dans cette section",
+    "placeholderNotice": "Texte provisoire : ce contenu sera rédigé par l'équipe contenu avant la mise en ligne.",
+    "sections": {
+      "policies": "Politiques",
+      "resources": "Ressources",
+      "registrars": "Registrars"
+    }
+  }
+}

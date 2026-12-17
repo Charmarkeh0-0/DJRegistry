@@ -6,8 +6,7 @@
   "nav": {
     "getDomain": "Obtenir un .dj",
     "registrars": "Registrars",
-    "policies": "Politiques",
-    "resources": "Ressources",
+    "resources": "Ressources & Politiques",
     "news": "Actualités",
     "about": "À propos",
     "whois": "WHOIS",
@@ -32,7 +31,9 @@
     "legalNotice": "Mentions légales",
     "privacy": "Confidentialité",
     "accessibility": "Accessibilité",
-    "operatedBy": "Un service de Djibouti Telecom"
+    "operatedBy": "Un service de Djibouti Telecom",
+    "slogan": "Un Internet sûr et ouvert pour Djibouti",
+    "country": "République de Djibouti"
   },
   "home": {
     "heroTitle": "Votre registre national des noms de domaine",
@@ -108,7 +109,7 @@
   },
   "whois": {
     "title": "Recherche WHOIS",
-    "intro": "Consultez les informations publiques d'un nom de domaine en .dj enregistré.",
+    "intro": "Rechercher les informations d'un domaine .dj",
     "inputLabel": "Nom de domaine",
     "placeholder": "exemple.dj",
     "button": "Rechercher",
@@ -129,11 +130,18 @@
     "unsigned": "Non signé",
     "privacyNote": "Les données personnelles des particuliers sont masquées conformément à notre politique de protection des données.",
     "contactHolder": "Pour contacter le titulaire, passez par son registrar.",
-    "rawData": "Afficher les données brutes"
+    "rawData": "Afficher les données brutes",
+    "findTitle": "Que pouvez-vous trouver ?",
+    "findItems": [
+      "Statut du domaine",
+      "Date d'enregistrement",
+      "Serveurs DNS",
+      "Informations du titulaire (selon la politique de confidentialité)"
+    ]
   },
   "registrars": {
     "title": "Registrars accrédités",
-    "intro": "Ces entreprises sont autorisées à vendre des noms de domaine en .dj. Liste provisoire.",
+    "intro": "Le NIC Djibouti autorise uniquement les registrars accrédités à enregistrer, gérer et renouveler les noms de domaine en .dj. Liste provisoire.",
     "filterCountry": "Pays",
     "allCountries": "Tous les pays",
     "searchLabel": "Rechercher",
@@ -149,19 +157,22 @@
     },
     "noResults": "Aucun registrar ne correspond à votre recherche.",
     "orderNote": "Liste par ordre alphabétique. Le registre ne recommande aucun registrar.",
-    "becomeTitle": "Vous voulez devenir registrar ?",
-    "becomeButton": "Voir la procédure d'accréditation"
+    "subtitle": "Les entreprises accréditées pour enregistrer votre nom de domaine .dj",
+    "procedureButton": "Consulter la procédure",
+    "listTitle": "Liste des registrars accrédités",
+    "accredited": "Accrédité"
   },
   "news": {
     "title": "Actualités",
-    "intro": "Les nouvelles du registre .dj.",
+    "intro": "Restez informé sur les dernières actualités du NIC Djibouti",
     "back": "Retour aux actualités",
     "categories": {
       "registry": "Registre",
       "registrars": "Registrars",
       "events": "Événements"
     },
-    "empty": "Aucune actualité pour le moment."
+    "empty": "Aucune actualité pour le moment.",
+    "readMore": "Lire plus"
   },
   "content": {
     "updated": "Dernière mise à jour : {date}",
@@ -171,6 +182,61 @@
       "policies": "Politiques",
       "resources": "Ressources",
       "registrars": "Registrars"
+    },
+    "imagePlaceholder": "Image à venir"
+  },
+  "pages": {
+    "about": {
+      "subtitle": "Le NIC Djibouti, au service d'un Internet fiable et sécurisé",
+      "intro": [
+        "Le NIC Djibouti est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
+        "Notre mission est de développer et de promouvoir l'usage du nom de domaine .dj, en accompagnant les acteurs publics et privés dans leur transformation numérique."
+      ],
+      "more": "En savoir plus",
+      "cards": {
+        "mission": {
+          "title": "Notre mission",
+          "text": "Assurer un Internet sécurisé"
+        },
+        "values": {
+          "title": "Nos valeurs",
+          "text": "Transparence, service, innovation"
+        },
+        "actions": {
+          "title": "Nos actions",
+          "text": "Gérer le .dj et accompagner l'écosystème"
+        }
+      }
+    },
+    "getDomain": {
+      "subtitle": "Enregistrez votre nom de domaine en .dj en quelques étapes",
+      "conditionsTitle": "Conditions d'enregistrement",
+      "conditions": [
+        "Le nom doit être unique et conforme aux règles du NIC.",
+        "Il peut contenir des lettres, des chiffres et des tirets.",
+        "La durée d'enregistrement est de 1 à 10 ans."
+      ],
+      "conditionsButton": "Consulter les conditions",
+      "stepsTitle": "Les étapes",
+      "steps": [
+        "Vérifier la disponibilité",
+        "Choisir un registrar",
+        "Enregistrer votre domaine"
+      ],
+      "helpTitle": "Besoin d'aide ?",
+      "helpText": "Contactez notre équipe pour toute assistance.",
+      "helpButton": "Nous contacter"
+    },
+    "resources": {
+      "title": "Ressources & Politiques",
+      "subtitle": "Tout ce dont vous avez besoin pour comprendre et utiliser le domaine .dj",
+      "documentsTitle": "Documents utiles",
+      "linksTitle": "Liens rapides",
+      "newsletterTitle": "Restez informé",
+      "newsletterText": "Recevez nos actualités par e-mail.",
+      "newsletterLabel": "Votre adresse e-mail",
+      "newsletterButton": "S'abonner",
+      "newsletterSoon": "Bientôt disponible."
     }
   }
 }

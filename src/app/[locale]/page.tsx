@@ -28,7 +28,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const cards = [
     { ...home.cards.getDomain, href: `/${locale}/get-a-domain` },
     { ...home.cards.registrars, href: `/${locale}/registrars` },
-    { ...home.cards.policies, href: `/${locale}/policies/naming-charter` },
+    { ...home.cards.policies, href: `/${locale}/resources#documents` },
   ];
 
   return (
@@ -106,9 +106,9 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
       <section className="bg-surface">
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 md:grid-cols-2 md:gap-10">
-          <div className="relative aspect-[2/1] overflow-hidden rounded-2xl shadow-lg">
+          <div className="relative aspect-video overflow-hidden rounded-2xl shadow-lg">
             <Image
-              src="/brand/about-picture.jpg"
+              src="/brand/about-picture.jpeg"
               alt=""
               fill
               sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"

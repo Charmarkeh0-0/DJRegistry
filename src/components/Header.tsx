@@ -3,14 +3,15 @@ import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { SearchIcon } from "./Icons";
 import { MobileMenu, type NavItem } from "./MobileMenu";
+import { NavLinks } from "./NavLinks";
 
 export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const items: NavItem[] = [
     { href: `/${locale}/get-a-domain`, label: dict.nav.getDomain },
     { href: `/${locale}/registrars`, label: dict.nav.registrars },
-    { href: `/${locale}/policies/naming-charter`, label: dict.nav.policies },
-    { href: `/${locale}/resources/faq`, label: dict.nav.resources },
+    { href: `/${locale}/resources`, label: dict.nav.resources, match: [`/${locale}/resources`, `/${locale}/policies`] },
     { href: `/${locale}/news`, label: dict.nav.news },
     { href: `/${locale}/about`, label: dict.nav.about },
   ];
@@ -29,26 +30,14 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           />
         </Link>
 
-        <nav aria-label={dict.nav.menu} className="hidden lg:block">
-          <ul className="flex gap-1">
-            {items.map((item) => (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="rounded-md px-3 py-2 text-sm font-medium text-ink hover:bg-primary-50 hover:text-primary-700"
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <NavLinks label={dict.nav.menu} items={items} />
 
         <div className="flex items-center gap-2">
           <Link
             href={whoisHref}
-            className="hidden rounded-lg bg-primary-700 px-4 py-2 text-sm font-semibold text-white hover:bg-primary-900 sm:inline-block"
+            className="hidden items-center gap-2 rounded-lg bg-primary-900 px-4 py-2 text-sm font-semibold text-white hover:bg-primary-700 sm:inline-flex"
           >
+            <SearchIcon width={16} height={16} />
             {dict.nav.whois}
           </Link>
           <LanguageSwitcher

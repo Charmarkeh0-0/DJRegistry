@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { DjiboutiFlag } from "./Icons";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const f = dict.footer;
@@ -9,7 +10,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       title: f.domainTitle,
       links: [
         { href: "/get-a-domain", label: f.howItWorks },
-        { href: "/policies/naming-charter", label: f.policies },
+        { href: "/resources", label: f.policies },
         { href: "/whois", label: dict.nav.whois },
       ],
     },
@@ -54,15 +55,26 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         ))}
       </div>
       <div className="border-t border-white/15">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-sm text-white/80 sm:flex-row sm:justify-between">
-          <p>
-            © {dict.site.name} — {f.operatedBy}
-          </p>
-          <ul className="flex flex-wrap gap-4">
+        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-5 text-sm md:flex-row md:items-center md:justify-between">
+          <div>
+            <p className="font-bold">{dict.site.name}</p>
+            <p className="text-white/80">{f.slogan}</p>
+          </div>
+          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-white/90 md:divide-x md:divide-white/30 md:gap-x-0 [&>li]:md:px-4">
             <li><Link href={`/${locale}/legal-notice`} className="hover:underline">{f.legalNotice}</Link></li>
             <li><Link href={`/${locale}/privacy`} className="hover:underline">{f.privacy}</Link></li>
             <li><Link href={`/${locale}/accessibility`} className="hover:underline">{f.accessibility}</Link></li>
+            <li><Link href={`/${locale}/contact`} className="hover:underline">{f.contact}</Link></li>
           </ul>
+          <div className="flex flex-col gap-1 text-white/80 md:items-end">
+            <p className="flex items-center gap-2 font-medium text-white">
+              <DjiboutiFlag className="rounded-sm" />
+              {f.country}
+            </p>
+            <p>
+              © {dict.site.name} — {f.operatedBy}
+            </p>
+          </div>
         </div>
       </div>
     </footer>

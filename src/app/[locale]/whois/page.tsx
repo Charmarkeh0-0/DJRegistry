@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Form from "next/form";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { InfoIcon, WarningIcon } from "@/components/Icons";
+import { ArrowRightIcon, CheckIcon, GlobeIcon, InfoIcon, SearchIcon, WarningIcon } from "@/components/Icons";
+import { PageBanner } from "@/components/PageBanner";
 import type { Locale } from "@/i18n/config";
 import { type Dictionary, getDictionary } from "@/i18n/dictionaries";
 import { format, formatDate } from "@/i18n/format";
@@ -24,39 +25,71 @@ export default async function WhoisPage({ params, searchParams }: PageProps<"/[l
   const response = domain.trim() ? await whoisLookup(domain) : null;
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
-      <h1 className="text-3xl font-bold text-primary-900">{t.title}</h1>
-      <p className="mt-2 text-muted">{t.intro}</p>
+    <>
+      <PageBanner
+        title={dict.nav.whois}
+        subtitle={t.intro}
+        image="/brand/who-is-picture.jpeg"
+        imagePosition="right center"
+        placeholderLabel={dict.content.imagePlaceholder}
+        extraBottom
+      />
 
-      <Form action={`/${locale}/whois`} className="mt-6 flex flex-col gap-2 sm:flex-row">
-        <label htmlFor="whois-domain" className="sr-only">
-          {t.inputLabel}
-        </label>
-        <input
-          id="whois-domain"
-          name="domain"
-          type="text"
-          defaultValue={domain}
-          placeholder={t.placeholder}
-          autoComplete="off"
-          autoCapitalize="none"
-          spellCheck={false}
-          className="min-w-0 flex-1 rounded-lg border border-line px-4 py-3 text-lg"
-        />
-        <button
-          type="submit"
-          className="rounded-lg bg-primary-700 px-6 py-3 text-lg font-semibold text-white hover:bg-primary-900"
+      <div className="relative mx-auto -mt-10 max-w-4xl px-4">
+        <Form
+          action={`/${locale}/whois`}
+          className="flex flex-col gap-2 rounded-2xl border border-line bg-white p-2 shadow-xl shadow-primary-900/10 sm:flex-row"
         >
-          {t.button}
-        </button>
-      </Form>
+          <label htmlFor="whois-domain" className="sr-only">
+            {t.inputLabel}
+          </label>
+          <div className="flex min-w-0 flex-1 items-center gap-3 rounded-xl border border-line px-4 focus-within:ring-2 focus-within:ring-primary-600">
+            <SearchIcon className="shrink-0 text-muted" />
+            <input
+              id="whois-domain"
+              name="domain"
+              type="text"
+              defaultValue={domain}
+              placeholder={t.placeholder}
+              autoComplete="off"
+              autoCapitalize="none"
+              spellCheck={false}
+              className="min-w-0 flex-1 bg-transparent py-3 text-lg focus-visible:outline-none"
+            />
+          </div>
+          <button
+            type="submit"
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary-700 px-6 py-3 text-lg font-semibold text-white hover:bg-primary-900"
+          >
+            {t.button}
+            <ArrowRightIcon />
+          </button>
+        </Form>
+      </div>
 
-      {response && (
-        <div className="mt-8" aria-live="polite">
-          <WhoisResult locale={locale} dict={dict} response={response} />
-        </div>
-      )}
-    </div>
+      <div className="mx-auto max-w-4xl px-4 py-10">
+        {response ? (
+          <div aria-live="polite">
+            <WhoisResult locale={locale} dict={dict} response={response} />
+          </div>
+        ) : (
+          <section className="flex flex-col gap-6 rounded-2xl bg-primary-50 p-6 sm:flex-row sm:items-center">
+            <GlobeIcon width={64} height={64} strokeWidth={1.25} className="shrink-0 text-primary-600" />
+            <div>
+              <h2 className="text-xl font-bold text-primary-900">{t.findTitle}</h2>
+              <ul className="mt-3 grid gap-x-8 gap-y-2 sm:grid-cols-2">
+                {t.findItems.map((item) => (
+                  <li key={item} className="flex items-start gap-2 text-ink">
+                    <CheckIcon className="mt-0.5 shrink-0 text-secondary-700" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+      </div>
+    </>
   );
 }
 

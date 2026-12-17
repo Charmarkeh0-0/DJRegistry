@@ -9,13 +9,15 @@ import { getPage, listPageSlugs, listSection } from "@/lib/content";
 /**
  * Every Markdown file in content/{locale}/pages/ becomes a page:
  *   content/fr/pages/policies/naming-charter.md → /fr/policies/naming-charter
- * Pages under registrars/ have their own route (/registrars is the directory).
+ * Some pages have their own route with a custom layout, and are skipped here.
  */
+const OWN_ROUTE = new Set(["registrars", "about", "get-a-domain"]);
+
 export const dynamicParams = false;
 
 export function generateStaticParams({ params }: { params: { locale: string } }) {
   return listPageSlugs(requireLocale(params.locale))
-    .filter((slug) => slug[0] !== "registrars")
+    .filter((slug) => !OWN_ROUTE.has(slug[0]))
     .map((slug) => ({ slug }));
 }
 
@@ -40,8 +42,9 @@ export default async function MarkdownPage({ params }: PageProps<"/[locale]/[...
       : null;
 
   const breadcrumbs: Crumb[] = [{ label: dict.nav.home, href: `/${locale}` }];
-  if (sectionLabel && section.length > 0) {
-    breadcrumbs.push({ label: sectionLabel, href: `/${locale}/${section[0].slug.join("/")}` });
+  if (sectionLabel) {
+    // Policies and resources are listed on the /resources hub.
+    breadcrumbs.push({ label: sectionLabel, href: `/${locale}/resources` });
   }
   breadcrumbs.push({ label: page.title });
 

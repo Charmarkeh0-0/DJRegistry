@@ -3,10 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { MenuIcon } from "./Icons";
+import { isActive } from "./NavLinks";
 
 export interface NavItem {
   href: string;
   label: string;
+  /** Path prefixes that mark this item as current, when they differ from `href`. */
+  match?: string[];
 }
 
 /** Menu for small screens. Re-mounted on each navigation so it closes after a link is clicked. */
@@ -29,7 +32,7 @@ export function MobileMenu({ label, items }: { label: string; items: NavItem[] }
               <Link
                 href={item.href}
                 className="block rounded-md px-3 py-2 text-ink hover:bg-primary-50"
-                aria-current={pathname === item.href ? "page" : undefined}
+                aria-current={isActive(pathname, item) ? "page" : undefined}
               >
                 {item.label}
               </Link>

@@ -6,8 +6,7 @@
   "nav": {
     "getDomain": "Get a .dj",
     "registrars": "Registrars",
-    "policies": "Policies",
-    "resources": "Resources",
+    "resources": "Resources & Policies",
     "news": "News",
     "about": "About",
     "whois": "WHOIS",
@@ -32,7 +31,9 @@
     "legalNotice": "Legal notice",
     "privacy": "Privacy",
     "accessibility": "Accessibility",
-    "operatedBy": "A Djibouti Telecom service"
+    "operatedBy": "A Djibouti Telecom service",
+    "slogan": "A safe and open Internet for Djibouti",
+    "country": "Republic of Djibouti"
   },
   "home": {
     "heroTitle": "Your national domain name registry",
@@ -108,7 +109,7 @@
   },
   "whois": {
     "title": "WHOIS lookup",
-    "intro": "Look up public information about a registered .dj domain name.",
+    "intro": "Look up the information of a .dj domain",
     "inputLabel": "Domain name",
     "placeholder": "example.dj",
     "button": "Look up",
@@ -129,11 +130,18 @@
     "unsigned": "Not signed",
     "privacyNote": "Personal data of private individuals is hidden under our data protection policy.",
     "contactHolder": "To contact the holder, go through their registrar.",
-    "rawData": "Show raw data"
+    "rawData": "Show raw data",
+    "findTitle": "What can you find?",
+    "findItems": [
+      "Domain status",
+      "Registration date",
+      "DNS servers",
+      "Holder information (subject to the privacy policy)"
+    ]
   },
   "registrars": {
     "title": "Accredited registrars",
-    "intro": "These companies are authorised to sell .dj domain names. Placeholder list.",
+    "intro": "NIC Djibouti only allows accredited registrars to register, manage and renew .dj domain names. Placeholder list.",
     "filterCountry": "Country",
     "allCountries": "All countries",
     "searchLabel": "Search",
@@ -149,19 +157,22 @@
     },
     "noResults": "No registrar matches your search.",
     "orderNote": "Listed alphabetically. The registry does not recommend any registrar.",
-    "becomeTitle": "Want to become a registrar?",
-    "becomeButton": "See the accreditation process"
+    "subtitle": "The accredited companies that register your .dj domain name",
+    "procedureButton": "See the procedure",
+    "listTitle": "List of accredited registrars",
+    "accredited": "Accredited"
   },
   "news": {
     "title": "News",
-    "intro": "News from the .dj registry.",
+    "intro": "Stay up to date with the latest news from NIC Djibouti",
     "back": "Back to news",
     "categories": {
       "registry": "Registry",
       "registrars": "Registrars",
       "events": "Events"
     },
-    "empty": "No news yet."
+    "empty": "No news yet.",
+    "readMore": "Read more"
   },
   "content": {
     "updated": "Last updated: {date}",
@@ -171,6 +182,61 @@
       "policies": "Policies",
       "resources": "Resources",
       "registrars": "Registrars"
+    },
+    "imagePlaceholder": "Image coming soon"
+  },
+  "pages": {
+    "about": {
+      "subtitle": "NIC Djibouti, working for a reliable and secure Internet",
+      "intro": [
+        "NIC Djibouti is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
+        "Our mission is to develop and promote the use of the .dj domain name, supporting public and private actors in their digital transformation."
+      ],
+      "more": "Learn more",
+      "cards": {
+        "mission": {
+          "title": "Our mission",
+          "text": "Ensuring a secure Internet"
+        },
+        "values": {
+          "title": "Our values",
+          "text": "Transparency, service, innovation"
+        },
+        "actions": {
+          "title": "Our actions",
+          "text": "Managing .dj and supporting the ecosystem"
+        }
+      }
+    },
+    "getDomain": {
+      "subtitle": "Register your .dj domain name in a few steps",
+      "conditionsTitle": "Registration conditions",
+      "conditions": [
+        "The name must be unique and follow the NIC rules.",
+        "It can contain letters, digits and hyphens.",
+        "Registration lasts from 1 to 10 years."
+      ],
+      "conditionsButton": "See the conditions",
+      "stepsTitle": "The steps",
+      "steps": [
+        "Check availability",
+        "Choose a registrar",
+        "Register your domain"
+      ],
+      "helpTitle": "Need help?",
+      "helpText": "Contact our team for any assistance.",
+      "helpButton": "Contact us"
+    },
+    "resources": {
+      "title": "Resources & Policies",
+      "subtitle": "Everything you need to understand and use the .dj domain",
+      "documentsTitle": "Useful documents",
+      "linksTitle": "Quick links",
+      "newsletterTitle": "Stay informed",
+      "newsletterText": "Get our news by email.",
+      "newsletterLabel": "Your email address",
+      "newsletterButton": "Subscribe",
+      "newsletterSoon": "Coming soon."
     }
   }
 }

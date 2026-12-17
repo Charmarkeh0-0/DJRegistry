@@ -15,7 +15,7 @@
     "skipToContent": "Skip to content",
     "home": "Home",
     "breadcrumb": "Breadcrumb",
-    "switchLanguage": "Français",
+    "language": "Language",
     "switchLanguageLabel": "Lire cette page en français"
   },
   "footer": {
@@ -35,9 +35,15 @@
     "operatedBy": "A Djibouti Telecom service"
   },
   "home": {
-    "heroTitle": "Your name on the Djiboutian internet",
-    "heroSubtitle": "Find your .dj domain name",
-    "whoisHint": "Already registered? Look it up in the WHOIS",
+    "heroTitle": "Your national domain name registry",
+    "heroSubtitle": "For a strong digital identity and a secure Internet in Djibouti",
+    "searchPlaceholder": "Search for a domain (e.g. mysite.dj)…",
+    "searchButton": "Check",
+    "stats": {
+      "domains": "Domain names created",
+      "registrars": "Registrars",
+      "years": "Years of experience"
+    },
     "cards": {
       "getDomain": {
         "title": "Get a .dj",
@@ -55,20 +61,10 @@
         "link": "Read"
       }
     },
-    "whyTitle": "Why .dj?",
-    "why": {
-      "identity": {
-        "title": "A local identity",
-        "text": "Show your connection to Djibouti. (Placeholder text)"
-      },
-      "trust": {
-        "title": "Trust",
-        "text": "A name managed by the country's official registry. (Placeholder text)"
-      },
-      "official": {
-        "title": "Clear rules",
-        "text": "A public charter and a dispute procedure. (Placeholder text)"
-      }
+    "about": {
+      "title": "About NIC Djibouti",
+      "text": "NIC Djibouti is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
+      "button": "Discover NIC"
     },
     "latestNews": "Latest news",
     "allNews": "All news",

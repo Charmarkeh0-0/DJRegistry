@@ -53,8 +53,8 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           </Link>
           <LanguageSwitcher
             locale={locale}
-            label={dict.nav.switchLanguage}
-            ariaLabel={dict.nav.switchLanguageLabel}
+            groupLabel={dict.nav.language}
+            switchLabel={dict.nav.switchLanguageLabel}
           />
           <MobileMenu label={dict.nav.menu} items={[...items, { href: whoisHref, label: dict.nav.whois }]} />
         </div>

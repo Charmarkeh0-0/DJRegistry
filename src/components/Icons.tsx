@@ -53,7 +53,34 @@ export const ArrowRightIcon = (props: SVGProps<SVGSVGElement>) => (
   </Icon>
 );
 
-export const MenuIcon = (props: SVGProps<SVGSVGElement>) => (
+export const SearchIcon = (props: SVGProps<SVGSVGElement>) => (
+  <Icon {...props}>
+    <circle cx="11" cy="11" r="7" />
+    <path d="m21 21-4.3-4.3" />
+  </Icon>
+);
+
+export const GlobeIcon = (props: SVGProps<SVGSVGElement>) => (
+  <Icon {...props}>
+    <circle cx="12" cy="12" r="10" />
+    <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" />
+  </Icon>
+);
+
+export const BuildingIcon = (props: SVGProps<SVGSVGElement>) => (
+  <Icon {...props}>
+    <path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6M9 11h.01M15 11h.01" />
+  </Icon>
+);
+
+export const CalendarIcon = (props: SVGProps<SVGSVGElement>) => (
+  <Icon {...props}>
+    <rect x="3" y="5" width="18" height="16" rx="2" />
+    <path d="M16 3v4M8 3v4M3 11h18M8 15h.01M12 15h.01M16 15h.01M8 18h.01M12 18h.01" />
+  </Icon>
+);
+
+export const MenuIcon =(props: SVGProps<SVGSVGElement>) => (
   <Icon {...props}>
     <path d="M4 6h16M4 12h16M4 18h16" />
   </Icon>

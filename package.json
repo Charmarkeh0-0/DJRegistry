@@ -11,7 +11,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "package:cpanel": "bash scripts/package-cpanel.sh"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

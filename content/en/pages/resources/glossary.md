@@ -1,119 +1,132 @@
+
 ---
 title: "Domain Names and DNS Glossary"
-description: "Understand the technical terms used in domain names, DNS, DNSSEC and the .dj registry."
-updated: 2026-12-20
+description: "Reference guide to technical terms related to domain names, DNS, DNSSEC and the .dj registry."
+updated: "2026-12-20"
 order: 5
+placeholder: false
 ---
 
-# Understanding the domain name ecosystem
+# Domain Names and DNS Glossary
 
-Welcome to the NIC Djibouti glossary. Explore the main terms used in domain name management, Internet infrastructure and DNS security.
-
-![Digital infrastructure and Internet resources](/images/banners/resources.jpeg)
-
-## A
-
-### Accreditation
-
-Authorisation granted by a registry to a company, allowing it to offer domain name registration and management services for the relevant extension.
+| Term | Full name | Definition |
+|---|---|---|
+| A | IPv4 Address | Maps a domain name to an IPv4 address. |
+| AAAA | IPv6 Address | Maps a domain name to an IPv6 address. |
+| Accreditation | Accreditation | Authorisation granted by a registry to a company to provide domain registration services. |
+| Authorisation code | Authorization Code | A confidential code generally used to authorise a domain transfer between registrars. |
 
 ## C
 
-### Authorisation code
-
-A confidential code provided by a registrar, generally required to transfer a domain name to another registrar.
-
-### ccTLD
-
-Country Code Top-Level Domain. It represents a country or territory. The `.dj` extension is the country code top-level domain associated with Djibouti.
+| Term | Full name | Definition |
+|---|---|---|
+| CAA | Certification Authority Authorization | Specifies which certificate authorities are allowed to issue certificates for a domain. |
+| ccTLD | Country Code Top-Level Domain | A country or territory-specific top-level domain, such as `.dj`. |
+| CNAME | Canonical Name | A DNS record that creates an alias pointing to another domain name. |
 
 ## D
 
-### DNS
-
-The Domain Name System translates readable domain names, such as `nic.dj`, into information used to locate services on the Internet.
-
-![Network infrastructure and servers](/images/banners/about.jpeg)
-
-### DNSSEC
-
-A set of DNS security extensions using cryptographic signatures to help validate the authenticity and integrity of DNS data.
-
-### DS record
-
-A record containing a cryptographic fingerprint of a DNSSEC key. It connects a child zone to its parent zone in the DNSSEC chain of trust.
+| Term | Full name | Definition |
+|---|---|---|
+| DNS | Domain Name System | System that translates domain names into information used to locate Internet services. |
+| DNSKEY | DNS Public Key | Record containing public keys used by DNSSEC. |
+| DNSSEC | DNS Security Extensions | Security extensions that help verify the authenticity and integrity of DNS responses. |
+| DS | Delegation Signer | Record linking a child zone's DNSSEC key to its parent zone. |
+| DNS Delegation | DNS Delegation | Assignment of DNS zone management to specific name servers. |
 
 ## E
 
-### EPP
+| Term | Full name | Definition |
+|---|---|---|
+| EPP | Extensible Provisioning Protocol | Standard protocol used by registrars to exchange commands with a registry. |
+| DNS Record | DNS Record | Information configured in a DNS zone to define how a domain operates. |
+| DS Record | Delegation Signer Record | Record containing a cryptographic fingerprint used in the DNSSEC chain of trust. |
 
-Extensible Provisioning Protocol. A standard protocol used by registrars to exchange commands with the registry, including domain creation, updates, renewals and transfers.
+## F
+
+| Term | Full name | Definition |
+|---|---|---|
+| FQDN | Fully Qualified Domain Name | Complete domain name that precisely identifies a host within the DNS hierarchy. |
+
+## G
+
+| Term | Full name | Definition |
+|---|---|---|
+| Glue Record | Glue Record | DNS information used to resolve certain name servers located within the domain they serve. |
+| Grace Period | Grace Period | Period after expiry during which certain operations may remain possible under registry rules. |
+
+## H
+
+| Term | Full name | Definition |
+|---|---|---|
+| Host | Host | A device or service identified on a network, usually associated with a DNS name or IP address. |
 
 ## I
 
-### IDN
+| Term | Full name | Definition |
+|---|---|---|
+| IDN | Internationalized Domain Name | Domain name that supports non-ASCII characters under applicable technical rules. |
+| IPv4 | Internet Protocol Version 4 | Internet addressing protocol using 32-bit addresses. |
+| IPv6 | Internet Protocol Version 6 | Internet addressing protocol using 128-bit addresses. |
 
-Internationalized Domain Name. It allows domain names to contain non-Latin or accented characters, subject to applicable technical rules.
+## M
+
+| Term | Full name | Definition |
+|---|---|---|
+| MX | Mail Exchange | DNS record identifying the mail servers responsible for receiving a domain's email. |
 
 ## N
 
-### Domain name
-
-A readable address used to identify a website or service on the Internet, for example `example.dj`.
-
-### Premium name
-
-A domain name considered particularly valuable or sought after and potentially offered under specific registry pricing rules.
+| Term | Full name | Definition |
+|---|---|---|
+| Name Server | Name Server | DNS server that provides information for a domain zone. |
+| Domain Name | Domain Name | Readable address used to identify a website or Internet service. |
+| Premium Domain Name | Premium Domain Name | A particularly sought-after domain name that may be subject to specific pricing. |
+| NS | Name Server Record | DNS record identifying the authoritative name servers for a zone. |
+| NSEC / NSEC3 | DNSSEC Denial of Existence | Mechanisms used to cryptographically prove that certain DNS names or records do not exist. |
 
 ## O
 
-### OT&E
-
-Operational Test & Evaluation. A testing environment that allows registrars to verify their connection and operations with the registry before going live.
+| Term | Full name | Definition |
+|---|---|---|
+| OT&E | Operational Test and Evaluation | Testing environment allowing registrars to verify their operations with the registry before production. |
 
 ## P
 
-### Grace period
-
-A period following domain expiry during which certain renewal operations may still be possible, according to registry policies.
+| Term | Full name | Definition |
+|---|---|---|
+| PTR | Pointer Record | Record used for reverse DNS resolution, mapping an IP address to a name. |
+| Grace Period | Grace Period | Period during which certain renewal operations may remain possible after expiry. |
 
 ## R
 
-### RDAP
-
-Registration Data Access Protocol. A modern protocol that provides access to domain registration data in a structured format.
-
-### Registrar
-
-A registrar accredited by the registry to offer domain registration and management services to customers.
-
-### Registry
-
-The organisation responsible for the technical and administrative management of a domain name extension. NIC Djibouti is associated with the management of the national `.dj` domain.
+| Term | Full name | Definition |
+|---|---|---|
+| RDAP | Registration Data Access Protocol | Protocol used to access domain registration data in a structured format. |
+| Registrar | Registrar | Company accredited to provide customers with domain registration and management services. |
+| Registry | Registry | Organisation responsible for the technical and administrative management of a domain extension. |
+| RRSIG | Resource Record Signature | Cryptographic signature used by DNSSEC to authenticate DNS data. |
 
 ## S
 
-### Name server
-
-A DNS server that provides information used to locate services associated with a domain name.
+| Term | Full name | Definition |
+|---|---|---|
+| SOA | Start of Authority | Record containing the main administrative information for a DNS zone. |
+| SRV | Service Record | Record identifying servers that provide a particular service. |
 
 ## T
 
-### Domain holder
-
-An individual or organisation holding the right to use a domain name under the applicable registration conditions.
-
-### TLD
-
-Top-Level Domain, the final part of a domain name, such as `.com`, `.org` or `.dj`.
+| Term | Full name | Definition |
+|---|---|---|
+| Domain Holder | Domain Holder | Individual or organisation holding the right to use a domain name. |
+| TXT | Text Record | DNS record containing text information, including data used for domain verification. |
+| TLD | Top-Level Domain | The final part of a domain name, such as `.com`, `.org` or `.dj`. |
 
 ## W
 
-### WHOIS
-
-A service that allows users to consult certain domain registration information, subject to applicable publication and data protection rules.
-
-![Domain information lookup](/images/banners/whois.jpeg)
+| Term | Full name | Definition |
+|---|---|---|
+| WHOIS | Domain Registration Lookup | Service used to consult certain domain registration information, subject to applicable rules. |
 
 ---
 

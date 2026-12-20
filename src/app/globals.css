@@ -126,16 +126,57 @@ body {
   padding-left: 1em;
   color: var(--color-muted);
 }
+
+/* Professional tables for NIC Djibouti */
 .prose table {
   width: 100%;
-  border-collapse: collapse;
+  margin: 1.5rem 0 2.5rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #d8e3f0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  box-shadow: 0 4px 14px rgb(1 33 80 / 6%);
 }
-.prose th,
-.prose td {
-  border: 1px solid var(--color-line);
-  padding: 0.5em 0.75em;
+
+.prose thead th {
+  background: #013a87;
+  color: #fff;
+  font-weight: 700;
+  padding: 15px 18px;
   text-align: left;
+  border: none;
 }
+
+.prose tbody td {
+  padding: 14px 18px;
+  border: none;
+  border-bottom: 1px solid #e2eaf3;
+  color: #26364b;
+  vertical-align: top;
+}
+
+.prose tbody tr:nth-child(even) {
+  background: #f1f6fc;
+}
+
+.prose tbody tr:hover {
+  background: #e6f1ff;
+}
+
+.prose tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.prose tbody td:first-child {
+  color: #013a87;
+  font-weight: 700;
+}
+
+/* Inline code */
 .prose code {
   background: var(--color-surface);
   padding: 0.1em 0.3em;
@@ -143,28 +184,7 @@ body {
   font-size: 0.9em;
 }
 
-.prose table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.95rem;
-}
-.prose th,
-.prose td {
-  border-bottom: 1px solid var(--color-line);
-  padding: 0.6em 0.75em;
-  text-align: left;
-  vertical-align: top;
-}
-.prose th {
-  background: var(--color-surface);
-  font-weight: 600;
-}
-.prose code {
-  background: var(--color-surface);
-  border-radius: 0.25em;
-  padding: 0.1em 0.35em;
-  font-size: 0.9em;
-}
+/* Code blocks */
 .prose pre {
   background: var(--color-surface);
   border-radius: 0.5rem;
@@ -172,17 +192,19 @@ body {
   overflow-x: auto;
   font-size: 0.875rem;
 }
+
 .prose pre code {
   background: none;
   padding: 0;
 }
 
-/* Partner logo grid, used in Markdown pages: <div class="partner-logos"><figure>…</figure></div> */
+/* Partner logo grid */
 .prose .partner-logos {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
   gap: 1rem;
 }
+
 .prose .partner-logos figure {
   display: flex;
   flex-direction: column;
@@ -195,11 +217,13 @@ body {
   padding: 1.25rem 1rem 1rem;
   box-shadow: 0 1px 2px rgb(1 33 80 / 0.06);
 }
+
 .prose .partner-logos img {
   height: 6rem;
   width: 100%;
   object-fit: contain;
 }
+
 .prose .partner-logos figcaption {
   text-align: center;
   font-size: 0.875rem;

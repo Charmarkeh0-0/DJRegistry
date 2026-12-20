@@ -1,19 +1,22 @@
 ---
-title: "Partners"
-description: "The organisations NIC Djibouti works with."
-updated: 2026-12-20
-placeholder: true
+title: "Partners and Institutions"
+description: "Discover the institutions and organisations in Djibouti's digital ecosystem."
+updated: "2026-12-20"
 ---
 
-NIC Djibouti relies on a network of national and international partners. Placeholder list.
+# Our institutions and digital ecosystem
 
-## National partners
+The development of Djibouti's digital ecosystem relies on the contribution of several national institutions and organisations.
 
-- **Djibouti Telecom**: operator of the .dj registry.
-- Ministry in charge of digital affairs (to be confirmed).
-- The [accredited registrars](/en/registrars).
+## National institutions and organisations
 
-## Internet community
+| Institution | Logo |
+|---|---|
+| **D-Money** — Mobile payment services | ![D-Money logo](/images/partners/d-money.webp) |
+| **Djibouti Telecom** — Telecommunications | ![Djibouti Telecom logo](/images/partners/djibouti-telecom.webp) |
+| **Presidency of the Republic** — Presidential institution | ![Presidency logo](/images/partners/presidence-republique.webp) |
+
+## International Internet community
 
 - **ICANN**: global coordination of domain names.
 - **AFTLD**: association of African domain registries.
@@ -22,4 +25,6 @@ NIC Djibouti relies on a network of national and international partners. Placeho
 
 ## Become a partner
 
-Would you like to work with NIC Djibouti (training, awareness, events)? [Contact us](/en/contact).
+Would you like to collaborate with NIC Djibouti in training, awareness or events?
+
+[Contact us](/en/contact).

@@ -1,22 +1,19 @@
 ---
-title: "Partenaires et institutions"
-description: "Découvrez les institutions et les acteurs de l'écosystème numérique de Djibouti."
-updated: "2026-12-20"
+title: "Partenaires"
+description: "Les organisations avec lesquelles travaille le NIC Djibouti."
+updated: 2026-12-20
+placeholder: true
 ---
 
-# Nos institutions et acteurs du numérique
+Le NIC Djibouti s'appuie sur un réseau de partenaires nationaux et internationaux. Liste provisoire.
 
-Le développement de l'écosystème numérique djiboutien repose sur la contribution de plusieurs institutions et organisations nationales.
+## Partenaires nationaux
 
-## Institutions et acteurs nationaux
+- **Djibouti Telecom** : opérateur du registre .dj.
+- Ministère chargé du numérique (à confirmer).
+- Les [registrars accrédités](/fr/registrars).
 
-| Institution | Logo |
-|---|---|
-| **D-Money** — Services de paiement mobile | ![Logo D-Money](/images/partners/d-money.webp) |
-| **Djibouti Telecom** — Télécommunications | ![Logo Djibouti Telecom](/images/partners/djibouti-telecom.webp) |
-| **Présidence de la République** — Institution présidentielle | ![Logo Présidence de la République](/images/partners/presidence-republique.webp) |
-
-## Communauté Internet internationale
+## Communauté Internet
 
 - **ICANN** : coordination mondiale des noms de domaine.
 - **AFTLD** : association des registres de domaines africains.
@@ -25,6 +22,4 @@ Le développement de l'écosystème numérique djiboutien repose sur la contribu
 
 ## Devenir partenaire
 
-Vous souhaitez collaborer avec le NIC Djibouti dans les domaines de la formation, de la sensibilisation ou de l'organisation d'événements ?
-
-[Contactez-nous](/fr/contact).
+Vous souhaitez collaborer avec le NIC Djibouti (formation, sensibilisation, événements) ? [Contactez-nous](/fr/contact).

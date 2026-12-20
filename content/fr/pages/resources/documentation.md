@@ -6,8 +6,6 @@ order: 2
 placeholder: false
 ---
 
-# Centre de documentation NIC Djibouti
-
 Bienvenue dans le centre de documentation du NIC Djibouti.
 
 Cette rubrique rassemble les informations utiles aux titulaires de noms de domaine, aux bureaux d'enregistrement (registrars) et aux partenaires techniques pour comprendre et utiliser les services liés à l'extension nationale `.dj`.

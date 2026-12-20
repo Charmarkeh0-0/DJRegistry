@@ -6,8 +6,6 @@ order: 2
 placeholder: false
 ---
 
-# NIC Djibouti Documentation Centre
-
 Welcome to the NIC Djibouti Documentation Centre.
 
 This section brings together useful information for domain holders, registrars and technical partners to understand and use services related to the national `.dj` extension.

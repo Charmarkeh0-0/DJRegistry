@@ -32,3 +32,7 @@ next-env.d.ts
 
 # Contracts and legal documents: kept locally, never committed
 docs/legal/*.pdf
+
+# Editor/manual backup files
+*.backup
+*.backup-*

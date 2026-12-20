@@ -6,8 +6,6 @@ order: 5
 placeholder: false
 ---
 
-# Domain Names and DNS Glossary
-
 | Term | Full name | Definition |
 |---|---|---|
 | A | IPv4 Address | Maps a domain name to an IPv4 address. |

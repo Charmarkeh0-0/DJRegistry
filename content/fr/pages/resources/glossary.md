@@ -6,8 +6,6 @@ order: 5
 placeholder: false
 ---
 
-# Glossaire des noms de domaine et du DNS
-
 | Terme | Signification | Définition |
 |---|---|---|
 | A | IPv4 Address | Associe un nom de domaine à une adresse IPv4. |

@@ -36,7 +36,7 @@ export function ContentPage({
         : currentPath === "resources/faq"
           ? "/images/banners/grand-bara.jpg"
           : currentPath === "resources/downloads"
-            ? "/images/banners/downloads-banner.png"
+            ? "/images/banners/downloads.jpg"
             : undefined;
 
   return (
@@ -64,8 +64,8 @@ export function ContentPage({
           }
         >
           {hasMenu && (
-            <aside className="resource-sidebar">
-              <h2 className="resource-sidebar-title">
+            <nav aria-labelledby="section-menu-title" className="resource-sidebar">
+              <h2 id="section-menu-title" className="resource-sidebar-title">
                 {dict.content.inThisSection}
               </h2>
 
@@ -92,7 +92,7 @@ export function ContentPage({
                   );
                 })}
               </ul>
-            </aside>
+            </nav>
           )}
 
           <MarkdownBody locale={locale} dict={dict} page={page} />
@@ -113,7 +113,6 @@ export function MarkdownBody({
 }) {
   return (
     <article className="resource-article min-w-0">
-
       <div
         className="prose resource-prose mt-6"
         dangerouslySetInnerHTML={{ __html: page.html }}

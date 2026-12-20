@@ -6,16 +6,29 @@ order: 1
 placeholder: true
 ---
 
-These questions and answers are placeholders.
+Find answers to the most common questions about .dj domain names.
 
-## What is a .dj domain name?
+<div class="faq-list">
 
-Placeholder answer.
+<details class="faq-item">
+<summary><span>What is a .dj domain name?</span></summary>
+<div class="faq-answer">
+<p>Placeholder answer.</p>
+</div>
+</details>
 
-## How do I register a .dj name?
+<details class="faq-item">
+<summary><span>How do I register a .dj name?</span></summary>
+<div class="faq-answer">
+<p>Placeholder answer: go through an <a href="/en/registrars">accredited registrar</a>.</p>
+</div>
+</details>
 
-Placeholder answer: go through an [accredited registrar](/en/registrars).
+<details class="faq-item">
+<summary><span>What is WHOIS?</span></summary>
+<div class="faq-answer">
+<p>Placeholder answer: a public service to look up information about a registered name. <a href="/en/whois">Run a WHOIS lookup</a>.</p>
+</div>
+</details>
 
-## What is WHOIS?
-
-Placeholder answer: a public service to look up information about a registered name. [Run a WHOIS lookup](/en/whois).
+</div>

@@ -6,16 +6,29 @@ order: 1
 placeholder: true
 ---
 
-Ces questions et réponses sont provisoires.
+Découvrez les réponses aux questions les plus fréquentes concernant les noms de domaine .dj.
 
-## Qu'est-ce qu'un nom de domaine en .dj ?
+<div class="faq-list">
 
-Réponse provisoire.
+<details class="faq-item">
+<summary><span>Qu'est-ce qu'un nom de domaine en .dj ?</span></summary>
+<div class="faq-answer">
+<p>Réponse provisoire.</p>
+</div>
+</details>
 
-## Comment enregistrer un nom en .dj ?
+<details class="faq-item">
+<summary><span>Comment enregistrer un nom en .dj ?</span></summary>
+<div class="faq-answer">
+<p>Réponse provisoire : passez par un <a href="/fr/registrars">registrar accrédité</a>.</p>
+</div>
+</details>
 
-Réponse provisoire : passez par un [registrar accrédité](/fr/registrars).
+<details class="faq-item">
+<summary><span>Qu'est-ce que le WHOIS ?</span></summary>
+<div class="faq-answer">
+<p>Réponse provisoire : un service public pour consulter les informations d'un nom enregistré. <a href="/fr/whois">Faire une recherche WHOIS</a>.</p>
+</div>
+</details>
 
-## Qu'est-ce que le WHOIS ?
-
-Réponse provisoire : un service public pour consulter les informations d'un nom enregistré. [Faire une recherche WHOIS](/fr/whois).
+</div>

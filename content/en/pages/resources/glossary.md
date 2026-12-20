@@ -1,4 +1,3 @@
-
 ---
 title: "Domain Names and DNS Glossary"
 description: "Reference guide to technical terms related to domain names, DNS, DNSSEC and the .dj registry."

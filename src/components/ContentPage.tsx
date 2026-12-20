@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -8,7 +7,6 @@ import { Breadcrumbs, type Crumb } from "./Breadcrumbs";
 import { PageBanner } from "./PageBanner";
 import { PlaceholderNotice } from "./PlaceholderNotice";
 
-/** Layout for Markdown pages: banner, breadcrumbs, optional section menu, body, last update. */
 export function ContentPage({
   locale,
   dict,
@@ -25,15 +23,19 @@ export function ContentPage({
   const hasMenu = section.length > 1;
   const currentPath = page.slug.join("/");
 
-  // Images dedicated to Documentation, Glossary and FAQ.
-  // All other pages keep their existing banner behavior.
+  const isWideResourcePage = [
+    "resources/documentation",
+    "resources/glossary",
+    "resources/faq",
+  ].includes(currentPath);
+
   const bannerImage =
     currentPath === "resources/documentation"
-      ? "/images/banners/resources.jpeg"
+      ? "/images/banners/data-center.jpg"
       : currentPath === "resources/glossary"
-        ? "/images/banners/whois.jpeg"
+        ? "/images/banners/lac-assal.jpg"
         : currentPath === "resources/faq"
-          ? "/images/banners/get-a-domain.jpeg"
+          ? "/images/banners/grand-bara.jpg"
           : undefined;
 
   return (
@@ -46,26 +48,27 @@ export function ContentPage({
         placeholderLabel={dict.content.imagePlaceholder}
       />
 
-      <div className="mx-auto max-w-6xl px-4 py-8">
+      <div
+        className={`resource-page mx-auto w-full px-4 py-8 sm:px-6 lg:px-8 ${
+          isWideResourcePage ? "max-w-[1600px]" : "max-w-6xl"
+        }`}
+      >
         <Breadcrumbs items={breadcrumbs} label={dict.nav.breadcrumb} />
 
         <div
           className={
             hasMenu
-              ? "mt-6 grid gap-8 lg:grid-cols-[14rem_1fr]"
-              : "mt-6"
+              ? "mt-8 grid grid-cols-1 gap-7 lg:grid-cols-[260px_minmax(0,1fr)]"
+              : "mt-8"
           }
         >
           {hasMenu && (
-            <nav aria-labelledby="section-menu-title">
-              <h2
-                id="section-menu-title"
-                className="text-sm font-semibold uppercase tracking-wide text-muted"
-              >
+            <aside className="resource-sidebar">
+              <h2 className="resource-sidebar-title">
                 {dict.content.inThisSection}
               </h2>
 
-              <ul className="mt-3 space-y-1 border-l border-line">
+              <ul className="resource-sidebar-list">
                 {section.map((item) => {
                   const path = item.slug.join("/");
                   const current = path === currentPath;
@@ -75,19 +78,20 @@ export function ContentPage({
                       <Link
                         href={`/${locale}/${path}`}
                         aria-current={current ? "page" : undefined}
-                        className={`-ml-px block border-l-2 px-3 py-1 text-sm ${
-                          current
-                            ? "border-primary-700 font-semibold text-primary-700"
-                            : "border-transparent text-ink hover:text-primary-700"
+                        className={`resource-sidebar-link ${
+                          current ? "is-active" : ""
                         }`}
                       >
-                        {item.title}
+                        <span>{item.title}</span>
+                        <span aria-hidden="true" className="resource-sidebar-arrow">
+                          →
+                        </span>
                       </Link>
                     </li>
                   );
                 })}
               </ul>
-            </nav>
+            </aside>
           )}
 
           <MarkdownBody locale={locale} dict={dict} page={page} />
@@ -97,7 +101,6 @@ export function ContentPage({
   );
 }
 
-/** Body of a Markdown page: placeholder notice, text, last update. */
 export function MarkdownBody({
   locale,
   dict,
@@ -108,17 +111,17 @@ export function MarkdownBody({
   page: Page;
 }) {
   return (
-    <article className="max-w-3xl">
+    <article className="resource-article min-w-0">
       {page.placeholder && (
         <PlaceholderNotice text={dict.content.placeholderNotice} />
       )}
 
       <div
-        className="prose mt-6"
+        className="prose resource-prose mt-6"
         dangerouslySetInnerHTML={{ __html: page.html }}
       />
 
-      <p className="mt-10 text-sm text-muted">
+      <p className="resource-updated">
         {format(dict.content.updated, {
           date: formatDate(page.updated, locale),
         })}

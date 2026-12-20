@@ -72,15 +72,18 @@ Il doit être **bilingue (FR/EN)**, accessible, rapide, sécurisé et maintenabl
 ├── Accueil              Barre de recherche, messages clés, dernières actualités
 ├── Recherche de domaine Disponibilité + suggestions + lien vers les registrars
 ├── WHOIS / RDAP         Formulaire, résultats, anti-abus
-├── Obtenir un .dj       Fonctionnement, éligibilité, zones de second niveau (.com.dj…)
-├── Registrars           Annuaire · Devenir registrar
-├── Politiques           Charte de nommage · Règles d'enregistrement & noms réservés
+├── Obtenir un .dj       Fonctionnement · Extensions .dj (.com.dj…) · Renouvellement & transfert
+├── Registrars           Espace registrar · Annuaire · Devenir registrar
+├── Ressources & Politiques  Une seule page d'accueil :
+│     Politiques         Charte de nommage · Règles d'enregistrement & noms réservés
 │                        · Résolution des litiges · Protection des données · CGU
-├── Ressources           FAQ · Documentation (dont DNSSEC) · Téléchargements
+│                        · Lutte contre les abus · Utilisation acceptable
+│     Ressources         FAQ · Documentation · Glossaire · DNS & DNSSEC · Téléchargements
 ├── Actualités           Liste, articles, RSS
 ├── Statistiques         (Phase 3)
 ├── À propos             Le domaine .dj, gouvernance, partenaires
 ├── Contact
+├── Connexion            Connexion registrar (formulaire seul, branché en Phase 4)
 └── Mentions légales · Confidentialité · Accessibilité
 ```
 
@@ -98,7 +101,7 @@ Il doit être **bilingue (FR/EN)**, accessible, rapide, sécurisé et maintenabl
 | Déploiement | **Script de déploiement** (build, copie, redémarrage) + **Nginx** (TLS, limitation de débit) | Simple, aucun outil supplémentaire sur le serveur |
 | CI | **GitHub Actions** | Lint, types, tests, build à chaque pull request |
 
-Les choix définitifs sont consignés sous forme d'ADR dans `docs/adr/`. Le script de déploiement (`scripts/deploy.sh`) prend le serveur cible en paramètre ; il peut donc aussi déployer sur un serveur de test si l'on en dispose.
+Les choix définitifs sont consignés sous forme d'ADR dans `docs/adr/`. Le script de déploiement (`scripts/deploy.sh`, à écrire) prend le serveur cible en paramètre. En attendant, un serveur de test cPanel (**dgstest.dj**, HTTPS) héberge le site : `npm run package:cpanel` produit un zip à téléverser ([runbook](docs/runbooks/deploy-cpanel.md)).
 
 ```
 Internet → Nginx (TLS, limitation de débit) → Next.js (Node.js)
@@ -163,7 +166,7 @@ Le WS6 doit être porté hors de l'équipe de développement (communication/juri
 
 Pas de dates. Tailles : **S** ≈ quelques semaines, **M** ≈ 1 à 2 mois, **L** ≈ plus de 2 mois.
 
-> **État actuel (2026-12-16) : Phase 1 en cours — le site fonctionne en local avec des textes provisoires.** La Phase 0 n'attend plus que la première exécution de la CI sur GitHub et la vérification de l'analyse comparative. Détail par épopée dans la colonne Statut du §8.
+> **État actuel (2026-12-20) : Phase 1 en cours — le site fonctionne en local et sur le serveur de test dgstest.dj ; la plupart des textes sont encore provisoires ([inventaire du contenu](docs/content-inventory.md)).** La Phase 0 n'attend plus que la vérification de l'analyse comparative, la protection de branche et les responsables du contenu. Détail par épopée dans la colonne Statut du §8.
 
 **Phase 0 — Mise en place (S)** — 🟡 en cours
 Dépôt, modèles, CI sur une application vide ; premiers ADR ; guide de marque NIC Djibouti ; wireframes ; infrastructure demandée à la DSI ; inventaire du contenu lancé avec le juridique.
@@ -172,18 +175,20 @@ Dépôt, modèles, CI sur une application vide ; premiers ADR ; guide de marque 
 *Avancement :*
 - ✅ Dépôt, conventions, modèles ([CONTRIBUTING.md](CONTRIBUTING.md)), CODEOWNERS (responsables fictifs à remplacer).
 - ✅ ADR 0001 à 0005 ([docs/adr/](docs/adr/)).
-- ✅ Workflow CI ; lint, types, tests et build passent en local. Première exécution sur GitHub au prochain push ; protection de branche encore à configurer.
+- ✅ Workflow CI (lint, types, tests, build) ; vérifier qu'il s'exécute sur GitHub (onglet Actions). Protection de branche encore à configurer : un push direct sur `main` a cassé le build une fois (2026-12-20).
 - ✅ Wireframes validés ([docs/design/wireframes.md](docs/design/wireframes.md)).
 - 🟡 Guide de marque, user stories et analyse comparative rédigés ([docs/design/](docs/design/)). Analyse comparative à vérifier sur les sites ; versions SVG du logo nécessaires.
-- ✅ Serveur prêt chez Djibouti Telecom (le déploiement viendra plus tard, en Phase 2).
-- ⏸ Responsables du contenu, contact juridique et inventaire du contenu : reportés jusqu'à ce que la première version du site fonctionne. D'ici là, tous les textes sont des **textes provisoires**.
+- ✅ Serveur prêt chez Djibouti Telecom (le déploiement viendra plus tard, en Phase 2). Serveur de test cPanel dgstest.dj en service.
+- 🟡 Inventaire du contenu rédigé ([docs/content-inventory.md](docs/content-inventory.md)) : 12 pages à rédiger, 10 brouillons à confirmer, des documents à produire. Responsables du contenu et contact juridique encore à nommer.
 
 **Phase 1 — MVP (L)** — 🟡 en cours
 Squelette Next.js FR/EN ; design system ; structure de `content/` ; adaptateur registre + mock ; recherche de disponibilité ; WHOIS/RDAP avec limitation de débit et captcha ; annuaire des registrars ; politiques, FAQ, actualités, à propos, contact, pages légales.
 *Terminée quand :* toutes les pages existent en FR et EN et fonctionnent en local, la recherche et le WHOIS fonctionnent avec le mock, les tests passent.
 
 *Avancement :*
-- ✅ Toutes les pages de l'arborescence (§4) existent en FR et EN avec des **textes provisoires**, sauf Statistiques (Phase 3).
+- ✅ Toutes les pages de l'arborescence (§4) existent en FR et EN, sauf Statistiques (Phase 3). Politiques et ressources partagent une même page d'accueil.
+- ✅ Brouillons rédigés à partir du contrat registre-registrar et de registres comparables : abus, utilisation acceptable, renouvellement & transfert, devenir registrar, DNS & DNSSEC, téléchargements. Glossaire et documentation rédigés. Les points à confirmer figurent dans l'inventaire du contenu.
+- ✅ Design : bandeaux photo, accueil avec animation réseau, carte de Djibouti dans le pied de page, logo Djibouti Telecom, logos des partenaires, espace registrar et page de connexion (formulaire seul).
 - ✅ La recherche de domaine et le WHOIS fonctionnent avec le registre simulé (essayez `example.dj`, `boutique.dj`, `nic.dj`), aussi en JSON via `/api/search` et `/api/whois`.
 - ✅ Le contenu de `content/` est vérifié par des tests : mêmes fichiers en FR et EN, en-têtes valides, liste des registrars valide.
 - ✅ 43 tests unitaires ; lint, types et build passent.
@@ -214,7 +219,7 @@ Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifian
 | E-04 | Analyse comparative & user stories | WS2 | 0 | 🟡 |
 | E-05 | Wireframes & maquettes | WS2 | 0 | ✅ |
 | E-06 | Demande d'infrastructure (DSI DT) | WS1 | 0 | ✅ |
-| E-07 | Inventaire du contenu | WS6 | 0 | ⬜ (après la première version) |
+| E-07 | Inventaire du contenu | WS6 | 0 | 🟡 |
 | E-08 | Squelette applicatif (Next.js) | WS1, WS3 | 1 | ✅ |
 | E-09 | Internationalisation FR/EN | WS3 | 1 | ✅ |
 | E-10 | Design system & mise en page | WS2, WS3 | 1 | 🟡 |
@@ -226,7 +231,7 @@ Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifian
 | E-16 | Politiques, FAQ, documentation | WS3, WS6 | 1 | ✅ |
 | E-17 | Actualités & RSS | WS3 | 1 | 🟡 |
 | E-18 | À propos, contact, pages légales | WS3, WS6 | 1 | 🟡 |
-| E-19 | Script de déploiement & configuration du serveur | WS1 | 2 | ⬜ |
+| E-19 | Script de déploiement & configuration du serveur | WS1 | 2 | 🟡 (paquet de test cPanel fait) |
 | E-20 | Tests e2e & accessibilité | WS7 | 1 | ⬜ |
 | E-21 | Audit de sécurité | WS7 | 2 | ⬜ |
 | E-22 | Performance & SEO | WS3, WS7 | 2 | ⬜ |
@@ -274,6 +279,8 @@ Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifian
 | Calendrier et accès à l'API CoCCA inconnus | Adaptateur + mock ; valider l'interface tôt |
 | Textes juridiques longs à rédiger et valider | Démarrer le WS6 en Phase 0, nommer un contact juridique |
 | Petite équipe, départs possibles | ADR, README, runbooks, relectures de code |
+| Documents confidentiels poussés sur Git (contrats signés, tarifs) | `docs/legal/*.pdf` ignorés par Git ; modèles publics sans tarifs ; purger les anciennes copies de l'historique Git |
+| Push directs sur `main` qui cassent le site | Protection de branche, pull requests avec CI au vert |
 | Délais de mise à disposition de l'infrastructure | Demande dès la Phase 0 |
 | Capacité de traduction | Contrôle de complétude FR/EN en CI |
 | Aspiration du WHOIS | Limitation de débit, captcha, minimisation des données |
@@ -287,6 +294,8 @@ Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifian
 5. Qui valide le contenu ?
 6. La loi djiboutienne sur la protection des données encadre-t-elle l'affichage WHOIS ?
 7. Contacts officiels pour les registrars, les abus et la presse ?
+8. Période de grâce, délai de transfert, délais de traitement des abus et de recours (rédigés d'après le contrat registre-registrar) ?
+9. DNSSEC est-il obligatoire pour les registrars ?
 
 ---
 

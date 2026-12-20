@@ -72,15 +72,18 @@ To be re-checked in Phase 0.
 ├── Home                 Search bar, key messages, latest news
 ├── Domain search        Availability + suggestions + link to registrars
 ├── WHOIS / RDAP         Lookup form, results, anti-abuse
-├── Get a .dj domain     How it works, eligibility, second-level zones (.com.dj…)
-├── Registrars           Directory · Become a registrar
-├── Policies             Naming charter · Registration rules & reserved names
+├── Get a .dj domain     How it works · .dj extensions (.com.dj…) · Renewal & transfer
+├── Registrars           Registrar area · Directory · Become a registrar
+├── Resources & Policies One hub page:
+│     Policies           Naming charter · Registration rules & reserved names
 │                        · Dispute resolution · Data protection · Terms
-├── Resources            FAQ · Documentation (incl. DNSSEC) · Downloads
+│                        · Abuse · Acceptable use
+│     Resources          FAQ · Documentation · Glossary · DNS & DNSSEC · Downloads
 ├── News                 List, articles, RSS
 ├── Statistics           (Phase 3)
 ├── About                The .dj domain, governance, partners
 ├── Contact
+├── Login                Registrar login (form only, connected in Phase 4)
 └── Legal notice · Privacy · Accessibility
 ```
 
@@ -98,7 +101,7 @@ To be re-checked in Phase 0.
 | Deployment | **Deploy script** (build, copy, restart) + **Nginx** (TLS, rate limiting) | Simple, no extra tooling on the server |
 | CI | **GitHub Actions** | Lint, typecheck, tests, build on every pull request |
 
-Final choices are recorded as ADRs in `docs/adr/`. The deploy script (`scripts/deploy.sh`) takes the target server as a parameter, so it can also deploy to a test server if one becomes available.
+Final choices are recorded as ADRs in `docs/adr/`. The deploy script (`scripts/deploy.sh`, to write) takes the target server as a parameter. Meanwhile, a cPanel test server (**dgstest.dj**, HTTPS) runs the site: `npm run package:cpanel` builds a zip to upload ([runbook](docs/runbooks/deploy-cpanel.md)).
 
 ```
 Internet → Nginx (TLS, rate limiting) → Next.js (Node.js)
@@ -163,7 +166,7 @@ WS6 should be owned outside the dev team (communication/legal) and start in Phas
 
 No dates. Sizes: **S** ≈ weeks, **M** ≈ 1–2 months, **L** ≈ 2+ months.
 
-> **Current status (2026-12-16): Phase 1 in progress — the site runs locally with placeholder content.** Phase 0 only waits for the first GitHub CI run and the benchmark check. Epic-level detail in the Status column of §8.
+> **Current status (2026-12-20): Phase 1 in progress — the site runs locally and on the dgstest.dj test server; most texts are still placeholders ([content inventory](docs/content-inventory.md)).** Phase 0 only waits for the benchmark check, branch protection and content owners. Epic-level detail in the Status column of §8.
 
 **Phase 0 — Setup (S)** — 🟡 in progress
 Repo, templates, CI on an empty app; initial ADRs; NIC Djibouti brand guide; wireframes; infrastructure requested from DT IT; content inventory started with legal.
@@ -172,18 +175,20 @@ Repo, templates, CI on an empty app; initial ADRs; NIC Djibouti brand guide; wir
 *Progress:*
 - ✅ Repo, conventions, templates ([CONTRIBUTING.md](CONTRIBUTING.md)), CODEOWNERS (placeholder owners to replace).
 - ✅ ADRs 0001–0005 ([docs/adr/](docs/adr/)).
-- ✅ CI workflow; lint, typecheck, tests and build pass locally. First GitHub run on the next push; branch protection still to configure.
+- ✅ CI workflow (lint, typecheck, tests, build); check that it runs on GitHub (Actions tab). Branch protection still to configure: a push straight to `main` broke the build once (2026-12-20).
 - ✅ Wireframes approved ([docs/design/wireframes.md](docs/design/wireframes.md)).
 - 🟡 Brand guide, user stories and benchmark drafted ([docs/design/](docs/design/)). Benchmark to verify on the live sites; SVG logo versions needed.
-- ✅ Server ready at Djibouti Telecom (deployment comes later, in Phase 2).
-- ⏸ Content owners, legal contact and content inventory: postponed until the first version of the site works. Until then, all texts are **placeholders**.
+- ✅ Server ready at Djibouti Telecom (deployment comes later, in Phase 2). cPanel test server dgstest.dj in use.
+- 🟡 Content inventory drafted ([docs/content-inventory.md](docs/content-inventory.md)): 12 pages to write, 10 drafts to confirm, documents to produce. Content owners and legal contact still to name.
 
 **Phase 1 — MVP (L)** — 🟡 in progress
 Next.js skeleton with FR/EN; design system; `content/` structure; registry adapter + mock; availability search; WHOIS/RDAP with rate limiting & captcha; registrar directory; policies, FAQ, news, about, contact, legal pages.
 *Done when:* all pages exist in FR and EN and run locally, search and WHOIS work against the mock, tests pass.
 
 *Progress:*
-- ✅ Every page of the site map (§4) exists in FR and EN with **placeholder** content, except Statistics (Phase 3).
+- ✅ Every page of the site map (§4) exists in FR and EN, except Statistics (Phase 3). Policies and resources share one hub page.
+- ✅ Drafts written from the registry-registrar agreement and comparable registries: abuse, acceptable use, renewal & transfer, become a registrar, DNS & DNSSEC, downloads. Glossary and documentation written. Facts to confirm are listed in the content inventory.
+- ✅ Design: photo banners, hero with network animation, Djibouti map in the footer, Djibouti Telecom logo, partner logos, registrar area and login page (form only).
 - ✅ Domain search and WHOIS work against the mock registry (try `example.dj`, `boutique.dj`, `nic.dj`), also as JSON at `/api/search` and `/api/whois`.
 - ✅ Content in `content/` is checked by tests: same files in FR and EN, valid frontmatter, valid registrar list.
 - ✅ 43 unit tests; lint, typecheck and build pass.
@@ -214,7 +219,7 @@ Each epic becomes a GitHub milestone or parent issue. IDs are never reused. Stat
 | E-04 | Benchmark & user stories | WS2 | 0 | 🟡 |
 | E-05 | Wireframes & mockups | WS2 | 0 | ✅ |
 | E-06 | Infrastructure request (DT IT) | WS1 | 0 | ✅ |
-| E-07 | Content inventory | WS6 | 0 | ⬜ (after the first version) |
+| E-07 | Content inventory | WS6 | 0 | 🟡 |
 | E-08 | App skeleton (Next.js) | WS1, WS3 | 1 | ✅ |
 | E-09 | FR/EN internationalisation | WS3 | 1 | ✅ |
 | E-10 | Design system & layout | WS2, WS3 | 1 | 🟡 |
@@ -226,7 +231,7 @@ Each epic becomes a GitHub milestone or parent issue. IDs are never reused. Stat
 | E-16 | Policies, FAQ, documentation | WS3, WS6 | 1 | ✅ |
 | E-17 | News & RSS | WS3 | 1 | 🟡 |
 | E-18 | About, contact, legal pages | WS3, WS6 | 1 | 🟡 |
-| E-19 | Deploy script & server setup | WS1 | 2 | ⬜ |
+| E-19 | Deploy script & server setup | WS1 | 2 | 🟡 (cPanel test package done) |
 | E-20 | E2E & accessibility tests | WS7 | 1 | ⬜ |
 | E-21 | Security audit | WS7 | 2 | ⬜ |
 | E-22 | Performance & SEO | WS3, WS7 | 2 | ⬜ |
@@ -274,6 +279,8 @@ Each epic becomes a GitHub milestone or parent issue. IDs are never reused. Stat
 | CoCCA timeline and API access unknown | Adapter + mock; agree on the interface early |
 | Legal texts slow to write and validate | Start WS6 in Phase 0, name a legal contact |
 | Small team, people may leave | ADRs, README, runbooks, code reviews |
+| Confidential documents pushed to Git (signed contracts, prices) | `docs/legal/*.pdf` ignored by Git; public templates without prices; purge old copies from Git history |
+| Direct pushes to `main` breaking the site | Branch protection, pull requests with green CI |
 | Infrastructure provisioning delays | Request it in Phase 0 |
 | Translation capacity | FR/EN completeness check in CI |
 | WHOIS scraping | Rate limiting, captcha, data minimisation |
@@ -287,6 +294,8 @@ Each epic becomes a GitHub milestone or parent issue. IDs are never reused. Stat
 5. Who approves content?
 6. Does Djiboutian data-protection law constrain WHOIS display?
 7. Official contacts for registrars, abuse and press?
+8. Grace period, transfer delay, abuse response times and appeal deadlines (drafted from the registry-registrar agreement)?
+9. Is DNSSEC mandatory for registrars?
 
 ---
 

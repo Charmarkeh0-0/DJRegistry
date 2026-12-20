@@ -5,7 +5,6 @@ import { format, formatDate } from "@/i18n/format";
 import type { Page, PageMeta } from "@/lib/content";
 import { Breadcrumbs, type Crumb } from "./Breadcrumbs";
 import { PageBanner } from "./PageBanner";
-import { PlaceholderNotice } from "./PlaceholderNotice";
 
 export function ContentPage({
   locale,
@@ -36,7 +35,9 @@ export function ContentPage({
         ? "/images/banners/lac-assal.jpg"
         : currentPath === "resources/faq"
           ? "/images/banners/grand-bara.jpg"
-          : undefined;
+          : currentPath === "resources/downloads"
+            ? "/images/banners/downloads-banner.png"
+            : undefined;
 
   return (
     <>
@@ -112,9 +113,6 @@ export function MarkdownBody({
 }) {
   return (
     <article className="resource-article min-w-0">
-      {page.placeholder && (
-        <PlaceholderNotice text={dict.content.placeholderNotice} />
-      )}
 
       <div
         className="prose resource-prose mt-6"

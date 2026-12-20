@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { PlaceholderNotice } from "@/components/PlaceholderNotice";
 import { getDictionary } from "@/i18n/dictionaries";
 import { formatDate } from "@/i18n/format";
 import { requireLocale } from "@/i18n/locale";
@@ -44,7 +43,6 @@ export default async function NewsArticlePage({ params }: PageProps<"/[locale]/n
           <time dateTime={article.date}>{formatDate(article.date, locale)}</time>
         </p>
         <h1 className="mt-2 text-3xl font-bold text-primary-900 sm:text-4xl">{article.title}</h1>
-        {article.placeholder && <PlaceholderNotice text={dict.content.placeholderNotice} />}
         <div className="prose mt-6" dangerouslySetInnerHTML={{ __html: article.html }} />
       </article>
       <Link href={`/${locale}/news`} className="mt-10 inline-block font-semibold text-primary-700 underline">

@@ -43,8 +43,9 @@ export default async function MarkdownPage({ params }: PageProps<"/[locale]/[...
 
   const breadcrumbs: Crumb[] = [{ label: dict.nav.home, href: `/${locale}` }];
   if (sectionLabel) {
-    // Policies and resources are listed on the /resources hub.
-    breadcrumbs.push({ label: sectionLabel, href: `/${locale}/resources` });
+    // Policies and resources are listed on the /resources hub; domain pages belong to "Get a .dj".
+    const hub = sectionKey === "domains" ? "get-a-domain" : "resources";
+    breadcrumbs.push({ label: sectionLabel, href: `/${locale}/${hub}` });
   }
   breadcrumbs.push({ label: page.title });
 

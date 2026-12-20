@@ -8,8 +8,7 @@ export const zoneDefinitions = [
   { name: "com.dj", open: true },
   { name: "org.dj", open: true },
   { name: "net.dj", open: true },
-  { name: "edu.dj", open: false },
-  { name: "gov.dj", open: false },
+  { name: "info.dj", open: true },
 ] as const;
 
 export type Zone = (typeof zoneDefinitions)[number]["name"];

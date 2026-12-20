@@ -31,7 +31,7 @@ export default async function GetADomainPage({ params }: PageProps<"/[locale]/ge
       <PageBanner
         title={dict.nav.getDomain}
         subtitle={t.subtitle}
-        image="/brand/get-a-dj-picture.jpeg"
+        image="/images/banners/get-a-domain.jpeg"
         imagePosition="center 40%"
         placeholderLabel={dict.content.imagePlaceholder}
       />

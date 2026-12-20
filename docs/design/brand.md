@@ -4,9 +4,11 @@ Status: **draft**, derived from the NIC Djibouti logo. To be validated by manage
 
 ## Logo
 
-![NIC Djibouti logo](../../public/brand/logo-nic-djibouti.jpeg)
+> The site header now uses the Djibouti Telecom logo (`public/images/logos/djibouti-telecom.png`) and the home page the .dj logo (`public/images/logos/dj.png`). The NIC Djibouti logo below is archived; the colours are still derived from it.
 
-File: [`public/brand/logo-nic-djibouti.jpeg`](../../public/brand/logo-nic-djibouti.jpeg) (1600 × 800, white background).
+![NIC Djibouti logo](archive/logo-nic-djibouti.jpeg)
+
+File: [`docs/design/archive/logo-nic-djibouti.jpeg`](archive/logo-nic-djibouti.jpeg) (1600 × 800, white background).
 
 - Always on a **white or very light** background; keep a clear space around it of at least the height of the "N".
 - Minimum width: **160 px** on screen (below that, the emblem details disappear).

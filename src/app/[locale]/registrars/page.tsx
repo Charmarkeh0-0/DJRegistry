@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Form from "next/form";
 import Link from "next/link";
-import { ArrowRightIcon, GlobeIcon, MailIcon, PhoneIcon, ShieldCheckIcon } from "@/components/Icons";
+import { ArrowRightIcon, GlobeIcon, LockIcon, MailIcon, PhoneIcon, ShieldCheckIcon, UserIcon } from "@/components/Icons";
 import { PageBanner } from "@/components/PageBanner";
 import { getDictionary } from "@/i18n/dictionaries";
 import { countryName, format, languageName } from "@/i18n/format";
@@ -33,7 +33,7 @@ export default async function RegistrarsPage({ params, searchParams }: PageProps
       <PageBanner
         title={dict.nav.registrars}
         subtitle={t.subtitle}
-        image="/brand/registrar-picture.jpeg"
+        image="/images/banners/registrars.jpeg"
         imagePosition="center 45%"
         placeholderLabel={dict.content.imagePlaceholder}
       />
@@ -50,7 +50,57 @@ export default async function RegistrarsPage({ params, searchParams }: PageProps
           </Link>
         </div>
 
-        <div className="mt-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <section
+          aria-labelledby="portal-title"
+          className="mt-8 grid overflow-hidden rounded-2xl bg-primary-900 text-white md:grid-cols-[3fr_2fr]"
+        >
+          <div className="flex gap-5 p-8">
+            <span aria-hidden="true" className="flex size-14 shrink-0 items-center justify-center rounded-full bg-white/10">
+              <LockIcon width={28} height={28} />
+            </span>
+            <div>
+              <h2 id="portal-title" className="text-2xl font-bold">
+                {t.portalTitle}
+              </h2>
+              <p className="mt-2 text-white/85">{t.portalText}</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Link
+                  href={`/${locale}/login`}
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 font-semibold text-primary-900 hover:bg-primary-50"
+                >
+                  <UserIcon width={18} height={18} />
+                  {t.portalButton}
+                </Link>
+                <Link
+                  href={`/${locale}/registrars/become-a-registrar`}
+                  className="inline-flex items-center gap-2 rounded-full border-2 border-white/60 px-5 py-2 font-semibold hover:bg-white/10"
+                >
+                  {t.procedureButton}
+                  <ArrowRightIcon />
+                </Link>
+              </div>
+            </div>
+          </div>
+          <div className="border-t border-white/15 bg-primary-700/40 p-8 md:border-t-0 md:border-l">
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-white/70">{t.portalLinksTitle}</h3>
+            <ul className="mt-3 space-y-2">
+              {[
+                { href: `/${locale}/resources/documentation`, label: t.portalLinks.documentation },
+                { href: `/${locale}/resources`, label: t.portalLinks.policies },
+                { href: `/${locale}/contact`, label: t.portalLinks.contact },
+              ].map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="flex items-center gap-2 hover:underline">
+                    <ArrowRightIcon width={16} height={16} className="shrink-0 text-secondary-500" />
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <div className="mt-10 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <h2 className="self-start rounded-full bg-primary-900 px-5 py-2 font-bold text-white">{t.listTitle}</h2>
 
           <Form action={`/${locale}/registrars`} className="flex flex-col gap-3 sm:flex-row sm:items-end">

@@ -34,7 +34,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
       <PageBanner
         title={page.title}
         subtitle={t.subtitle}
-        image="/brand/about-picture.jpeg"
+        image="/images/banners/about.jpeg"
         imagePosition="70% 55%"
         placeholderLabel={dict.content.imagePlaceholder}
       />

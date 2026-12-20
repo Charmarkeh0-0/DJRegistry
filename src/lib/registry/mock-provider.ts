@@ -39,14 +39,14 @@ const registeredDomains: DomainRecord[] = [
     dnssec: false,
   },
   {
-    domain: "ecole.edu.dj",
+    domain: "exemple.info.dj",
     status: ["active"],
     registeredAt: "2018-09-01",
     expiresAt: "2028-09-01",
     updatedAt: "2024-09-02",
     registrar: { id: "registrar-3", name: "Registrar Example 3" },
-    registrant: { kind: "organization", name: "École Exemple" },
-    nameservers: ["ns1.ecole.edu.dj"],
+    registrant: { kind: "organization", name: "Exemple Info" },
+    nameservers: ["ns1.exemple.info.dj"],
     dnssec: true,
   },
 ];
@@ -61,8 +61,7 @@ const reservedDomains = new Set([
   "com.dj",
   "org.dj",
   "net.dj",
-  "edu.dj",
-  "gov.dj",
+  "info.dj",
 ]);
 
 const byName = new Map(registeredDomains.map((record) => [record.domain, record]));

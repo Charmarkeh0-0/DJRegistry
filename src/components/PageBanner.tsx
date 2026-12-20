@@ -17,7 +17,7 @@ export function PageBanner({
 }: {
   title: string;
   subtitle?: string;
-  /** Path under public/, e.g. "/brand/about-picture.jpeg". */
+  /** Path under public/, e.g. "/images/banners/about.jpeg". */
   image?: string;
   /** CSS object-position, to keep the interesting part of the photo visible. */
   imagePosition?: string;

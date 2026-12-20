@@ -19,7 +19,7 @@ export default async function NewsPage({ params }: PageProps<"/[locale]/news">) 
       <PageBanner
         title={dict.news.title}
         subtitle={dict.news.intro}
-        image="/brand/news-picture.jpeg"
+        image="/images/banners/news.jpeg"
         imagePosition="center 40%"
         placeholderLabel={dict.content.imagePlaceholder}
       />

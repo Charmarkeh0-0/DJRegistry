@@ -1,12 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { DomainSearchForm } from "@/components/DomainSearchForm";
-import { ArrowRightIcon, BuildingIcon, CalendarIcon, GlobeIcon } from "@/components/Icons";
+import { ArrowRightIcon } from "@/components/Icons";
+import { NetworkBackdrop, NetworkHub } from "@/components/NetworkBackdrop";
 import { NewsCard } from "@/components/NewsCard";
 import { getDictionary } from "@/i18n/dictionaries";
 import { requireLocale } from "@/i18n/locale";
 import { listNews } from "@/lib/content";
-import { homeStats } from "@/lib/stats";
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const locale = requireLocale((await params).locale);
@@ -18,13 +18,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const [brandFirst, ...brandRestWords] = dict.site.name.split(" ");
   const brandRest = brandRestWords.join(" ");
 
-  const number = new Intl.NumberFormat(locale);
-  const stats = [
-    { key: "domains", Icon: GlobeIcon, value: number.format(homeStats.domains), label: home.stats.domains },
-    { key: "registrars", Icon: BuildingIcon, value: number.format(homeStats.registrars), label: home.stats.registrars },
-    { key: "years", Icon: CalendarIcon, value: number.format(homeStats.years), label: home.stats.years },
-  ];
-
   const cards = [
     { ...home.cards.getDomain, href: `/${locale}/get-a-domain` },
     { ...home.cards.registrars, href: `/${locale}/registrars` },
@@ -33,86 +26,69 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
   return (
     <>
-      <section className="relative isolate overflow-hidden">
-        {/* Decorative background: Djibouti port and flag. */}
-        <Image
-          src="/brand/hero-wallpaper.png"
-          alt=""
-          fill
-          sizes="100vw"
-          loading="eager"
-          fetchPriority="high"
-          className="-z-20 object-cover object-[70%_center]"
-        />
-        {/*
-          White fade that keeps the text readable while the photo stays visible behind the stats:
-          top-to-bottom on small screens, left-to-right on large screens.
-        */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-linear-to-b from-white/90 via-white/80 via-55% to-white/10 lg:bg-linear-to-r lg:from-white/95 lg:via-white/60 lg:via-35% lg:to-transparent lg:to-60%"
-        />
+      <section className="relative isolate overflow-hidden bg-linear-to-br from-white via-primary-50/60 to-primary-50">
+        {/* Decorative background: a network with travelling packets, two drifting colour glows, a wave. */}
+        <div aria-hidden="true" className="absolute inset-0 -z-10">
+          {/* Fainter on the left, behind the text. */}
+          <NetworkBackdrop className="absolute inset-0 h-full w-full mask-[linear-gradient(to_right,rgb(0_0_0/0.35),black_65%)]" />
+          <div className="absolute -top-32 right-[-10%] size-[34rem] rounded-full bg-primary-500/25 blur-3xl motion-safe:animate-drift" />
+          <div className="absolute -bottom-40 left-[-8%] size-[28rem] rounded-full bg-secondary-500/20 blur-3xl motion-safe:animate-drift [animation-delay:-9s]" />
+          <svg className="absolute inset-x-0 bottom-0 h-16 w-full sm:h-24" viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0 80C240 30 480 30 720 70s480 50 720 0v50H0Z" fill="var(--color-primary-600)" opacity="0.08" />
+            <path d="M0 100c300-40 560-30 820 0s420 20 620-10v30H0Z" fill="var(--color-secondary-500)" opacity="0.12" />
+          </svg>
+        </div>
 
-        <div className="mx-auto max-w-6xl px-4 pb-12 pt-12 sm:pb-16 sm:pt-16">
-          <h1 className="text-5xl font-extrabold tracking-tight sm:text-7xl">
-            <span className="text-primary-900">{brandFirst}</span>{" "}
-            <span className="text-secondary-500">{brandRest}</span>
-          </h1>
-          <p className="mt-3 max-w-2xl text-2xl font-bold text-primary-900 sm:text-3xl">{home.heroTitle}</p>
-          <p className="mt-2 max-w-2xl text-lg text-ink sm:text-xl">{home.heroSubtitle}</p>
-          <div aria-hidden="true" className="mt-5 flex h-1 w-28 overflow-hidden rounded-full">
-            <span className="w-2/3 bg-primary-600" />
-            <span className="flex-1 bg-secondary-500" />
-          </div>
-
-          <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-            <div className="w-full lg:max-w-xl">
+        <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 pb-20 pt-12 sm:pb-24 sm:pt-16 lg:grid-cols-[3fr_2fr]">
+          <div>
+            <h1 className="text-5xl font-extrabold tracking-tight motion-safe:animate-fade-up sm:text-7xl">
+              <span className="text-primary-900">{brandFirst}</span>{" "}
+              <span className="bg-linear-to-r from-secondary-500 to-secondary-700 bg-clip-text text-transparent">
+                {brandRest}
+              </span>
+            </h1>
+            <p className="mt-3 max-w-2xl text-2xl font-bold text-primary-900 motion-safe:animate-fade-up motion-safe:[animation-delay:120ms] sm:text-3xl">
+              {home.heroTitle}
+            </p>
+            <p className="mt-2 max-w-2xl text-lg text-ink motion-safe:animate-fade-up motion-safe:[animation-delay:220ms] sm:text-xl">
+              {home.heroSubtitle}
+            </p>
+            <div aria-hidden="true" className="mt-5 flex h-1 w-28 overflow-hidden rounded-full">
+              <span className="w-2/3 bg-primary-600" />
+              <span className="flex-1 bg-secondary-500" />
+            </div>
+            <div className="mt-8 w-full motion-safe:animate-fade-up motion-safe:[animation-delay:320ms] lg:max-w-xl">
               <DomainSearchForm locale={locale} dict={dict} variant="hero" />
             </div>
-            <ul className="grid grid-cols-3 gap-2 sm:gap-3 lg:max-w-lg">
-              {stats.map(({ key, Icon, value, label }) => (
-                <li
-                  key={key}
-                  // Frosted glass: translucent tinted background, blur of the photo behind, light border.
-                  className="flex flex-col gap-2 rounded-2xl border border-white/60 bg-linear-to-br from-white/30 via-primary-900/20 to-primary-900/40 p-3 text-white shadow-lg shadow-primary-900/20 backdrop-blur-md backdrop-saturate-150 [text-shadow:0_1px_3px_rgb(1_33_80/0.7)] sm:flex-row sm:items-center"
-                >
-                  <Icon width={30} height={30} className="shrink-0" />
-                  <div>
-                    <p className="text-xl font-bold leading-tight sm:text-2xl">+{value}</p>
-                    <p className="text-xs leading-snug text-white/90">{label}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
+          </div>
+
+          {/* The .dj logo at the centre of a slowly turning network hub; decorative, the brand name is in the heading. */}
+          <div aria-hidden="true" className="relative mx-auto aspect-square w-64 sm:w-80 lg:w-full lg:max-w-md">
+            <div className="absolute inset-[8%] rounded-full bg-linear-to-br from-primary-500/40 to-secondary-500/40 blur-2xl motion-safe:animate-halo" />
+            <NetworkHub className="absolute inset-0 h-full w-full motion-safe:animate-spin-slow" />
+            <Image
+              src="/images/logos/dj.png"
+              alt=""
+              width={420}
+              height={393}
+              sizes="(min-width: 1024px) 420px, 320px"
+              loading="eager"
+              fetchPriority="high"
+              className="relative h-full w-full object-contain p-[6%] drop-shadow-xl motion-safe:animate-float"
+            />
           </div>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-6 px-4 py-12 md:grid-cols-3">
-        {cards.map((card) => (
-          <div key={card.href} className="rounded-lg border border-line p-6">
-            <h2 className="text-xl font-semibold text-primary-900">{card.title}</h2>
-            <p className="mt-2 text-muted">{card.text}</p>
-            <Link
-              href={card.href}
-              className="mt-4 inline-flex items-center gap-1 font-semibold text-primary-700 hover:text-primary-900"
-            >
-              {card.link}
-              <ArrowRightIcon />
-            </Link>
-          </div>
-        ))}
-      </section>
-
       <section className="bg-surface">
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 md:grid-cols-2 md:gap-10">
-          <div className="relative aspect-video overflow-hidden rounded-2xl shadow-lg">
+          <div className="group relative aspect-video overflow-hidden rounded-2xl shadow-lg">
             <Image
-              src="/brand/about-picture.jpeg"
+              src="/images/banners/about.jpeg"
               alt=""
               fill
               sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"
-              className="object-cover"
+              className="object-cover transition-transform duration-700 group-hover:scale-105"
             />
           </div>
           <div>
@@ -128,6 +104,25 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             </Link>
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto grid max-w-6xl gap-6 px-4 py-12 md:grid-cols-3">
+        {cards.map((card) => (
+          <div
+            key={card.href}
+            className="rounded-2xl border border-line bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-primary-600 hover:shadow-xl hover:shadow-primary-900/10"
+          >
+            <h2 className="text-xl font-semibold text-primary-900">{card.title}</h2>
+            <p className="mt-2 text-muted">{card.text}</p>
+            <Link
+              href={card.href}
+              className="mt-4 inline-flex items-center gap-1 font-semibold text-primary-700 hover:text-primary-900"
+            >
+              {card.link}
+              <ArrowRightIcon />
+            </Link>
+          </div>
+        ))}
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-12">

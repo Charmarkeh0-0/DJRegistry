@@ -29,7 +29,7 @@ export default async function WhoisPage({ params, searchParams }: PageProps<"/[l
       <PageBanner
         title={dict.nav.whois}
         subtitle={t.intro}
-        image="/brand/who-is-picture.jpeg"
+        image="/images/banners/whois.jpeg"
         imagePosition="right center"
         placeholderLabel={dict.content.imagePlaceholder}
         extraBottom

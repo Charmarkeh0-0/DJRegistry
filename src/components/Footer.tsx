@@ -27,6 +27,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       links: [
         { href: "/resources/faq", label: f.faq },
         { href: "/contact", label: f.contact },
+        { href: "/policies/abuse", label: f.reportAbuse },
         { href: "/news", label: dict.nav.news },
       ],
     },

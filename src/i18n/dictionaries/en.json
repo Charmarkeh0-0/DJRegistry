@@ -15,7 +15,28 @@
     "home": "Home",
     "breadcrumb": "Breadcrumb",
     "language": "Language",
-    "switchLanguageLabel": "Lire cette page en français"
+    "switchLanguageLabel": "Lire cette page en français",
+    "login": "Log in",
+    "sub": {
+      "getDomain": "Get a .dj",
+      "extensions": "The .dj extensions",
+      "renewal": "Renewal and transfer",
+      "search": "Search for a domain",
+      "whois": "WHOIS",
+      "registrarsList": "Accredited registrars",
+      "becomeRegistrar": "Become a registrar",
+      "registrarArea": "Registrar area",
+      "dnssec": "DNS & DNSSEC",
+      "downloads": "Downloads",
+      "documentation": "Documentation",
+      "faq": "FAQ",
+      "glossary": "Glossary",
+      "policies": "Policies",
+      "aboutUs": "Who we are",
+      "governance": "Governance",
+      "partners": "Partners",
+      "contact": "Contact"
+    }
   },
   "footer": {
     "domainTitle": "The .dj domain",
@@ -33,7 +54,8 @@
     "accessibility": "Accessibility",
     "operatedBy": "A Djibouti Telecom service",
     "slogan": "A safe and open Internet for Djibouti",
-    "country": "Republic of Djibouti"
+    "country": "Republic of Djibouti",
+    "reportAbuse": "Report abuse"
   },
   "home": {
     "heroTitle": "Your national domain name registry",
@@ -160,7 +182,16 @@
     "subtitle": "The accredited companies that register your .dj domain name",
     "procedureButton": "See the procedure",
     "listTitle": "List of accredited registrars",
-    "accredited": "Accredited"
+    "accredited": "Accredited",
+    "portalTitle": "Registrar area",
+    "portalText": "Accredited registrars manage their domain names, contacts and account from the NIC Djibouti registration platform.",
+    "portalButton": "Log in",
+    "portalLinksTitle": "Resources for registrars",
+    "portalLinks": {
+      "documentation": "Technical documentation",
+      "policies": "Resources & Policies",
+      "contact": "Registrar support"
+    }
   },
   "news": {
     "title": "News",
@@ -181,7 +212,8 @@
     "sections": {
       "policies": "Policies",
       "resources": "Resources",
-      "registrars": "Registrars"
+      "registrars": "Registrars",
+      "domains": "The .dj domain"
     },
     "imagePlaceholder": "Image coming soon"
   },
@@ -214,7 +246,7 @@
       "conditions": [
         "The name must be unique and follow the NIC rules.",
         "It can contain letters, digits and hyphens.",
-        "Registration lasts from 1 to 10 years."
+        "Registration lasts from 1 to 3 years."
       ],
       "conditionsButton": "See the conditions",
       "stepsTitle": "The steps",
@@ -238,5 +270,18 @@
       "newsletterButton": "Subscribe",
       "newsletterSoon": "Coming soon."
     }
+  },
+  "login": {
+    "title": "Log in",
+    "subtitle": "Access the NIC Djibouti registrar area",
+    "formTitle": "Registrar area",
+    "email": "Username or email address",
+    "password": "Password",
+    "remember": "Stay signed in",
+    "forgot": "Forgot your password?",
+    "button": "Log in",
+    "demoNotice": "Demo page: logging in is not active yet.",
+    "noAccount": "Not a registrar yet?",
+    "becomeLink": "Become an accredited registrar"
   }
 }

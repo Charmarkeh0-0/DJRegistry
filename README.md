@@ -37,6 +37,7 @@ All texts are **placeholders** for now (`placeholder: true` in each file shows a
 - News: `content/{fr,en}/news/<slug>.md`.
 - Registrars: `content/data/registrars.json`.
 - Interface texts (menus, buttons): `src/i18n/dictionaries/{fr,en}.json`.
+- Images and PDFs: `public/images/` and `public/documents/`, lowercase names with hyphens. Only put files there that the site uses: everything in `public/` is publicly downloadable. Drafts and unused images go in `docs/design/drafts/` or `docs/design/archive/`.
 
 Every file must exist in **both** languages with the same name — `npm test` fails otherwise.
 
@@ -54,7 +55,10 @@ The same checks run on every pull request (see [`.github/workflows/ci.yml`](.git
 content/
   fr/  en/             Site content in Markdown (pages, policies, FAQ, news)
   data/                Structured data in JSON/YAML (registrars, navigation, settings)
-public/                Static files served as-is (images, PDFs, downloads)
+public/                Static files served as-is: anything here can be downloaded by visitors
+  images/logos/        Logos (Djibouti Telecom, .dj)
+  images/banners/      Page banner photos, one per page (about.jpeg, whois.jpeg…)
+  documents/           PDFs offered for download
 src/
   app/[locale]/        Public pages, one route tree per language (/fr, /en)
   app/api/search/      Domain availability endpoint
@@ -70,6 +74,8 @@ scripts/               Deploy script and other utilities
 nginx/                 Nginx configuration for the server
 docs/
   adr/                 Architecture Decision Records
+  design/              Brand, wireframes, design drafts and archived images (not published)
+  legal/               Contracts and legal documents (registry-registrar agreement); not published on the site
   runbooks/            Operational procedures (deploy, rollback, incidents)
 .github/
   workflows/           CI (GitHub Actions)

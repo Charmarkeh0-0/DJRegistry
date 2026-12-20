@@ -31,7 +31,7 @@ export default async function ResourcesPage({ params }: PageProps<"/[locale]/res
       <PageBanner
         title={t.title}
         subtitle={t.subtitle}
-        image="/brand/ressources-politic-picture.jpeg"
+        image="/images/banners/resources.jpeg"
         imagePosition="center 35%"
         placeholderLabel={dict.content.imagePlaceholder}
       />

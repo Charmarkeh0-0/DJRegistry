@@ -14,6 +14,7 @@ describe("searchDomain", () => {
       "free-name.com.dj",
       "free-name.org.dj",
       "free-name.net.dj",
+      "free-name.info.dj",
     ]);
   });
 

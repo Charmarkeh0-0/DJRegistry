@@ -1,21 +1,48 @@
 ---
 title: "Downloads"
-description: "Official documents: charter, contracts, forms."
-updated: 2026-12-16
+description: "Forms, policies and technical material to download."
+updated: 2026-12-20
 order: 3
 placeholder: true
 ---
 
-This text is a placeholder. It will be written by the content team and validated before launch.
+Find the official NIC Djibouti documents here. PDF files will be added before launch; until then, links go to the online version where it exists.
 
-## First section
+## Policies
 
-Placeholder text describing this part. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+| Document | Format | Version |
+|---|---|---|
+| [Naming charter](/en/policies/naming-charter) | PDF coming soon | — |
+| [Registration rules and reserved names](/en/policies/registration-rules) | PDF coming soon | — |
+| [Dispute resolution](/en/policies/dispute-resolution) | PDF coming soon | — |
+| [Data protection](/en/policies/data-protection) | PDF coming soon | — |
+| [Terms and conditions](/en/policies/terms) | PDF coming soon | — |
+| [Abuse policy](/en/policies/abuse) | PDF coming soon | — |
+| [Acceptable use](/en/policies/acceptable-use) | PDF coming soon | — |
 
-- First point
-- Second point
-- Third point
+## Registrars
 
-## Second section
+| Document | Format | Version |
+|---|---|---|
+| Accreditation application pack | PDF coming soon | — |
+| Registry-registrar agreement | PDF coming soon | — |
+| Technical guide to connecting to the registry | PDF coming soon | — |
+| "Accredited .dj registrar" logo | PNG / SVG coming soon | — |
 
-Placeholder text. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+## Holders
+
+| Document | Format | Version |
+|---|---|---|
+| Change of holder form | PDF coming soon | — |
+| Complaint form | PDF coming soon | — |
+| "Get a .dj name" guide | PDF coming soon | — |
+
+## Technical material
+
+| Document | Format | Version |
+|---|---|---|
+| Slides: introduction to DNS | PDF coming soon | — |
+| Slides: deploying DNSSEC | PDF coming soon | — |
+| Fact sheet: checking your DNS | PDF coming soon | — |
+
+See also the [DNS & DNSSEC](/en/resources/dns-dnssec) page.

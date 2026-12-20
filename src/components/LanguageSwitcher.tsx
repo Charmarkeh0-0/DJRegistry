@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { type Locale, locales } from "@/i18n/config";
-import { GlobeIcon } from "./Icons";
 
 /**
  * FR | EN toggle. The current language is highlighted; the other one links to the
@@ -23,8 +22,7 @@ export function LanguageSwitcher({
   const pathname = usePathname();
 
   return (
-    <div role="group" aria-label={groupLabel} className="flex items-center gap-1.5">
-      <GlobeIcon className="hidden text-primary-700 sm:block" />
+    <div role="group" aria-label={groupLabel} className="flex items-center">
       <div className="flex rounded-full bg-primary-50 p-0.5 ring-1 ring-line">
         {locales.map((target) => {
           const label = target.toUpperCase();

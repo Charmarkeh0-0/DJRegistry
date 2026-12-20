@@ -1,22 +1,27 @@
 ---
-title: "Partners and Institutions"
-description: "Discover the institutions and organisations in Djibouti's digital ecosystem."
-updated: "2026-12-20"
+title: "Partners"
+description: "The organisations NIC Djibouti works with."
+updated: 2026-12-20
+placeholder: true
 ---
 
-# Our institutions and digital ecosystem
+NIC Djibouti relies on a network of national and international partners. Placeholder list.
 
-The development of Djibouti's digital ecosystem relies on the contribution of several national institutions and organisations.
+## National partners
 
-## National institutions and organisations
+<div class="partner-logos">
+<figure><img src="/images/partners/djibouti-telecom.webp" alt="Djibouti Telecom logo" width="670" height="671" loading="lazy" /><figcaption>Djibouti Telecom</figcaption></figure>
+<figure><img src="/images/partners/presidence-republique.webp" alt="Logo of the Presidency of the Republic" width="470" height="373" loading="lazy" /><figcaption>Presidency of the Republic</figcaption></figure>
+<figure><img src="/images/partners/d-money.webp" alt="D-Money logo" width="804" height="672" loading="lazy" /><figcaption>D-Money</figcaption></figure>
+</div>
 
-| Institution | Logo |
-|---|---|
-| **D-Money** — Mobile payment services | ![D-Money logo](/images/partners/d-money.webp) |
-| **Djibouti Telecom** — Telecommunications | ![Djibouti Telecom logo](/images/partners/djibouti-telecom.webp) |
-| **Presidency of the Republic** — Presidential institution | ![Presidency logo](/images/partners/presidence-republique.webp) |
+- **Djibouti Telecom**: operator of the .dj registry.
+- **Presidency of the Republic**: role to be specified.
+- **D-Money**: mobile payment service (role to be specified).
+- Ministry in charge of digital affairs (to be confirmed).
+- The [accredited registrars](/en/registrars).
 
-## International Internet community
+## Internet community
 
 - **ICANN**: global coordination of domain names.
 - **AFTLD**: association of African domain registries.
@@ -25,6 +30,4 @@ The development of Djibouti's digital ecosystem relies on the contribution of se
 
 ## Become a partner
 
-Would you like to collaborate with NIC Djibouti in training, awareness or events?
-
-[Contact us](/en/contact).
+Would you like to work with NIC Djibouti (training, awareness, events)? [Contact us](/en/contact).

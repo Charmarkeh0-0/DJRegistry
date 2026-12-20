@@ -148,16 +148,6 @@ export const ChevronDownIcon = (props: SVGProps<SVGSVGElement>) => (
   </Icon>
 );
 
-/** Flag of Djibouti (decorative, full colour). */
-export const DjiboutiFlag = (props: SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 30 20" width="30" height="20" aria-hidden="true" focusable="false" {...props}>
-    <rect width="30" height="10" fill="#6ab2e7" />
-    <rect y="10" width="30" height="10" fill="#12ad2b" />
-    <path d="M0 0 17.3 10 0 20Z" fill="#fff" />
-    <path d="m5.8 7.2.7 2.1h2.2l-1.8 1.3.7 2.1-1.8-1.3-1.8 1.3.7-2.1-1.8-1.3h2.2Z" fill="#d7141a" />
-  </svg>
-);
-
 export const UserIcon = (props: SVGProps<SVGSVGElement>) => (
   <Icon {...props}>
     <circle cx="12" cy="8" r="4" />

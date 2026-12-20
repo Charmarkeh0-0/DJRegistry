@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { DjiboutiFlag } from "./Icons";
+import { DjiboutiMap } from "./DjiboutiMap";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const f = dict.footer;
@@ -34,8 +34,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   ];
 
   return (
-    <footer className="mt-16 bg-primary-900 text-white">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-4">
+    <footer className="relative isolate mt-16 overflow-hidden bg-primary-900 text-white">
+      <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-4 lg:pr-72">
+        {/* Map of Djibouti: its own space on large screens, a faint background on smaller ones. */}
+        <DjiboutiMap className="pointer-events-none absolute right-0 top-1/2 -z-10 w-48 -translate-y-1/2 opacity-30 lg:w-64 lg:opacity-100" />
         <div>
           <p className="text-lg font-bold">{dict.site.name}</p>
           <p className="mt-2 text-sm text-white/80">{dict.site.tagline}</p>
@@ -67,15 +69,9 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             <li><Link href={`/${locale}/accessibility`} className="hover:underline">{f.accessibility}</Link></li>
             <li><Link href={`/${locale}/contact`} className="hover:underline">{f.contact}</Link></li>
           </ul>
-          <div className="flex flex-col gap-1 text-white/80 md:items-end">
-            <p className="flex items-center gap-2 font-medium text-white">
-              <DjiboutiFlag className="rounded-sm" />
-              {f.country}
-            </p>
-            <p>
-              © {dict.site.name} — {f.operatedBy}
-            </p>
-          </div>
+          <p className="text-white/80">
+            © {dict.site.name} — {f.operatedBy}
+          </p>
         </div>
       </div>
     </footer>

@@ -37,7 +37,9 @@ export function ContentPage({
           ? "/images/banners/grand-bara.jpg"
           : currentPath === "resources/downloads"
             ? "/images/banners/downloads.jpg"
-            : undefined;
+            : currentPath === "partners"
+              ? "/images/banners/djibouti-telecom.jpg"
+              : undefined;
 
   return (
     <>

@@ -1,0 +1,19 @@
+import Image from "next/image";
+
+export function DjiboutiMap({ className = "" }: { className?: string }) {
+  return (
+    <div
+      aria-hidden="true"
+      className={`overflow-hidden rounded-xl ${className}`}
+    >
+      <Image
+        src="/images/banners/djibouti-digital.png"
+        alt=""
+        width={1280}
+        height={1211}
+        sizes="(min-width: 1024px) 256px, 192px"
+        className="h-auto w-full object-contain motion-safe:animate-[djibouti-map-glow_6s_ease-in-out_infinite]"
+      />
+    </div>
+  );
+}

@@ -1,0 +1,286 @@
+{
+  "site": {
+    "name": "NIC DJ",
+    "tagline": "The official registry for .dj domain names"
+  },
+  "nav": {
+    "getDomain": "Get a .dj",
+    "registrars": "Registrars",
+    "resources": "Resources & Policies",
+    "news": "News",
+    "about": "About",
+    "whois": "WHOIS",
+    "menu": "Menu",
+    "skipToContent": "Skip to content",
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "language": "Language",
+    "switchLanguageLabel": "Lire cette page en français",
+    "login": "Log in",
+    "sub": {
+      "getDomain": "Get a .dj",
+      "extensions": "The .dj extensions",
+      "renewal": "Renewal and transfer",
+      "search": "Search for a domain",
+      "whois": "WHOIS",
+      "registrarsList": "Accredited registrars",
+      "becomeRegistrar": "Become a registrar",
+      "registrarArea": "Registrar area",
+      "dnssec": "DNS & DNSSEC",
+      "downloads": "Downloads",
+      "documentation": "Documentation",
+      "faq": "FAQ",
+      "glossary": "Glossary",
+      "policies": "Policies",
+      "aboutUs": "Who we are",
+      "governance": "Governance",
+      "partners": "Partners",
+      "contact": "Contact"
+    }
+  },
+  "footer": {
+    "domainTitle": "The .dj domain",
+    "howItWorks": "How it works",
+    "policies": "Policies",
+    "registrarsTitle": "Registrars",
+    "directory": "Directory",
+    "becomeRegistrar": "Become a registrar",
+    "helpTitle": "Help",
+    "faq": "FAQ",
+    "documentation": "Documentation",
+    "contact": "Contact",
+    "legalNotice": "Legal notice",
+    "privacy": "Privacy",
+    "accessibility": "Accessibility",
+    "operatedBy": "A Djibouti Telecom service",
+    "slogan": "A safe and open Internet for Djibouti",
+    "reportAbuse": "Report abuse"
+  },
+  "home": {
+    "heroTitle": "Your national domain name registry",
+    "heroSubtitle": "For a strong digital identity and a secure Internet in Djibouti",
+    "searchPlaceholder": "Search for a domain (e.g. mysite.dj)…",
+    "searchButton": "Check",
+    "stats": {
+      "domains": "Domain names created",
+      "registrars": "Registrars",
+      "years": "Years of experience"
+    },
+    "cards": {
+      "getDomain": {
+        "title": "Get a .dj",
+        "text": "The simple steps to register your name.",
+        "link": "Learn more"
+      },
+      "registrars": {
+        "title": "Find a registrar",
+        "text": "The list of accredited registrars.",
+        "link": "See the list"
+      },
+      "policies": {
+        "title": "Rules and policies",
+        "text": "Naming charter, disputes, data protection.",
+        "link": "Read"
+      }
+    },
+    "about": {
+      "title": "About NIC DJ",
+      "text": "NIC DJ is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
+      "button": "Discover NIC"
+    },
+    "latestNews": "Latest news",
+    "allNews": "All news",
+    "registrarCtaTitle": "Are you a company?",
+    "registrarCtaText": "Become an accredited registrar and sell .dj names.",
+    "registrarCtaButton": "Learn more"
+  },
+  "search": {
+    "title": "Search for a domain name",
+    "intro": "Check whether the name you want is available.",
+    "inputLabel": "Domain name",
+    "placeholder": "your-name",
+    "zoneLabel": "Extension",
+    "button": "Search",
+    "available": "{domain} is available",
+    "availableText": "Register it with an accredited registrar:",
+    "chooseRegistrar": "Choose a registrar",
+    "registered": "{domain} is already registered",
+    "seeWhois": "See WHOIS details",
+    "disputesText": "Think it infringes your rights?",
+    "disputesLink": "Dispute resolution",
+    "reserved": "{domain} is a reserved name",
+    "reservedText": "This name cannot be registered.",
+    "reservedLink": "See the rules on reserved names",
+    "otherOptions": "Other extensions",
+    "statusAvailable": "available",
+    "statusRegistered": "registered",
+    "statusReserved": "reserved",
+    "priceNote": "The registry does not sell names directly: prices are set by registrars.",
+    "invalidTitle": "This name is not valid",
+    "rules": "Allowed: letters a–z, digits, hyphens (not at the start or end), 2 to 63 characters.",
+    "errors": {
+      "empty": "Enter a domain name.",
+      "tooShort": "The name is too short (2 characters minimum).",
+      "tooLong": "The name is too long (63 characters maximum).",
+      "invalidCharacters": "The name contains characters that are not allowed.",
+      "hyphenPosition": "The name cannot start or end with a hyphen.",
+      "notDj": "This is not a .dj name.",
+      "idnNotSupported": "Names with accents or special characters are not supported yet."
+    }
+  },
+  "whois": {
+    "title": "WHOIS lookup",
+    "intro": "Look up the information of a .dj domain",
+    "inputLabel": "Domain name",
+    "placeholder": "example.dj",
+    "button": "Look up",
+    "notRegistered": "{domain} is not registered.",
+    "checkAvailability": "Check availability",
+    "fields": {
+      "status": "Status",
+      "registeredOn": "Registered on",
+      "expiresOn": "Expires on",
+      "updatedOn": "Updated on",
+      "registrar": "Registrar",
+      "holder": "Holder",
+      "nameservers": "Name servers",
+      "dnssec": "DNSSEC"
+    },
+    "hiddenIndividual": "Hidden — private individual",
+    "signed": "Signed",
+    "unsigned": "Not signed",
+    "privacyNote": "Personal data of private individuals is hidden under our data protection policy.",
+    "contactHolder": "To contact the holder, go through their registrar.",
+    "rawData": "Show raw data",
+    "findTitle": "What can you find?",
+    "findItems": [
+      "Domain status",
+      "Registration date",
+      "DNS servers",
+      "Holder information (subject to the privacy policy)"
+    ]
+  },
+  "registrars": {
+    "title": "Accredited registrars",
+    "intro": "NIC DJ only allows accredited registrars to register, manage and renew .dj domain names. Placeholder list.",
+    "filterCountry": "Country",
+    "allCountries": "All countries",
+    "searchLabel": "Search",
+    "filterButton": "Filter",
+    "count": "{count} registrar(s)",
+    "website": "Website",
+    "languagesLabel": "Languages:",
+    "services": {
+      "hosting": "Hosting",
+      "email": "Email",
+      "ssl": "SSL certificates",
+      "dnssec": "DNSSEC"
+    },
+    "noResults": "No registrar matches your search.",
+    "orderNote": "Listed alphabetically. The registry does not recommend any registrar.",
+    "subtitle": "The accredited companies that register your .dj domain name",
+    "procedureButton": "See the procedure",
+    "listTitle": "List of accredited registrars",
+    "accredited": "Accredited",
+    "portalTitle": "Registrar area",
+    "portalText": "Accredited registrars manage their domain names, contacts and account from the NIC DJ registration platform.",
+    "portalButton": "Log in",
+    "portalLinksTitle": "Resources for registrars",
+    "portalLinks": {
+      "documentation": "Technical documentation",
+      "policies": "Resources & Policies",
+      "contact": "Registrar support"
+    }
+  },
+  "news": {
+    "title": "News",
+    "intro": "Stay up to date with the latest news from NIC DJ",
+    "back": "Back to news",
+    "categories": {
+      "registry": "Registry",
+      "registrars": "Registrars",
+      "events": "Events"
+    },
+    "empty": "No news yet.",
+    "readMore": "Read more"
+  },
+  "content": {
+    "updated": "Last updated: {date}",
+    "inThisSection": "In this section",
+    "placeholderNotice": "Placeholder text: this content will be written by the content team before launch.",
+    "sections": {
+      "policies": "Policies",
+      "resources": "Resources",
+      "registrars": "Registrars",
+      "domains": "The .dj domain"
+    },
+    "imagePlaceholder": "Image coming soon"
+  },
+  "pages": {
+    "about": {
+      "subtitle": "NIC DJ, working for a reliable and secure Internet",
+      "intro": [
+        "NIC DJ is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
+        "Our mission is to develop and promote the use of the .dj domain name, supporting public and private actors in their digital transformation."
+      ],
+      "more": "Learn more",
+      "cards": {
+        "mission": {
+          "title": "Our mission",
+          "text": "Ensuring a secure Internet"
+        },
+        "values": {
+          "title": "Our values",
+          "text": "Transparency, service, innovation"
+        },
+        "actions": {
+          "title": "Our actions",
+          "text": "Managing .dj and supporting the ecosystem"
+        }
+      }
+    },
+    "getDomain": {
+      "subtitle": "Register your .dj domain name in a few steps",
+      "conditionsTitle": "Registration conditions",
+      "conditions": [
+        "The name must be unique and follow the NIC rules.",
+        "It can contain letters, digits and hyphens.",
+        "Registration lasts from 1 to 3 years."
+      ],
+      "conditionsButton": "See the conditions",
+      "stepsTitle": "The steps",
+      "steps": [
+        "Check availability",
+        "Choose a registrar",
+        "Register your domain"
+      ],
+      "helpTitle": "Need help?",
+      "helpText": "Contact our team for any assistance.",
+      "helpButton": "Contact us"
+    },
+    "resources": {
+      "title": "Resources & Policies",
+      "subtitle": "Everything you need to understand and use the .dj domain",
+      "documentsTitle": "Useful documents",
+      "linksTitle": "Quick links",
+      "newsletterTitle": "Stay informed",
+      "newsletterText": "Get our news by email.",
+      "newsletterLabel": "Your email address",
+      "newsletterButton": "Subscribe",
+      "newsletterSoon": "Coming soon."
+    }
+  },
+  "login": {
+    "title": "Log in",
+    "subtitle": "Access the NIC DJ registrar area",
+    "formTitle": "Registrar area",
+    "email": "Username or email address",
+    "password": "Password",
+    "remember": "Stay signed in",
+    "forgot": "Forgot your password?",
+    "button": "Log in",
+    "demoNotice": "Demo page: logging in is not active yet.",
+    "noAccount": "Not a registrar yet?",
+    "becomeLink": "Become an accredited registrar"
+  }
+}

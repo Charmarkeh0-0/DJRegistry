@@ -6,7 +6,7 @@ order: 3
 placeholder: true
 ---
 
-Find the official NIC Djibouti documents here. PDF files will be added before launch; until then, links go to the online version where it exists.
+Find the official NIC DJ documents here. PDF files will be added before launch; until then, links go to the online version where it exists.
 
 ## Policies
 

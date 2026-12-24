@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "NIC Djibouti",
+    "name": "NIC .DJ",
     "tagline": "The official registry for .dj domain names"
   },
   "nav": {
@@ -84,8 +84,8 @@
       }
     },
     "about": {
-      "title": "About NIC Djibouti",
-      "text": "NIC Djibouti is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
+      "title": "About NIC .DJ",
+      "text": "NIC .DJ is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
       "button": "Discover NIC"
     },
     "latestNews": "Latest news",
@@ -162,7 +162,7 @@
   },
   "registrars": {
     "title": "Accredited registrars",
-    "intro": "NIC Djibouti only allows accredited registrars to register, manage and renew .dj domain names. Placeholder list.",
+    "intro": "NIC .DJ only allows accredited registrars to register, manage and renew .dj domain names. Placeholder list.",
     "filterCountry": "Country",
     "allCountries": "All countries",
     "searchLabel": "Search",
@@ -183,7 +183,7 @@
     "listTitle": "List of accredited registrars",
     "accredited": "Accredited",
     "portalTitle": "Registrar area",
-    "portalText": "Accredited registrars manage their domain names, contacts and account from the NIC Djibouti registration platform.",
+    "portalText": "Accredited registrars manage their domain names, contacts and account from the NIC .DJ registration platform.",
     "portalButton": "Log in",
     "portalLinksTitle": "Resources for registrars",
     "portalLinks": {
@@ -194,7 +194,7 @@
   },
   "news": {
     "title": "News",
-    "intro": "Stay up to date with the latest news from NIC Djibouti",
+    "intro": "Stay up to date with the latest news from NIC .DJ",
     "back": "Back to news",
     "categories": {
       "registry": "Registry",
@@ -218,9 +218,9 @@
   },
   "pages": {
     "about": {
-      "subtitle": "NIC Djibouti, working for a reliable and secure Internet",
+      "subtitle": "NIC .DJ, working for a reliable and secure Internet",
       "intro": [
-        "NIC Djibouti is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
+        "NIC .DJ is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
         "Our mission is to develop and promote the use of the .dj domain name, supporting public and private actors in their digital transformation."
       ],
       "more": "Learn more",
@@ -272,7 +272,7 @@
   },
   "login": {
     "title": "Log in",
-    "subtitle": "Access the NIC Djibouti registrar area",
+    "subtitle": "Access the NIC .DJ registrar area",
     "formTitle": "Registrar area",
     "email": "Username or email address",
     "password": "Password",

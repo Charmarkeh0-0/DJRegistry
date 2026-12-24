@@ -131,4 +131,4 @@ placeholder: false
 
 **Need more information?**
 
-Explore our [technical documentation](/en/resources/documentation), our [FAQ](/en/resources/faq), or [contact NIC Djibouti](/en/contact).
+Explore our [technical documentation](/en/resources/documentation), our [FAQ](/en/resources/faq), or [contact NIC DJ](/en/contact).

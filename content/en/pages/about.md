@@ -1,20 +1,44 @@
 ---
-title: "About"
-description: "The .dj domain, its governance and partners."
-updated: 2026-12-16
-placeholder: true
+title: "About Us"
+description: "Discover NIC .DJ, Djibouti's national domain name registry."
+updated: 2026-12-23
 ---
 
-This text is a placeholder. It will be written by the content team and validated before launch.
+## Djibouti's national domain name registry
 
-## First section
+NIC .DJ is responsible for the management and coordination of Djibouti's national top-level domain, .DJ, representing the Republic of Djibouti's digital identity on the Internet.
 
-Placeholder text describing this part. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Our role is to contribute to the development of a reliable, secure, accessible and well-organized digital environment, supporting public institutions, businesses and professionals in their online presence.
 
-- First point
-- Second point
-- Third point
+Through the management of the .DJ domain, we contribute to strengthening national digital sovereignty and developing Djibouti's digital economy.
 
-## Second section
+## Our mission
 
-Placeholder text. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+To ensure reliable, secure and efficient management of the national .DJ domain, maintaining infrastructure stability and the quality of services provided to users and accredited registrars.
+
+## Our vision
+
+To make .DJ a trusted domain in the region, supporting Djibouti's digital transformation and strengthening its presence in the international digital environment.
+
+## Our responsibilities
+
+- **.DJ domain management:** coordinate and administer the national registry.
+- **Security and stability:** support the availability, integrity and reliability of registry infrastructure.
+- **Registrar support:** develop a network of registrars and facilitate their cooperation with NIC .DJ.
+- **Service quality:** promote transparent procedures and accessible services.
+- **Digital development:** encourage the adoption of .DJ by institutions, businesses and local stakeholders.
+- **Cooperation:** strengthen relationships with national and international Internet ecosystem partners.
+
+## Our values
+
+- **Trust:** build lasting relationships with our partners and users.
+- **Security:** protect the reliability and stability of the national digital environment.
+- **Transparency:** ensure clear and fair procedures.
+- **Innovation:** support the evolution of technology and digital practices.
+- **Excellence:** continuously improve the quality of our services.
+
+## Our commitment to Djibouti
+
+NIC .DJ is committed to supporting Djibouti's digital transformation by promoting national identity online, supporting economic and institutional stakeholders, and contributing to a trusted digital environment.
+
+**NIC .DJ — Your digital identity, our national commitment.**

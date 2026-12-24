@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { MarkdownBody } from "@/components/ContentPage";
 import { ArrowRightIcon, CogIcon, HandshakeIcon, ShieldCheckIcon } from "@/components/Icons";
@@ -73,6 +74,60 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
       <section id="details" className="scroll-mt-4 border-t border-line">
         <div className="mx-auto max-w-6xl px-4 py-10">
           <MarkdownBody locale={locale} dict={dict} page={page} />
+        </div>
+      </section>
+
+      <section className="border-t border-line bg-slate-50">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 lg:grid-cols-[1.5fr_0.8fr] lg:gap-16">
+          <div>
+            <span className="text-sm font-bold uppercase tracking-[0.18em] text-secondary-600">
+              {locale === "fr" ? "Message institutionnel" : "Institutional message"}
+            </span>
+
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-primary-900 sm:text-4xl">
+              {locale === "fr"
+                ? "Le mot du Directeur Général"
+                : "A message from the Director General"}
+            </h2>
+
+            <div className="mt-5 h-1 w-20 rounded-full bg-secondary-500" />
+
+            <div className="mt-8 rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-8">
+              <span className="text-5xl font-bold leading-none text-secondary-500" aria-hidden="true">
+                “
+              </span>
+
+              <p className="mt-2 text-base leading-8 text-slate-700">
+                {locale === "fr"
+                  ? "La modernité et la qualité des équipements de télécommunication dont la République de Djibouti s'est dotée, lui confèrent le statut de plaque tournante de la région dans le domaine des télécommunications. En effet, cette performance place le secteur des télécoms djiboutien au premier rang des systèmes africains tant par sa capacité d'accueil que par sa puissance d'interconnexion. L'évolution du réseau a notamment favorisé le développement du commerce, des banques et d'une manière générale des services liés au transport."
+                  : "The modernity and quality of the telecommunications equipment developed by the Republic of Djibouti have made the country a regional hub in the telecommunications sector. This performance places Djibouti's telecommunications sector among the leading systems in Africa, both in terms of capacity and interconnection capabilities. The development of the network has notably supported the growth of trade, banking and, more broadly, transport-related services."}
+              </p>
+
+              <div className="mt-8 border-t border-line pt-6">
+                <p className="text-lg font-extrabold uppercase text-primary-900">
+                  MOHAMED ASSOWEH BOUH
+                </p>
+                <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
+                  {locale === "fr"
+                    ? "Directeur Général de Djibouti Telecom"
+                    : "Director General of Djibouti Telecom"}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mx-auto w-full max-w-sm">
+            <div className="overflow-hidden rounded-3xl border-4 border-white bg-white shadow-xl">
+              <Image
+                src="/images/banners/mohamed-assoweh-bouh.webp"
+                alt="Mohamed Assoweh Bouh, Directeur Général de Djibouti Telecom"
+                width={600}
+                height={750}
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <div className="mx-auto mt-4 h-1.5 w-24 rounded-full bg-secondary-500" />
+          </div>
         </div>
       </section>
     </>

@@ -5,9 +5,9 @@ updated: 2026-12-20
 placeholder: true
 ---
 
-## Le NIC Djibouti
+## Le NIC DJ
 
-Le NIC Djibouti est le registre du domaine national **.dj**. Il est exploité par **Djibouti Telecom**. Le cadre légal et la délégation de l'extension seront détaillés ici.
+Le NIC DJ est le registre du domaine national **.dj**. Il est exploité par **Djibouti Telecom**. Le cadre légal et la délégation de l'extension seront détaillés ici.
 
 ## Missions
 
@@ -23,7 +23,7 @@ Texte provisoire : présentation de l'équipe de direction, du comité consultat
 
 ## Coopération internationale
 
-Le NIC Djibouti travaille avec les organisations de la communauté Internet, notamment l'[ICANN](https://www.icann.org/), l'[AFTLD](https://aftld.org/) (registres africains) et l'[AFRINIC](https://afrinic.net/).
+Le NIC DJ travaille avec les organisations de la communauté Internet, notamment l'[ICANN](https://www.icann.org/), l'[AFTLD](https://aftld.org/) (registres africains) et l'[AFRINIC](https://afrinic.net/).
 
 ## Rapports et transparence
 

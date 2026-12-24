@@ -6,14 +6,14 @@ order: 4
 placeholder: true
 ---
 
-Cette page rassemble les informations et supports utiles pour configurer le DNS d'un nom de domaine en .dj et le protéger avec DNSSEC. Les valeurs propres au .dj indiquées ici sont provisoires et seront confirmées par l'équipe technique du NIC Djibouti.
+Cette page rassemble les informations et supports utiles pour configurer le DNS d'un nom de domaine en .dj et le protéger avec DNSSEC. Les valeurs propres au .dj indiquées ici sont provisoires et seront confirmées par l'équipe technique du NIC DJ.
 
 ## Le DNS en bref
 
 Le DNS (*Domain Name System*) traduit un nom lisible, comme `exemple.dj`, en adresses IP que les ordinateurs utilisent pour se connecter. Il fonctionne comme un annuaire hiérarchique :
 
 1. la **racine** connaît les serveurs de chaque extension (`.dj`, `.fr`, `.com`…) ;
-2. le **registre .dj**, géré par le NIC Djibouti, connaît les serveurs de noms de chaque domaine en .dj ;
+2. le **registre .dj**, géré par le NIC DJ, connaît les serveurs de noms de chaque domaine en .dj ;
 3. les **serveurs de noms du domaine**, choisis par le titulaire via son registrar, donnent les adresses finales (site web, messagerie…).
 
 ## Configurer les serveurs de noms
@@ -66,4 +66,4 @@ ns2.registrar-exemple.dj.
 
 ## Supports et formations
 
-Le NIC Djibouti organise des ateliers DNS et DNSSEC pour les registrars, les opérateurs et les administrateurs réseau. Les présentations seront publiées dans la page [Téléchargements](/fr/resources/downloads) et les prochaines sessions annoncées dans les [actualités](/fr/news).
+Le NIC DJ organise des ateliers DNS et DNSSEC pour les registrars, les opérateurs et les administrateurs réseau. Les présentations seront publiées dans la page [Téléchargements](/fr/resources/downloads) et les prochaines sessions annoncées dans les [actualités](/fr/news).

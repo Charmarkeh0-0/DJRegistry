@@ -68,7 +68,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         <Link href={`/${locale}`} className="shrink-0 rounded-md">
           <Image
             src="/images/logos/djibouti-telecom.png"
-            alt={`Djibouti Telecom — ${dict.site.name} — ${dict.nav.home}`}
+            alt={`NIC .DJ — ${dict.nav.home}`}
             width={60}
             height={60}
           />

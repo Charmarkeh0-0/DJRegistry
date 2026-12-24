@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 /*
- * NIC Djibouti brand tokens — see docs/design/brand.md.
+ * NIC .DJ brand tokens — see docs/design/brand.md.
  * Use them as Tailwind classes, e.g. `bg-primary-700`, `text-secondary-700`.
  */
 @theme {
-  /* Primary — blue from the "NIC Djibouti" wordmark */
+  /* Primary — blue from the "NIC .DJ" wordmark */
   --color-primary-900: #012150;
   --color-primary-700: #013a87;
   --color-primary-600: #0150ad;
@@ -60,7 +60,8 @@
   /* An expanding, fading ring around a node. */
   @keyframes ping-node {
     0% { transform: scale(0.4); opacity: 0.9; }
-    80%, 100% { transform: scale(1.6); opacity: 0; }
+    80%, 100% { transform: scale
+    (1.6); opacity: 0; }
   }
   @keyframes fade-up {
     from { opacity: 0; transform: translateY(16px); }
@@ -127,7 +128,7 @@ body {
   color: var(--color-muted);
 }
 
-/* Professional tables for NIC Djibouti */
+/* Professional tables for NIC .DJ */
 .prose table {
   width: 100%;
   margin: 1.5rem 0 2.5rem;
@@ -233,7 +234,7 @@ body {
 }
 
 /* =====================================================
-   NIC DJIBOUTI - RESOURCE PAGES DESIGN
+   NIC .DJIBOUTI - RESOURCE PAGES DESIGN
    Documentation / Glossary / FAQ
 ===================================================== */
 
@@ -555,7 +556,7 @@ body {
 
 
 /* ======================================================
-   NIC DJIBOUTI - FLAG ANIMATIONS V1
+   NIC .DJIBOUTI - FLAG ANIMATIONS V1
    Ressources : Documentation, Glossaire, DNS, Downloads
    Couleurs : bleu, vert, rouge et blanc
    ====================================================== */
@@ -711,3 +712,299 @@ body {
     transition: none !important;
   }
 }
+
+/* NIC DJ EDITORIAL DESIGN SYSTEM - SHARED PAGES */
+
+/* NIC DJ EDITORIAL DESIGN SYSTEM - SHARED PAGES */
+
+body:has(.resource-page) {
+  background: #F1F6FB;
+}
+
+/* Bannières institutionnelles communes */
+section.relative.isolate.overflow-hidden.border-b-4.border-secondary-500.bg-primary-50 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #062653 !important;
+  border-bottom: 4px solid transparent !important;
+  border-image: linear-gradient(90deg, #00AEEF, #009B4D 55%, #E23B3B) 1 !important;
+}
+
+section.relative.isolate.overflow-hidden.border-b-4.border-secondary-500.bg-primary-50::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(25,115,190,.34), transparent 28%),
+    radial-gradient(circle at 68% 90%, rgba(0,155,77,.22), transparent 32%),
+    linear-gradient(110deg, rgba(6,38,83,.98), rgba(8,53,105,.94)),
+    repeating-linear-gradient(0deg, transparent 0 35px, rgba(255,255,255,.035) 36px 37px),
+    repeating-linear-gradient(90deg, transparent 0 35px, rgba(255,255,255,.035) 36px 37px);
+}
+
+section.relative.isolate.overflow-hidden.border-b-4.border-secondary-500.bg-primary-50 > div[aria-hidden="true"]:nth-last-child(2) {
+  background: linear-gradient(90deg, rgba(6,38,83,.92), rgba(6,38,83,.48), rgba(6,38,83,.18)) !important;
+}
+
+section.relative.isolate.overflow-hidden.border-b-4.border-secondary-500.bg-primary-50 h1 {
+  max-width: 980px;
+  color: #FFFFFF !important;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+section.relative.isolate.overflow-hidden.border-b-4.border-secondary-500.bg-primary-50 p {
+  color: rgba(239,246,255,.90) !important;
+}
+
+section.relative.isolate.overflow-hidden.border-b-4.border-secondary-500.bg-primary-50 > div:last-child > div[aria-hidden="true"] {
+  width: 132px !important;
+  height: 4px !important;
+  background: linear-gradient(90deg, #00AEEF, #009B4D 55%, #E23B3B) !important;
+}
+
+/* Pages de contenu */
+.resource-page {
+  max-width: 1440px !important;
+  padding-top: 2.25rem !important;
+  padding-bottom: 4.5rem !important;
+}
+
+.resource-page .resource-prose {
+  min-width: 0;
+  padding: clamp(1.35rem, 3vw, 2.6rem) !important;
+  border: 1px solid #DCE6F2 !important;
+  border-radius: 28px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 16px 48px rgba(6,38,83,.065) !important;
+  color: #29415F;
+}
+
+.resource-page .resource-prose h1,
+.resource-page .resource-prose h2,
+.resource-page .resource-prose h3,
+.resource-page .resource-prose h4 {
+  color: #062653 !important;
+  letter-spacing: -.02em;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.resource-page .resource-prose h1 {
+  font-size: clamp(1.9rem, 3vw, 2.65rem);
+  margin: 0 0 1.5rem;
+}
+
+.resource-page .resource-prose h2 {
+  position: relative;
+  margin: 2.7rem 0 1.15rem;
+  padding-bottom: .9rem;
+  font-size: clamp(1.35rem, 2.1vw, 1.8rem);
+}
+
+.resource-page .resource-prose h2::after {
+  content: "";
+  display: block;
+  width: min(260px, 42%);
+  height: 4px;
+  margin-top: .8rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #009B4D 0 58%, #E23B3B 58% 100%);
+}
+
+.resource-page .resource-prose h3 {
+  margin: 1.8rem 0 .65rem;
+  font-size: 1.12rem;
+}
+
+.resource-page .resource-prose p {
+  margin: .8rem 0;
+  color: #465D78;
+  font-size: .98rem;
+  line-height: 1.9;
+}
+
+.resource-page .resource-prose ul,
+.resource-page .resource-prose ol {
+  margin: 1rem 0 1.4rem;
+  padding-left: 1.5rem;
+  color: #29415F;
+}
+
+.resource-page .resource-prose li {
+  margin: .5rem 0;
+  padding-left: .25rem;
+  line-height: 1.85;
+}
+
+.resource-page .resource-prose li::marker {
+  color: #009B4D;
+  font-weight: 800;
+}
+
+.resource-page .resource-prose blockquote {
+  margin: 1.5rem 0;
+  padding: 1.1rem 1.35rem;
+  border: 1px solid #B9E9D0;
+  border-left: 5px solid #009B4D;
+  border-radius: 16px;
+  background: #F0FAF5;
+  color: #164A36;
+}
+
+.resource-page .resource-prose a {
+  color: #07529A;
+  font-weight: 650;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.resource-page .resource-prose a:hover {
+  color: #009B4D;
+}
+
+.resource-page .resource-prose table {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #DCE6F2;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 16px;
+  background: #FFFFFF;
+}
+
+.resource-page .resource-prose th {
+  padding: .9rem 1rem;
+  background: #062653;
+  color: #FFFFFF;
+  text-align: left;
+  font-weight: 750;
+}
+
+.resource-page .resource-prose td {
+  padding: .85rem 1rem;
+  border-top: 1px solid #E5EDF5;
+  color: #29415F;
+}
+
+.resource-page .resource-prose tbody tr:nth-child(even) td {
+  background: #F6F9FC;
+}
+
+.resource-page aside {
+  border: 1px solid #DCE6F2;
+  border-radius: 24px;
+  background: #FFFFFF;
+  box-shadow: 0 12px 34px rgba(6,38,83,.06);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .resource-page {
+    padding-top: 1.25rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  .resource-page .resource-prose {
+    padding: 1.2rem !important;
+    border-radius: 20px !important;
+  }
+
+  section.relative.isolate.overflow-hidden.border-b-4.border-secondary-500.bg-primary-50 h1 {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+}
+
+/* Accessibilité */
+@media (prefers-reduced-motion: reduce) {
+  .resource-page *,
+  section.relative.isolate.overflow-hidden.border-b-4.border-secondary-500.bg-primary-50 * {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+
+/* NIC DJ PARTNERS CARDS - START */
+
+.resource-page .resource-prose .partner-logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+  max-width: 1050px;
+  margin: 28px 0;
+}
+
+.resource-page .resource-prose .partner-logos figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 220px;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #dce6f2;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(6,38,83,.06);
+  text-align: center;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.resource-page .resource-prose .partner-logos figure:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(6,38,83,.11);
+}
+
+.resource-page .resource-prose .partner-logos figure img {
+  width: 100%;
+  height: 125px;
+  max-width: 180px;
+  margin: 0 0 15px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.resource-page .resource-prose .partner-logos figcaption {
+  color: #062653;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.resource-page .resource-prose .partner-logos .partner-placeholder {
+  border: 1px dashed #9db4cc;
+  background: #f7faff;
+}
+
+.resource-page .resource-prose .partner-placeholder-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 85px;
+  height: 85px;
+  margin-bottom: 16px;
+  border-radius: 20px;
+  background: #eaf2fb;
+  color: #07529a;
+  font-size: 2.8rem;
+}
+
+@media(max-width:640px) {
+  .resource-page .resource-prose .partner-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .resource-page .resource-prose .partner-logos figure {
+    min-height: 180px;
+    padding: 12px;
+  }
+}
+
+/* NIC DJ PARTNERS CARDS - END */

@@ -6,9 +6,9 @@ order: 2
 placeholder: false
 ---
 
-# Centre de documentation NIC Djibouti
+# Centre de documentation NIC DJ
 
-Bienvenue dans le centre de documentation du NIC Djibouti.
+Bienvenue dans le centre de documentation du NIC DJ.
 
 Cette rubrique rassemble les informations utiles aux titulaires de noms de domaine, aux bureaux d'enregistrement (registrars) et aux partenaires techniques pour comprendre et utiliser les services liés à l'extension nationale `.dj`.
 
@@ -83,8 +83,8 @@ Une configuration DNSSEC doit être réalisée avec attention afin d'éviter les
 - [Recherche WHOIS](/fr/whois)
 - [Glossaire des noms de domaine et du DNS](/fr/resources/glossary)
 - [Questions fréquentes](/fr/resources/faq)
-- [Contact NIC Djibouti](/fr/contact)
+- [Contact NIC DJ](/fr/contact)
 
 ---
 
-**Note :** cette documentation présente des informations générales. Les procédures, tarifs et conditions officiels doivent être confirmés auprès du NIC Djibouti ou d'un registrar accrédité.
+**Note :** cette documentation présente des informations générales. Les procédures, tarifs et conditions officiels doivent être confirmés auprès du NIC DJ ou d'un registrar accrédité.

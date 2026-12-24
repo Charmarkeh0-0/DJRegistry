@@ -6,9 +6,9 @@ order: 2
 placeholder: false
 ---
 
-# NIC Djibouti Documentation Centre
+# NIC DJ Documentation Centre
 
-Welcome to the NIC Djibouti Documentation Centre.
+Welcome to the NIC DJ Documentation Centre.
 
 This section brings together useful information for domain holders, registrars and technical partners to understand and use services related to the national `.dj` extension.
 
@@ -83,8 +83,8 @@ DNSSEC must be configured carefully to avoid validation errors.
 - [WHOIS lookup](/en/whois)
 - [Domain Names and DNS Glossary](/en/resources/glossary)
 - [Frequently asked questions](/en/resources/faq)
-- [Contact NIC Djibouti](/en/contact)
+- [Contact NIC DJ](/en/contact)
 
 ---
 
-**Note:** This documentation provides general information. Official procedures, fees and registration conditions should be confirmed with NIC Djibouti or an accredited registrar.
+**Note:** This documentation provides general information. Official procedures, fees and registration conditions should be confirmed with NIC DJ or an accredited registrar.

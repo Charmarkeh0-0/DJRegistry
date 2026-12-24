@@ -132,4 +132,4 @@ placeholder: false
 
 **Besoin d'informations complémentaires ?**
 
-Consultez notre [documentation technique](/fr/resources/documentation), notre [FAQ](/fr/resources/faq) ou [contactez le NIC Djibouti](/fr/contact).
+Consultez notre [documentation technique](/fr/resources/documentation), notre [FAQ](/fr/resources/faq) ou [contactez le NIC DJ](/fr/contact).

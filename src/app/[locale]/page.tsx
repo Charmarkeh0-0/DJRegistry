@@ -14,7 +14,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const home = dict.home;
   const news = listNews(locale).slice(0, 3);
 
-  // "NIC Djibouti" → "NIC" in blue, "Djibouti" in green.
+  // "NIC DJ" → "NIC" in blue, "Djibouti" in green.
   const [brandFirst, ...brandRestWords] = dict.site.name.split(" ");
   const brandRest = brandRestWords.join(" ");
 
@@ -29,6 +29,15 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <section className="relative isolate overflow-hidden bg-linear-to-br from-white via-primary-50/60 to-primary-50">
         {/* Decorative background: a network with travelling packets, two drifting colour glows, a wave. */}
         <div aria-hidden="true" className="absolute inset-0 -z-10">
+          <Image
+            src="/images/banners/nicdj-hero-background.png"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover opacity-25"
+          />
+          <div className="absolute inset-0 bg-white/55" />
           {/* Fainter on the left, behind the text. */}
           <NetworkBackdrop className="absolute inset-0 h-full w-full mask-[linear-gradient(to_right,rgb(0_0_0/0.35),black_65%)]" />
           <div className="absolute -top-32 right-[-10%] size-[34rem] rounded-full bg-primary-500/25 blur-3xl motion-safe:animate-drift" />
@@ -62,35 +71,39 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             </div>
           </div>
 
-          {/* The .dj logo at the centre of a slowly turning network hub; decorative, the brand name is in the heading. */}
-          <div aria-hidden="true" className="relative mx-auto aspect-square w-64 sm:w-80 lg:w-full lg:max-w-md">
-            <div className="absolute inset-[8%] rounded-full bg-linear-to-br from-primary-500/40 to-secondary-500/40 blur-2xl motion-safe:animate-halo" />
+          {/* NIC .DJ logo */}
+          <div
+            aria-hidden="true"
+            className="relative mx-auto aspect-square w-64 sm:w-80 lg:w-full lg:max-w-md"
+          >
+            <div className="absolute inset-[8%] rounded-full bg-linear-to-br from-primary-500/40 to-secondary-500/40 blur-3xl motion-safe:animate-halo" />
             <NetworkHub className="absolute inset-0 h-full w-full motion-safe:animate-spin-slow" />
-            <Image
-              src="/images/logos/dj.png"
-              alt=""
-              width={420}
-              height={393}
-              sizes="(min-width: 1024px) 420px, 320px"
-              loading="eager"
-              fetchPriority="high"
-              className="relative h-full w-full object-contain p-[6%] drop-shadow-xl motion-safe:animate-float"
-            />
-          </div>
-        </div>
+            <div className="absolute inset-[8%] flex items-center justify-center overflow-hidden rounded-full bg-white shadow-xl">
+              <Image
+                src="/images/logos/nic-dj-new.png"
+                alt=""
+                width={420}
+                height={420}
+                priority
+                sizes="(min-width: 1024px) 420px, 320px"
+                className="h-full w-full object-contain motion-safe:animate-float"
+              />
+            </div>
+          </div>        </div>
       </section>
 
-      <section className="bg-surface">
+      <section className="bg-[#DCE8F5]">
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 md:grid-cols-2 md:gap-10">
-          <div className="group relative aspect-video overflow-hidden rounded-2xl shadow-lg">
-            <Image
-              src="/images/banners/about.jpeg"
-              alt=""
-              fill
-              sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"
-              className="object-cover transition-transform duration-700 group-hover:scale-105"
-            />
-          </div>
+          <div className="group relative aspect-video w-full max-w-[560px] overflow-hidden rounded-2xl shadow-xl">
+  <Image
+    src="/images/banners/nic-dj-identite-numerique.png"
+    alt="NIC .DJ - Votre identité numérique"
+    fill
+    priority
+    sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"
+    className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]"
+  />
+</div>
           <div>
             <div aria-hidden="true" className="h-1 w-12 rounded-full bg-secondary-500" />
             <h2 className="mt-3 text-2xl font-bold text-primary-900 sm:text-3xl">{home.about.title}</h2>
@@ -106,7 +119,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-6 px-4 py-12 md:grid-cols-3">
+      <section className="w-full bg-[#DCEBFA]"><div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 md:grid-cols-3">
         {cards.map((card) => (
           <div
             key={card.href}
@@ -123,6 +136,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             </Link>
           </div>
         ))}
+      </div>
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-12">

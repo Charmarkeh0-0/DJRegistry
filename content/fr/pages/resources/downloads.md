@@ -6,7 +6,7 @@ order: 3
 placeholder: true
 ---
 
-Retrouvez ici les documents officiels du NIC Djibouti. Les fichiers PDF seront ajoutés avant la mise en ligne ; en attendant, les liens mènent à la version en ligne quand elle existe.
+Retrouvez ici les documents officiels du NIC DJ. Les fichiers PDF seront ajoutés avant la mise en ligne ; en attendant, les liens mènent à la version en ligne quand elle existe.
 
 ## Politiques
 
@@ -24,7 +24,7 @@ Retrouvez ici les documents officiels du NIC Djibouti. Les fichiers PDF seront a
 
 | Document | Format | Version |
 |---|---|---|
-| Dossier de demande d'accréditation | PDF à venir | — |
+| Dossier de demande d'accréditation | [Télécharger le PDF](/documents/dossier-demande-accreditation.pdf) | PDF |
 | Contrat registre-registrar | PDF à venir | — |
 | Guide technique de connexion au registre | PDF à venir | — |
 | Logo « Registrar accrédité .dj » | PNG / SVG à venir | — |

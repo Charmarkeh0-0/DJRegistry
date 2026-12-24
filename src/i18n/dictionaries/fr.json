@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "NIC Djibouti",
+    "name": "NIC .DJ",
     "tagline": "Le registre officiel des noms de domaine en .dj"
   },
   "nav": {
@@ -84,8 +84,8 @@
       }
     },
     "about": {
-      "title": "À propos de NIC Djibouti",
-      "text": "NIC Djibouti est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
+      "title": "À propos de NIC .DJ",
+      "text": "NIC .DJ est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
       "button": "Découvrir le NIC"
     },
     "latestNews": "Dernières actualités",
@@ -162,7 +162,7 @@
   },
   "registrars": {
     "title": "Registrars accrédités",
-    "intro": "Le NIC Djibouti autorise uniquement les registrars accrédités à enregistrer, gérer et renouveler les noms de domaine en .dj. Liste provisoire.",
+    "intro": "Le NIC .DJ autorise uniquement les registrars accrédités à enregistrer, gérer et renouveler les noms de domaine en .dj. Liste provisoire.",
     "filterCountry": "Pays",
     "allCountries": "Tous les pays",
     "searchLabel": "Rechercher",
@@ -183,7 +183,7 @@
     "listTitle": "Liste des registrars accrédités",
     "accredited": "Accrédité",
     "portalTitle": "Espace registrar",
-    "portalText": "Les registrars accrédités gèrent leurs noms de domaine, leurs contacts et leur compte depuis la plateforme d'enregistrement du NIC Djibouti.",
+    "portalText": "Les registrars accrédités gèrent leurs noms de domaine, leurs contacts et leur compte depuis la plateforme d'enregistrement du NIC .DJ.",
     "portalButton": "Se connecter",
     "portalLinksTitle": "Ressources pour les registrars",
     "portalLinks": {
@@ -194,7 +194,7 @@
   },
   "news": {
     "title": "Actualités",
-    "intro": "Restez informé sur les dernières actualités du NIC Djibouti",
+    "intro": "Restez informé sur les dernières actualités du NIC .DJ",
     "back": "Retour aux actualités",
     "categories": {
       "registry": "Registre",
@@ -218,9 +218,9 @@
   },
   "pages": {
     "about": {
-      "subtitle": "Le NIC Djibouti, au service d'un Internet fiable et sécurisé",
+      "subtitle": "Le NIC .DJ, au service d'un Internet fiable et sécurisé",
       "intro": [
-        "Le NIC Djibouti est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
+        "Le NIC .DJ est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
         "Notre mission est de développer et de promouvoir l'usage du nom de domaine .dj, en accompagnant les acteurs publics et privés dans leur transformation numérique."
       ],
       "more": "En savoir plus",
@@ -272,7 +272,7 @@
   },
   "login": {
     "title": "Connexion",
-    "subtitle": "Accédez à l'espace registrar du NIC Djibouti",
+    "subtitle": "Accédez à l'espace registrar du NIC .DJ",
     "formTitle": "Espace registrar",
     "email": "Identifiant ou adresse e-mail",
     "password": "Mot de passe",

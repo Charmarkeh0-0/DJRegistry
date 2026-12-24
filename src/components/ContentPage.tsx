@@ -5,6 +5,7 @@ import { format, formatDate } from "@/i18n/format";
 import type { Page, PageMeta } from "@/lib/content";
 import { Breadcrumbs, type Crumb } from "./Breadcrumbs";
 import { PageBanner } from "./PageBanner";
+import { ContactPage } from "./ContactPage";
 
 export function ContentPage({
   locale,
@@ -29,18 +30,19 @@ export function ContentPage({
   ].includes(currentPath);
 
   const bannerImage =
-    currentPath === "resources/documentation"
-      ? "/images/banners/data-center.jpg"
-      : currentPath === "resources/glossary"
-        ? "/images/banners/lac-assal.jpg"
-        : currentPath === "resources/faq"
-          ? "/images/banners/grand-bara.jpg"
-          : currentPath === "resources/downloads"
-            ? "/images/banners/downloads-banner.png"
-            : currentPath === "partners"
-              ? "/images/banners/djibouti-telecom.jpg"
-              : undefined;
-
+    currentPath === "contact"
+      ? "/images/banners/contact-network.webp"
+      : currentPath === "resources/documentation"
+        ? "/images/banners/data-center.jpg"
+        : currentPath === "resources/glossary"
+          ? "/images/banners/lac-assal.jpg"
+          : currentPath === "resources/faq"
+            ? "/images/banners/grand-bara.jpg"
+            : currentPath === "resources/downloads"
+              ? "/images/banners/downloads-banner.png"
+              : currentPath === "partners"
+                ? "/images/banners/djibouti-telecom.jpg"
+                : undefined;
   return (
     <>
       <PageBanner
@@ -97,7 +99,11 @@ export function ContentPage({
             </aside>
           )}
 
-          <MarkdownBody locale={locale} dict={dict} page={page} />
+          {currentPath === "contact" ? (
+            <ContactPage locale={locale} />
+          ) : (
+            <MarkdownBody locale={locale} dict={dict} page={page} />
+          )}
         </div>
       </div>
     </>

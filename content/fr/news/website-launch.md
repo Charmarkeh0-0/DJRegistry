@@ -1,5 +1,5 @@
 ---
-title: "Lancement du nouveau site de NIC Djibouti"
+title: "Lancement du nouveau site de NIC DJ"
 description: "Le registre du .dj se dote d'un site officiel."
 date: 2026-12-16
 category: registry

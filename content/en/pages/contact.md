@@ -1,19 +1,22 @@
 ---
 title: "Contact"
-description: "How to reach NIC Djibouti."
-updated: 2026-12-16
-placeholder: true
+description: "Contact the NIC DJ national domain name registry."
+updated: 2026-12-23
 ---
 
-The details below are placeholders.
+# NIC DJ
 
-## NIC Djibouti
+For questions about the national .dj domain name registry, you can reach our team using the contact details below.
 
-- **Address:** to be completed
-- **Phone:** to be completed
-- **Email:** to be completed
-- **Opening hours:** to be completed
+## Our contact details
+
+- **Address:** 3, Boulevard George Pompidou, BP 2105, Djibouti, Republic of Djibouti.
+- **Phone:** [+253 21 32 12 90](tel:+25321321290)
+- **Email:** [info@nicdj.dj](mailto:info@nicdj.dj)
+- **Website:** [https://nicdj.dj](https://nicdj.dj)
+
+Please contact us by phone or email to confirm reception hours.
 
 ## Looking for a domain name?
 
-NIC Djibouti does not sell domain names directly. [Contact an accredited registrar](/en/registrars).
+NIC DJ does not sell domain names directly. To register your .dj domain name, [contact an accredited registrar](/en/registrars).

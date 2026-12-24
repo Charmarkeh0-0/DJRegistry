@@ -25,16 +25,16 @@ export default async function LoginPage({ params }: PageProps<"/[locale]/login">
   return (
     <div className="bg-surface">
       <div className="mx-auto grid max-w-5xl gap-0 px-4 py-12 sm:py-16 lg:grid-cols-2">
-        <div className="hidden flex-col justify-between rounded-l-2xl bg-primary-900 p-10 text-white lg:flex">
+        <div style={{ backgroundColor: "#062653" }} className="hidden flex-col justify-between rounded-l-2xl bg-[#062653] p-10 text-white lg:flex">
           <div>
             <h1 className="text-4xl font-extrabold tracking-tight">{t.title}</h1>
             <p className="mt-3 text-lg text-white/85">{t.subtitle}</p>
             <div aria-hidden="true" className="mt-5 h-1 w-16 rounded-full bg-secondary-500" />
           </div>
-          <Image src="/images/logos/dj.png" alt="" width={220} height={206} className="self-center rounded-full bg-white p-3" />
+          <Image src="/images/logos/nic-dj-new.png" alt="" width={220} height={206} className="self-center rounded-full bg-white p-3" />
         </div>
 
-        <div className="rounded-2xl bg-white p-6 shadow-lg ring-1 ring-line sm:p-10 lg:rounded-l-none">
+        <div className="rounded-2xl bg-gradient-to-br from-blue-200 via-sky-100 to-emerald-100 p-6 shadow-lg ring-1 ring-line sm:p-10 lg:rounded-l-none">
           <h1 className="text-3xl font-extrabold text-primary-900 lg:hidden">{t.title}</h1>
           <h2 className="mt-2 text-xl font-bold text-primary-900 lg:mt-0">{t.formTitle}</h2>
 
@@ -48,7 +48,7 @@ export default async function LoginPage({ params }: PageProps<"/[locale]/login">
               <label htmlFor="login-user" className="text-sm font-medium">
                 {t.email}
               </label>
-              <div className="mt-1 flex items-center gap-2 rounded-lg border border-line px-3 focus-within:ring-2 focus-within:ring-primary-600">
+              <div className="mt-1 flex items-center gap-2 rounded-lg border border-line bg-white px-3 focus-within:ring-2 focus-within:ring-primary-600">
                 <UserIcon width={18} height={18} className="shrink-0 text-muted" />
                 <input
                   id="login-user"
@@ -62,7 +62,7 @@ export default async function LoginPage({ params }: PageProps<"/[locale]/login">
               <label htmlFor="login-password" className="text-sm font-medium">
                 {t.password}
               </label>
-              <div className="mt-1 flex items-center gap-2 rounded-lg border border-line px-3 focus-within:ring-2 focus-within:ring-primary-600">
+              <div className="mt-1 flex items-center gap-2 rounded-lg border border-line bg-white px-3 focus-within:ring-2 focus-within:ring-primary-600">
                 <LockIcon width={18} height={18} className="shrink-0 text-muted" />
                 <input
                   id="login-password"

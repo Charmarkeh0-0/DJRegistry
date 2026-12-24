@@ -5,9 +5,9 @@ updated: 2026-12-20
 placeholder: true
 ---
 
-## NIC Djibouti
+## NIC DJ
 
-NIC Djibouti is the registry of the **.dj** national domain. It is operated by **Djibouti Telecom**. The legal framework and the delegation of the extension will be detailed here.
+NIC DJ is the registry of the **.dj** national domain. It is operated by **Djibouti Telecom**. The legal framework and the delegation of the extension will be detailed here.
 
 ## Missions
 
@@ -23,7 +23,7 @@ Placeholder text: presentation of the management team, the advisory committee an
 
 ## International cooperation
 
-NIC Djibouti works with Internet community organisations, including [ICANN](https://www.icann.org/), [AFTLD](https://aftld.org/) (African registries) and [AFRINIC](https://afrinic.net/).
+NIC DJ works with Internet community organisations, including [ICANN](https://www.icann.org/), [AFTLD](https://aftld.org/) (African registries) and [AFRINIC](https://afrinic.net/).
 
 ## Reports and transparency
 

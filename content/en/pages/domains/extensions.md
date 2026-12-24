@@ -6,7 +6,7 @@ order: 1
 placeholder: true
 ---
 
-NIC Djibouti offers names directly under **.dj** and under several second-level extensions. The list and conditions below are placeholders and will be confirmed by the naming charter.
+NIC DJ offers names directly under **.dj** and under several second-level extensions. The list and conditions below are placeholders and will be confirmed by the naming charter.
 
 | Extension | For | Example |
 |---|---|---|

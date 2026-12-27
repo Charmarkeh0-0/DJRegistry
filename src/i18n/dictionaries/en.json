@@ -277,6 +277,14 @@
           "title": "Our actions",
           "text": "Managing .dj and supporting the ecosystem"
         }
+      },
+      "director": {
+        "label": "Institutional message",
+        "title": "A message from the Director General",
+        "quote": "The modernity and quality of the telecommunications equipment developed by the Republic of Djibouti have made the country a regional hub in the telecommunications sector. This performance places Djibouti's telecommunications sector among the leading systems in Africa, both in terms of capacity and interconnection capabilities. The development of the network has notably supported the growth of trade, banking and, more broadly, transport-related services.",
+        "name": "Mohamed Assoweh Bouh",
+        "role": "Director General of Djibouti Telecom",
+        "photoAlt": "Mohamed Assoweh Bouh, Director General of Djibouti Telecom"
       }
     },
     "getDomain": {

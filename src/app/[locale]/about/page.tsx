@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { MarkdownBody } from "@/components/ContentPage";
 import { ArrowRightIcon, CogIcon, HandshakeIcon, ShieldCheckIcon } from "@/components/Icons";
@@ -39,6 +40,47 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         image="/images/banners/about.jpeg"
         placeholderLabel={dict.content.imagePlaceholder}
       />
+
+      {/* Message from the Director General of Djibouti Telecom (texts: pages.about.director). */}
+      <section aria-labelledby="director-title" className="bg-surface">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 lg:grid-cols-[1.5fr_0.8fr] lg:gap-16">
+          <div>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-secondary-700">{t.director.label}</p>
+            <h2 id="director-title" className="mt-3 text-3xl font-extrabold tracking-tight text-primary-900 sm:text-4xl">
+              {t.director.title}
+            </h2>
+            <div aria-hidden="true" className="mt-5 h-1 w-20 rounded-full bg-secondary-500" />
+            <figure className="mt-8 rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-8">
+              <span aria-hidden="true" className="text-5xl font-bold leading-none text-secondary-500">
+                “
+              </span>
+              <blockquote className="mt-2 text-base leading-8 text-ink">
+                <p>{t.director.quote}</p>
+              </blockquote>
+              <figcaption className="mt-8 border-t border-line pt-6">
+                <span className="block text-lg font-extrabold uppercase text-primary-900">{t.director.name}</span>
+                <span className="mt-1 block text-xs font-semibold uppercase tracking-[0.18em] text-muted">
+                  {t.director.role}
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+          {/* The photo is 275 px wide: shown at most at that size so it stays sharp. */}
+          <div className="mx-auto w-full max-w-[275px]">
+            <div className="overflow-hidden rounded-3xl border-4 border-white bg-white shadow-xl">
+              <Image
+                src="/images/banners/mohamed-assoweh-bouh.webp"
+                alt={t.director.photoAlt}
+                width={275}
+                height={278}
+                sizes="275px"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <div aria-hidden="true" className="mx-auto mt-4 h-1.5 w-24 rounded-full bg-secondary-500" />
+          </div>
+        </div>
+      </section>
 
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[2fr_3fr] lg:items-center">
         <div>

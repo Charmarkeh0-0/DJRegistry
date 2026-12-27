@@ -1,7 +1,7 @@
 ---
 title: "Téléchargements"
-description: "Formulaires, politiques et supports techniques à télécharger."
-updated: 2026-12-23
+description: "Politiques, documents pour les registrars et formulaires à télécharger."
+updated: 2026-12-27
 order: 2
 placeholder: true
 ---
@@ -28,7 +28,6 @@ Retrouvez ici les documents officiels du NIC .dj. Les fichiers PDF seront ajout�
 | Contrat registre-registrar | PDF à venir | — |
 | [Analyse du contrat registre-registrar : articles existants et à ajouter](/downloads/analyse-contrat-registre-registrar.pdf) | PDF, 37 Ko (en français) | Document de travail, décembre 2026 |
 | Guide technique de connexion au registre | PDF à venir | — |
-| Logo « Registrar accrédité .dj » | PNG / SVG à venir | — |
 
 ## Titulaires
 
@@ -37,13 +36,3 @@ Retrouvez ici les documents officiels du NIC .dj. Les fichiers PDF seront ajout�
 | Formulaire de changement de titulaire | PDF à venir | — |
 | Formulaire de plainte | PDF à venir | — |
 | Guide « Obtenir un nom en .dj » | PDF à venir | — |
-
-## Supports techniques
-
-| Document | Format | Version |
-|---|---|---|
-| Présentation : introduction au DNS | PDF à venir | — |
-| Présentation : déployer DNSSEC | PDF à venir | — |
-| Fiche pratique : vérifier son DNS | PDF à venir | — |
-
-Voir aussi la page [DNS & DNSSEC](/fr/resources/dns-dnssec).

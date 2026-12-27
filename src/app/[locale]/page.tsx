@@ -66,16 +66,19 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <div aria-hidden="true" className="relative mx-auto aspect-square w-64 sm:w-80 lg:w-full lg:max-w-md">
             <div className="absolute inset-[8%] rounded-full bg-linear-to-br from-primary-500/40 to-secondary-500/40 blur-2xl motion-safe:animate-halo" />
             <NetworkHub className="absolute inset-0 h-full w-full motion-safe:animate-spin-slow" />
-            <Image
-              src="/images/logos/dj-logo.png"
-              alt=""
-              width={420}
-              height={393}
-              sizes="(min-width: 1024px) 420px, 320px"
-              loading="eager"
-              fetchPriority="high"
-              className="relative h-full w-full object-contain p-[6%] drop-shadow-xl motion-safe:animate-float"
-            />
+            {/* The logo has a white background, so it sits in a white disc. */}
+            <div className="absolute inset-[8%] flex items-center justify-center overflow-hidden rounded-full bg-white p-[4%] shadow-xl motion-safe:animate-float">
+              <Image
+                src="/images/logos/nic-dj-new.png"
+                alt=""
+                width={1352}
+                height={1163}
+                sizes="(min-width: 1024px) 420px, 320px"
+                loading="eager"
+                fetchPriority="high"
+                className="h-full w-full object-contain"
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -84,7 +87,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 md:grid-cols-2 md:gap-10">
           <div className="group relative aspect-video overflow-hidden rounded-2xl shadow-lg">
             <Image
-              src="/images/banners/start_page_about.jpeg"
+              src="/images/banners/nicdj-hero-background.png"
               alt=""
               fill
               sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"

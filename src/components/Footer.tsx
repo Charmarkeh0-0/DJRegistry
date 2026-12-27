@@ -51,7 +51,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
   return (
     <footer className="relative isolate mt-16 overflow-hidden bg-primary-900 text-white">
-      <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-8 sm:grid-cols-2 lg:grid-cols-4 lg:pr-72">
+      <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-8 sm:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1fr] lg:pr-72">
         {/* Map of Djibouti: its own space on large screens, a faint background on smaller ones. */}
         <DjiboutiMap className="pointer-events-none absolute right-0 top-1/2 -z-10 w-48 -translate-y-1/2 opacity-30 lg:w-64 lg:opacity-100" />
         <div>

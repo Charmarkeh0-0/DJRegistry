@@ -277,6 +277,14 @@
           "title": "Nos actions",
           "text": "Gérer le .dj et accompagner l'écosystème"
         }
+      },
+      "director": {
+        "label": "Message institutionnel",
+        "title": "Le mot du Directeur Général",
+        "quote": "La modernité et la qualité des équipements de télécommunication dont la République de Djibouti s'est dotée, lui confèrent le statut de plaque tournante de la région dans le domaine des télécommunications. En effet, cette performance place le secteur des télécoms djiboutien au premier rang des systèmes africains tant par sa capacité d'accueil que par sa puissance d'interconnexion. L'évolution du réseau a notamment favorisé le développement du commerce, des banques et d'une manière générale des services liés au transport.",
+        "name": "Mohamed Assoweh Bouh",
+        "role": "Directeur Général de Djibouti Telecom",
+        "photoAlt": "Mohamed Assoweh Bouh, Directeur Général de Djibouti Telecom"
       }
     },
     "getDomain": {

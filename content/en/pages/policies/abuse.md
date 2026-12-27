@@ -1,65 +1,49 @@
 ---
-title: "Abuse policy"
-description: "What counts as abuse, how to report it and how it is handled."
-updated: 2026-12-20
-order: 6
+title: "Anti-abuse policy"
+description: "What counts as abuse, how to report it and how the registry handles it."
+updated: 2026-12-27
+order: 5
 placeholder: true
 ---
 
-NIC .dj protects the security, stability and reputation of the .dj domain. This policy applies to all .dj names, accredited registrars, holders and the registry infrastructure.
+This page summarises Articles 26, 32 and 34 of the [.dj Registry Policy](/downloads/Registry-policy-dj_EN.pdf) (working draft, version 0.1). If there is any difference, the full document prevails.
+
+## What counts as abuse
+
+Abuse means using a .dj name for:
+
+- phishing or identity theft;
+- distributing malware or controlling compromised machines (botnets);
+- mass sending of unsolicited messages that serves one of these activities;
+- distributing child sexual abuse material;
+- any other activity found unlawful by a competent authority.
 
 ## Reporting abuse
 
-Write to **abuse@djibtel.dj** (address to be confirmed), giving:
+Anyone can report abuse to the registry through the [Contact](/en/contact) page by choosing the "Report abuse" subject. Include:
 
-- the domain name(s) involved;
-- a description of the abuse;
-- supporting evidence: URLs, logs, screenshots.
+- the domain name concerned;
+- the facts observed;
+- the evidence available (page addresses, message headers, screenshots…).
 
-You can also contact the name's registrar directly, which you can find with the [WHOIS](/en/whois).
+**Never download or attach child sexual abuse material**: the page address is enough.
 
-## What is abuse?
+## Handling
 
-Using a .dj name for, among other things:
-
-| Category | Examples |
+| Step | Time limit |
 |---|---|
-| Technical abuse | Malware distribution, botnet command-and-control, phishing and pharming, DNS abuse, spam supporting these activities |
-| Content and legal abuse | Fraud and scams, identity theft, child sexual abuse material, terrorism-related activities, sale of illegal goods or services, content prohibited by Djiboutian law |
-| Infrastructure abuse | Fast-flux or bulletproof hosting, using a domain to evade law enforcement |
-
-## How reports are handled
-
-1. **Acknowledgement** within 24 to 48 hours (to be confirmed).
-2. **Assessment** of the report's credibility and classification by severity.
-3. **Proportionate action**, coordinated with the registrar and, where needed, the competent authorities.
-
-| Abuse type | Maximum response time |
-|---|---|
-| Critical (malware, phishing, child sexual abuse material) | Immediate to 24 hours |
-| High risk | 48 hours |
-| Standard | 72 hours |
+| Acknowledgement by the registry | 2 working days |
+| Forwarding to the registrar, which investigates and replies | 3 working days |
+| Review if the registrant challenges a measure | 3 working days |
 
 ## Possible measures
 
-Depending on severity and urgency: warning to the registrar or holder, suspension of DNS resolution, domain lock, domain deletion, referral to law enforcement.
+- The registry may **suspend a name without notice** when the evidence shows a serious and immediate threat, or on the decision of a competent authority. It informs the registrant and the registrar at once, unless the law forbids it.
+- It may also **lock** the name, which then cannot be transferred, deleted or modified.
+- If the name appears to have been compromised without the registrant's knowledge (a hacked website, for example), the registry prefers fixing the problem to deleting the name.
 
-Immediate action without notice may be taken for child sexual abuse material, national security threats or active large-scale cyberattacks.
+## Challenging a measure
 
-## Who does what
+The registrant may challenge the suspension: the registry reviews the file within 3 working days and restores the name if the abuse is not established or has stopped. More generally, any registry decision can be challenged in writing within 15 days (see [dispute resolution](/en/policies/dispute-resolution)).
 
-- **The registry** runs a reporting point, coordinates with registrars and authorities, takes proportionate technical measures and keeps a record of cases.
-- **The registrar** has an abuse contact, investigates within reasonable time, takes corrective action and cooperates with the registry.
-- **The holder** uses their name lawfully, answers requests promptly and stops any reported abusive activity immediately.
-
-## Appeals
-
-A registrar can appeal a measure in writing within 10 business days; the registry answers within 15 business days (to be confirmed).
-
-## Confidentiality
-
-Abuse-related information is handled confidentially. It may be shared with law enforcement, national regulators and cybersecurity partners.
-
-## Changes
-
-The registry may change this policy; registrars are notified at least 60 days before any material change, except in emergencies. This policy is governed by the laws of the Republic of Djibouti.
+Outside these cases, the registry does not judge the content published under a .dj name.

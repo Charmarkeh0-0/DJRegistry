@@ -1,28 +1,29 @@
 ---
 title: "The .dj extensions"
-description: "The extensions available under .dj and who they are for."
-updated: 2026-12-20
+description: "The names open for registration under .dj and the rules they must follow."
+updated: 2026-12-27
 order: 1
 placeholder: true
 ---
 
-NIC .dj offers names directly under **.dj** and under several second-level extensions. The list and conditions below are placeholders and will be confirmed by the naming charter.
+NIC .dj registers names **directly under .dj**, in the form `name.dj`. No second-level extension is currently open for registration (see the [naming charter](/en/policies/naming-charter)).
 
-| Extension | For | Example |
+| Extension | For whom | Example |
 |---|---|---|
-| **.dj** | Everyone: companies, associations, individuals | `mycompany.dj` |
-| **.com.dj** | Commercial activities | `shop.com.dj` |
-| **.org.dj** | Associations and non-profit organisations | `association.org.dj` |
-| **.net.dj** | Internet service providers and networks | `network.net.dj` |
-| **.info.dj** | Information websites | `news.info.dj` |
+| **.dj** | Everyone, with no nationality or residence requirement: businesses, associations, individuals | `mycompany.dj` |
+
+## Second-level extensions
+
+The codes **com.dj**, **org.dj**, **edu.dj** and **gouv.dj** are reserved by the registry for possible future zones. A name such as `shop.com.dj` therefore cannot be registered. If the registry opens new zones, they will be announced on this site.
 
 ## Common rules
 
-- 2 to 63 characters: letters a–z, digits and hyphens.
-- No hyphen at the start or the end.
+- 3 to 63 characters: letters a–z without accents, digits and hyphens.
+- No hyphen at the start or end, nor in both the third and fourth positions.
+- Accented names (IDN) are not accepted.
 - Some names are reserved: see the [registration rules](/en/policies/registration-rules).
-- Names with accents (IDN) are not offered yet.
+- Registration term: 1 to 5 years, renewable.
 
-## Check a name
+## Checking a name
 
-Use the [domain search](/en/search) to see whether a name is available in each extension, then choose an [accredited registrar](/en/registrars) to register it.
+Use the [domain search](/en/search) to find out whether a name is available, then choose an [accredited registrar](/en/registrars) to register it.

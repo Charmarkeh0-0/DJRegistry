@@ -1,65 +1,49 @@
 ---
-title: "Lutte contre les abus"
-description: "Ce qui constitue un abus, comment le signaler et comment il est traité."
-updated: 2026-12-20
-order: 6
+title: "Politique de lutte contre les abus"
+description: "Ce qui constitue un abus, comment le signaler et comment le registre le traite."
+updated: 2026-12-27
+order: 5
 placeholder: true
 ---
 
-Le NIC .dj protège la sécurité, la stabilité et la réputation du domaine .dj. Cette politique s'applique à tous les noms en .dj, aux registrars accrédités, aux titulaires et à l'infrastructure du registre.
+Cette page résume les articles 26, 32 et 34 de la [Politique du registre .dj](/downloads/Politique-registre-dj_FR.pdf) (projet de travail, version 0.1). En cas de différence, le document complet fait foi.
+
+## Ce qui constitue un abus
+
+Constitue un abus l'usage d'un nom en .dj pour :
+
+- l'hameçonnage ou l'usurpation d'identité ;
+- la diffusion de logiciels malveillants ou le contrôle de machines compromises (botnets) ;
+- l'envoi massif de messages non sollicités servant l'une de ces activités ;
+- la diffusion de contenus d'exploitation sexuelle de mineurs ;
+- toute autre activité jugée illicite par une autorité compétente.
 
 ## Signaler un abus
 
-Écrivez à **abuse@djibtel.dj** (adresse à confirmer) en indiquant :
+Toute personne peut signaler un abus au registre, par la page [Contact](/fr/contact) en choisissant le sujet « Signaler un abus ». Indiquez :
 
-- le ou les noms de domaine concernés ;
-- une description de l'abus constaté ;
-- des éléments de preuve : adresses (URL), journaux, captures d'écran.
+- le nom de domaine concerné ;
+- les faits constatés ;
+- les preuves disponibles (adresses des pages, en-têtes de messages, captures d'écran…).
 
-Vous pouvez aussi contacter directement le registrar du nom, que vous trouverez avec le [WHOIS](/fr/whois).
+**Ne téléchargez et ne joignez jamais de contenu d'exploitation sexuelle de mineurs** : l'adresse de la page suffit.
 
-## Qu'est-ce qu'un abus ?
+## Traitement
 
-L'usage d'un nom en .dj pour, notamment :
-
-| Catégorie | Exemples |
+| Étape | Délai |
 |---|---|
-| Abus technique | Diffusion de logiciels malveillants, commande de botnets, hameçonnage (*phishing*) et *pharming*, abus du DNS, spam servant ces activités |
-| Abus de contenu ou illégal | Fraude et escroqueries, usurpation d'identité, contenus pédocriminels, activités liées au terrorisme, vente de biens ou services illégaux, contenus interdits par la loi djiboutienne |
-| Abus d'infrastructure | Hébergement *fast-flux* ou « bulletproof », usage d'un nom pour échapper aux autorités |
-
-## Traitement des signalements
-
-1. **Accusé de réception** sous 24 à 48 heures (délai à confirmer).
-2. **Évaluation** de la crédibilité du signalement et classement selon sa gravité.
-3. **Action** proportionnée, en coordination avec le registrar et, si nécessaire, les autorités compétentes.
-
-| Type d'abus | Délai de réponse maximal |
-|---|---|
-| Critique (logiciels malveillants, hameçonnage, contenus pédocriminels) | Immédiat à 24 heures |
-| Risque élevé | 48 heures |
-| Standard | 72 heures |
+| Accusé de réception par le registre | 2 jours ouvrables |
+| Transmission au bureau d'enregistrement, qui enquête et répond | 3 jours ouvrables |
+| Réexamen en cas de contestation par le titulaire | 3 jours ouvrables |
 
 ## Mesures possibles
 
-Selon la gravité et l'urgence : avertissement au registrar ou au titulaire, suspension de la résolution DNS, verrouillage du nom, suppression du nom, signalement aux forces de l'ordre.
+- Le registre peut **suspendre un nom sans préavis** lorsque les preuves montrent une menace grave et immédiate, ou sur décision d'une autorité compétente. Il en informe aussitôt le titulaire et le bureau d'enregistrement, sauf interdiction légale.
+- Il peut aussi **verrouiller** le nom : celui-ci ne peut alors être ni transféré, ni supprimé, ni modifié.
+- Si le nom semble avoir été compromis à l'insu du titulaire (site piraté, par exemple), le registre privilégie la correction du problème plutôt que la suppression.
 
-Une action immédiate, sans préavis, peut être prise en cas de contenus pédocriminels, de menace pour la sécurité nationale ou de cyberattaque active à grande échelle.
+## Contester une mesure
 
-## Rôles de chacun
+Le titulaire peut contester la suspension : le registre réexamine le dossier sous 3 jours ouvrables et rétablit le nom si l'abus n'est pas établi ou a cessé. Plus généralement, toute décision du registre peut être contestée par écrit dans les 15 jours (voir la [résolution des litiges](/fr/policies/dispute-resolution)).
 
-- **Le registre** tient un point de signalement, coordonne avec les registrars et les autorités, prend des mesures techniques proportionnées et conserve un historique des cas.
-- **Le registrar** dispose d'un contact abus, enquête dans des délais raisonnables, prend les mesures correctives et coopère avec le registre.
-- **Le titulaire** utilise son nom conformément à la loi, répond rapidement aux demandes et cesse immédiatement toute activité abusive signalée.
-
-## Recours
-
-Un registrar peut contester une mesure par écrit dans les 10 jours ouvrables ; le registre répond dans les 15 jours ouvrables (délais à confirmer).
-
-## Confidentialité
-
-Les informations liées aux abus sont traitées de façon confidentielle. Elles peuvent être partagées avec les forces de l'ordre, les autorités de régulation nationales et les partenaires en cybersécurité.
-
-## Modifications
-
-Le registre peut modifier cette politique ; les registrars sont prévenus au moins 60 jours avant tout changement important, sauf urgence. Cette politique est régie par le droit de la République de Djibouti.
+Hormis ces cas, le registre n'est pas juge des contenus publiés sous un nom en .dj.

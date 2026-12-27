@@ -7,7 +7,7 @@ import type { Locale } from "@/i18n/config";
 import { type Dictionary, getDictionary } from "@/i18n/dictionaries";
 import { format } from "@/i18n/format";
 import { requireLocale } from "@/i18n/locale";
-import { defaultZone, isZone, zones } from "@/lib/domain/zones";
+import { defaultZone, isZone } from "@/lib/domain/zones";
 import type { AvailabilityResult } from "@/lib/registry";
 import { type SearchResponse, searchDomain } from "@/lib/registry/service";
 
@@ -65,11 +65,11 @@ export default async function SearchPage({ params, searchParams }: PageProps<"/[
             {t.zonesLink} <ArrowRightIcon width={16} height={16} />
           </Link>
         </div>
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {zones.map((zone) => (
-            <li key={zone} className="rounded-2xl border border-line bg-white p-5 shadow-sm">
-              <p className="text-2xl font-extrabold text-primary-700">.{zone}</p>
-              <p className="mt-2 text-sm text-muted">{t.zones[zone.replace(/\.dj$/, "") as keyof typeof t.zones]}</p>
+        <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+          {t.facts.map((fact) => (
+            <li key={fact.value} className="rounded-2xl border border-line bg-white p-5 shadow-sm">
+              <p className="text-2xl font-extrabold text-primary-700">{fact.value}</p>
+              <p className="mt-2 text-sm text-muted">{fact.text}</p>
             </li>
           ))}
         </ul>

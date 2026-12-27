@@ -1,60 +1,42 @@
 ---
 title: "Acceptable use"
-description: "The rules of use that apply to every .dj domain holder."
-updated: 2026-12-20
-order: 7
+description: "The commitments of anyone who registers or uses a .dj name."
+updated: 2026-12-27
+order: 4
 placeholder: true
 ---
 
-This policy sets the rules and obligations of any person or organisation that registers, uses or manages a .dj name ("holder"). It protects the security, stability and integrity of the .dj domain.
+This page brings together the usage rules in the [.dj Registry Policy](/downloads/Registry-policy-dj_EN.pdf) (Articles 15, 17, 19, 21, 31 and 32) and in Annex 3 of the [registry–registrar agreement](/downloads/Registry-registrar-agreement-dj_EN.pdf) (working drafts, version 0.1). If there is any difference, those documents prevail.
 
-## Your obligations
+## Your commitments as a registrant
 
-As a holder, you must:
+By registering a .dj name, you:
 
-1. provide accurate, complete and up-to-date contact details;
-2. use your name in line with the laws of Djibouti and applicable international law;
-3. answer promptly any request from your registrar or the registry about abuse or compliance;
-4. make sure the use of your name does not disrupt the .dj infrastructure or the DNS.
+- accept the registry policy and its updates;
+- guarantee that your data is accurate and keep it up to date;
+- guarantee that, to your knowledge, the name does not infringe the rights of a third party;
+- undertake not to use the name for unlawful purposes;
+- protect your authorisation code and are responsible for how the name is used, including by people you authorise.
 
-## Prohibited activities
+## Prohibited uses
 
-**Technical abuse**
+A .dj name must not be used for:
 
-- Distributing malware, viruses, ransomware or spyware.
-- Botnet command-and-control.
-- DNS abuse (hijacking, fast-flux hosting…).
+- phishing or identity theft;
+- distributing malware or controlling compromised machines;
+- mass sending of unsolicited messages that serves one of these activities;
+- distributing child sexual abuse material;
+- any other activity found unlawful by a competent authority.
 
-**Fraudulent or illegal activities**
+The name itself must not incite hatred, violence or an offence, nor impersonate a public institution (see the [naming charter](/en/policies/naming-charter)).
 
-- Phishing, pharming or email spoofing.
-- Fraud, scams, identity theft, credit card fraud.
-- Selling, distributing or promoting illegal goods or services.
+## Prohibited practices
 
-**Harmful content**
+- Taking advantage of a name's deletion through deceptive practices or misuse of access to the registration system.
+- Bulk extraction of WHOIS or RDAP data, using it for marketing, or attempting to rebuild the database. The registry may limit or block abusive access.
 
-- Child sexual abuse material or content breaking Djiboutian law.
-- Terrorist, extremist or hateful content.
-- Content infringing intellectual property rights.
+## Consequences
 
-**Rule violations**
+In case of breach, the name may be **suspended, locked, transferred or deleted** in the cases set out in the policy. Reports are handled under the [anti-abuse policy](/en/policies/abuse).
 
-- Providing false or inaccurate WHOIS/RDAP data.
-- Getting around registry or registrar rules, including on premium or reserved names.
-- Reselling or bulk-registering names against registry policies.
-
-## Registry measures
-
-The registry may suspend, lock or delete a name that breaks this policy, require corrections and cooperate with the authorities. These measures may be taken **without notice** in urgent cases: child sexual abuse or terrorist content, large-scale malware or phishing operations, threats to national infrastructure.
-
-## Reporting abuse
-
-See the [abuse policy](/en/policies/abuse). Holders must cooperate fully with any investigation.
-
-## Liability
-
-The registry is not liable for damages resulting from measures taken in good faith under this policy. Holders remain responsible for the content, systems and services linked to their name.
-
-## Changes
-
-This policy may change; changes are announced to registrars and holders at least 30 days in advance, except in emergencies. It is governed by the laws of the Republic of Djibouti.
+Outside these cases, the registry does not judge the content published under a .dj name.

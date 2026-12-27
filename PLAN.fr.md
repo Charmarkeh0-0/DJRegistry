@@ -72,7 +72,7 @@ Il doit être **bilingue (FR/EN)**, accessible, rapide, sécurisé et maintenabl
 ├── Accueil              Barre de recherche, messages clés, dernières actualités
 ├── Recherche de domaine Disponibilité + suggestions + lien vers les registrars
 ├── WHOIS / RDAP         Formulaire, résultats, anti-abus
-├── Obtenir un .dj       Fonctionnement · Extensions .dj (.com.dj…) · Renouvellement & transfert
+├── Obtenir un .dj       Fonctionnement · Extensions .dj · Renouvellement & transfert
 ├── Registrars           Espace registrar · Annuaire · Devenir registrar
 ├── Ressources & Politiques  Une seule page d'accueil :
 │     Politiques         Charte de nommage · Règles d'enregistrement & noms réservés
@@ -288,13 +288,13 @@ Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifian
 **À décider en Phase 0 :**
 
 1. ~~Domaine du site ?~~ Décidé : **`nic.dj`**, sous la marque **NIC .dj**.
-2. Quelles zones de second niveau existent et qui peut y enregistrer ?
+2. ~~Zones de second niveau ?~~ Projet de politique du registre : uniquement `nom.dj` ; com.dj, org.dj, edu.dj et gouv.dj sont réservés comme zones futures.
 3. Les tarifs sont-ils publiés ou fixés uniquement par les registrars ?
 4. Que montrent la recherche et le WHOIS en production avant CoCCA : mock, « bientôt disponible » ou lien vers les registrars ?
 5. Qui valide le contenu ?
 6. La loi djiboutienne sur la protection des données encadre-t-elle l'affichage WHOIS ?
 7. Contacts officiels pour les registrars, les abus et la presse ?
-8. Période de grâce, délai de transfert, délais de traitement des abus et de recours (rédigés d'après le contrat registre-registrar) ?
+8. ~~Période de grâce, délai de transfert, délais des abus et des recours ?~~ Fixés par le projet de politique du registre v0.1 (`docs/legal/`) ; à confirmer à son adoption.
 9. DNSSEC est-il obligatoire pour les registrars ?
 
 ---

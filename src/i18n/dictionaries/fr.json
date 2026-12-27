@@ -121,30 +121,38 @@
     "statusReserved": "réservé",
     "priceNote": "Le registre ne vend pas de noms directement : les prix sont fixés par les registrars.",
     "invalidTitle": "Ce nom n'est pas valide",
-    "rules": "Autorisé : lettres a–z, chiffres, tirets (sauf au début et à la fin), 2 à 63 caractères.",
+    "rules": "Autorisé : lettres a–z, chiffres, tirets (sauf au début et à la fin), 3 à 63 caractères.",
     "errors": {
       "empty": "Saisissez un nom de domaine.",
-      "tooShort": "Le nom est trop court (2 caractères minimum).",
+      "tooShort": "Le nom est trop court (3 caractères minimum).",
       "tooLong": "Le nom est trop long (63 caractères maximum).",
       "invalidCharacters": "Le nom contient des caractères non autorisés.",
       "hyphenPosition": "Le nom ne peut pas commencer ni finir par un tiret.",
       "notDj": "Ce n'est pas un nom en .dj.",
+      "secondLevel": "Seuls les noms de la forme nom.dj peuvent être enregistrés : les extensions comme .com.dj ou .org.dj ne sont pas ouvertes.",
       "idnNotSupported": "Les noms avec accents ou caractères spéciaux ne sont pas encore pris en charge."
     },
-    "zonesTitle": "Les extensions disponibles",
-    "zones": {
-      "dj": "Pour tous : entreprises, associations, particuliers.",
-      "com": "Activités commerciales.",
-      "org": "Associations et organisations à but non lucratif.",
-      "net": "Fournisseurs d'accès et réseaux.",
-      "info": "Sites d'information."
-    },
-    "zonesLink": "Conditions par extension",
+    "zonesTitle": "Le .dj en bref",
+    "facts": [
+      {
+        "value": "nom.dj",
+        "text": "Ouvert à tous, sans condition de nationalité ni de résidence : entreprises, associations, particuliers."
+      },
+      {
+        "value": "3 à 63",
+        "text": "Caractères : lettres a–z sans accent, chiffres et tirets."
+      },
+      {
+        "value": "1 à 5 ans",
+        "text": "Durée d'enregistrement, renouvelable auprès de votre registrar."
+      }
+    ],
+    "zonesLink": "En savoir plus sur l'extension .dj",
     "stepsTitle": "Comment obtenir votre nom en .dj",
     "steps": [
       {
         "title": "Recherchez",
-        "text": "Vérifiez que le nom souhaité est libre, dans une ou plusieurs extensions."
+        "text": "Vérifiez que le nom souhaité est libre."
       },
       {
         "title": "Choisissez un registrar",
@@ -160,7 +168,7 @@
       "Court, facile à prononcer et à retenir.",
       "Évitez les tirets multiples et les fautes d'orthographe faciles.",
       "Vérifiez qu'il ne reprend pas une marque ou un nom protégé.",
-      "Protégez votre marque en réservant plusieurs extensions."
+      "Pensez aux variantes de votre nom : abréviations, avec ou sans tiret."
     ],
     "ctaTitle": "Votre nom est disponible ?",
     "ctaText": "Enregistrez-le dès maintenant auprès d'un registrar accrédité.",
@@ -292,8 +300,8 @@
       "conditionsTitle": "Conditions d'enregistrement",
       "conditions": [
         "Le nom doit être unique et conforme aux règles du NIC.",
-        "Il peut contenir des lettres, des chiffres et des tirets.",
-        "La durée d'enregistrement est de 1 à 3 ans."
+        "Il contient de 3 à 63 caractères : lettres, chiffres et tirets.",
+        "La durée d'enregistrement est de 1 à 5 ans."
       ],
       "conditionsButton": "Consulter les conditions",
       "stepsTitle": "Les étapes",

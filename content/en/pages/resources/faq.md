@@ -27,7 +27,7 @@ placeholder: true
 <details class="faq-item">
 <summary><span>Who can register a .dj name?</span></summary>
 <div class="faq-answer">
-<p>Anyone can register a name directly under .dj: businesses, associations and individuals. The second-level extensions (.com.dj, .org.dj, .net.dj, .info.dj) are meant for specific uses. See <a href="/en/domains/extensions">the .dj extensions</a>.</p>
+<p>Any natural or legal person can register a .dj name, with no nationality or residence requirement: businesses, associations and individuals. Names are registered directly under .dj (name.dj); extensions such as .com.dj are not open. See <a href="/en/domains/extensions">the .dj extensions</a>.</p>
 </div>
 </details>
 
@@ -48,14 +48,14 @@ placeholder: true
 <details class="faq-item">
 <summary><span>How long is a name registered for?</span></summary>
 <div class="faq-answer">
-<p>A .dj name is registered for 1 to 3 years, and can be renewed. Remember to renew it before its expiry date.</p>
+<p>A .dj name is registered for 1 to 5 years, and can be renewed. Remember to renew it before its expiry date.</p>
 </div>
 </details>
 
 <details class="faq-item">
 <summary><span>Which characters can I use?</span></summary>
 <div class="faq-answer">
-<p>A name can have 2 to 63 characters: letters a to z, digits and hyphens. It cannot start or end with a hyphen. Names with accents are not offered yet, and some names are reserved: see the <a href="/en/policies/registration-rules">registration rules</a>.</p>
+<p>A name can have 3 to 63 characters: letters a to z, digits and hyphens. It cannot start or end with a hyphen. Names with accents are not accepted, and some names are reserved: see the <a href="/en/policies/registration-rules">registration rules</a>.</p>
 </div>
 </details>
 

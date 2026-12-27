@@ -28,37 +28,54 @@ const registeredDomains: DomainRecord[] = [
     dnssec: false,
   },
   {
-    domain: "example.com.dj",
+    domain: "commerce-example.dj",
     status: ["active"],
     registeredAt: "2019-11-20",
     expiresAt: "2026-11-20",
     updatedAt: "2025-11-21",
     registrar: { id: "registrar-1", name: "Registrar Example 1" },
     registrant: { kind: "organization", name: "Example Trading Company" },
-    nameservers: ["ns1.example.com.dj", "ns2.example.com.dj"],
+    nameservers: ["ns1.commerce-example.dj", "ns2.commerce-example.dj"],
     dnssec: false,
   },
   {
-    domain: "exemple.info.dj",
+    domain: "exemple-info.dj",
     status: ["active"],
     registeredAt: "2018-09-01",
     expiresAt: "2028-09-01",
     updatedAt: "2024-09-02",
     registrar: { id: "registrar-3", name: "Registrar Example 3" },
     registrant: { kind: "organization", name: "Exemple Info" },
-    nameservers: ["ns1.exemple.info.dj"],
+    nameservers: ["ns1.exemple-info.dj"],
     dnssec: true,
   },
 ];
 
-/** PLACEHOLDER reserved names, until the registration policy defines the real list. */
+/** Examples from the registry policy, Annex C. The full list is kept by the registry. */
 const reservedDomains = new Set([
+  // State institutions
+  "presidence.dj",
+  "gouvernement.dj",
+  "armee.dj",
+  // Local authorities and places
+  "djibouti.dj",
+  "ali-sabieh.dj",
+  "tadjourah.dj",
+  "obock.dj",
+  // Emergency and public services
+  "police.dj",
+  "pompiers.dj",
+  "urgence.dj",
+  // Technical names
   "nic.dj",
   "whois.dj",
+  "rdap.dj",
+  "dns.dj",
   "registry.dj",
-  "gouvernement.dj",
-  "presidence.dj",
+  // Codes that could serve as future zones
   "com.dj",
+  "gouv.dj",
+  "edu.dj",
   "org.dj",
   "net.dj",
   "info.dj",

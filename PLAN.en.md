@@ -72,7 +72,7 @@ To be re-checked in Phase 0.
 ├── Home                 Search bar, key messages, latest news
 ├── Domain search        Availability + suggestions + link to registrars
 ├── WHOIS / RDAP         Lookup form, results, anti-abuse
-├── Get a .dj domain     How it works · .dj extensions (.com.dj…) · Renewal & transfer
+├── Get a .dj domain     How it works · .dj extensions · Renewal & transfer
 ├── Registrars           Registrar area · Directory · Become a registrar
 ├── Resources & Policies One hub page:
 │     Policies           Naming charter · Registration rules & reserved names
@@ -288,13 +288,13 @@ Each epic becomes a GitHub milestone or parent issue. IDs are never reused. Stat
 **To decide in Phase 0:**
 
 1. ~~Site domain?~~ Decided: **`nic.dj`**, under the **NIC .dj** brand.
-2. Which second-level zones exist and who can register them?
+2. ~~Second-level zones?~~ Draft registry policy: only `name.dj`; com.dj, org.dj, edu.dj and gouv.dj are reserved as future zones.
 3. Are prices published, or set only by registrars?
 4. What do search/WHOIS show in production before CoCCA: mock, "coming soon", or a link to registrars?
 5. Who approves content?
 6. Does Djiboutian data-protection law constrain WHOIS display?
 7. Official contacts for registrars, abuse and press?
-8. Grace period, transfer delay, abuse response times and appeal deadlines (drafted from the registry-registrar agreement)?
+8. ~~Grace period, transfer delay, abuse and appeal deadlines?~~ Set by the draft registry policy v0.1 (`docs/legal/`); confirm when it is adopted.
 9. Is DNSSEC mandatory for registrars?
 
 ---

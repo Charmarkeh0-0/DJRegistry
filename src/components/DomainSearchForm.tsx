@@ -7,6 +7,7 @@ import { SearchIcon } from "./Icons";
 /**
  * Search bar used on the home page ("hero" style) and the search page ("default" style).
  * Submits to /[locale]/search?q=…&zone=…
+ * While .dj is the only zone, the zone menu is replaced by a fixed ".dj" suffix.
  */
 export function DomainSearchForm({
   locale,
@@ -22,6 +23,7 @@ export function DomainSearchForm({
   variant?: "default" | "hero";
 }) {
   const hero = variant === "hero";
+  const singleZone = zones.length === 1;
   const zoneOptions = zones.map((z) => (
     <option key={z} value={z}>
       .{z}
@@ -51,17 +53,25 @@ export function DomainSearchForm({
           // The whole bar shows the focus ring (focus-within), so the input's own outline is removed.
           className="min-w-0 flex-1 bg-transparent px-3 py-2.5 text-base text-ink placeholder:text-muted focus-visible:outline-none sm:text-lg"
         />
-        <label htmlFor="domain-zone" className="sr-only">
-          {dict.search.zoneLabel}
-        </label>
-        <select
-          id="domain-zone"
-          name="zone"
-          defaultValue={zone}
-          className="border-l border-line bg-transparent px-2 py-2.5 font-semibold text-ink focus-visible:outline-none sm:px-3 sm:text-lg"
-        >
-          {zoneOptions}
-        </select>
+        {singleZone ? (
+          <span aria-hidden="true" className="border-l border-line px-3 py-2.5 font-semibold text-ink sm:text-lg">
+            .{zones[0]}
+          </span>
+        ) : (
+          <>
+            <label htmlFor="domain-zone" className="sr-only">
+              {dict.search.zoneLabel}
+            </label>
+            <select
+              id="domain-zone"
+              name="zone"
+              defaultValue={zone}
+              className="border-l border-line bg-transparent px-2 py-2.5 font-semibold text-ink focus-visible:outline-none sm:px-3 sm:text-lg"
+            >
+              {zoneOptions}
+            </select>
+          </>
+        )}
         <button
           type="submit"
           className="rounded-full bg-primary-700 px-5 py-2.5 font-semibold text-white hover:bg-primary-900 sm:px-8 sm:text-lg"
@@ -88,17 +98,21 @@ export function DomainSearchForm({
         spellCheck={false}
         className="min-w-0 flex-1 rounded-lg border border-line bg-white px-4 py-3 text-lg text-ink placeholder:text-muted"
       />
-      <label htmlFor="domain-zone" className="sr-only">
-        {dict.search.zoneLabel}
-      </label>
-      <select
-        id="domain-zone"
-        name="zone"
-        defaultValue={zone}
-        className="rounded-lg border border-line bg-white px-3 py-3 text-lg text-ink"
-      >
-        {zoneOptions}
-      </select>
+      {!singleZone && (
+        <>
+          <label htmlFor="domain-zone" className="sr-only">
+            {dict.search.zoneLabel}
+          </label>
+          <select
+            id="domain-zone"
+            name="zone"
+            defaultValue={zone}
+            className="rounded-lg border border-line bg-white px-3 py-3 text-lg text-ink"
+          >
+            {zoneOptions}
+          </select>
+        </>
+      )}
       <button
         type="submit"
         className="rounded-lg bg-primary-700 px-6 py-3 text-lg font-semibold text-white hover:bg-primary-900"

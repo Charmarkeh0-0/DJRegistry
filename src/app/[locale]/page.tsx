@@ -66,8 +66,8 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <div aria-hidden="true" className="relative mx-auto aspect-square w-64 sm:w-80 lg:w-full lg:max-w-md">
             <div className="absolute inset-[8%] rounded-full bg-linear-to-br from-primary-500/40 to-secondary-500/40 blur-2xl motion-safe:animate-halo" />
             <NetworkHub className="absolute inset-0 h-full w-full motion-safe:animate-spin-slow" />
-            {/* The logo has a white background, so it sits in a white disc. */}
-            <div className="absolute inset-[8%] flex items-center justify-center overflow-hidden rounded-full bg-white p-[4%] shadow-xl motion-safe:animate-float">
+            {/* The logo is a transparent PNG: no disc behind it, only a shadow that follows its outline. */}
+            <div className="absolute inset-[8%] flex items-center justify-center p-[4%] drop-shadow-xl motion-safe:animate-float">
               <Image
                 src="/images/logos/nic-dj-new.png"
                 alt=""

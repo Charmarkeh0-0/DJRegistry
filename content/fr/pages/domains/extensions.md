@@ -1,28 +1,29 @@
 ---
 title: "Les extensions .dj"
-description: "Les extensions disponibles sous .dj et à qui elles s'adressent."
-updated: 2026-12-20
+description: "Les noms ouverts à l'enregistrement sous .dj et les règles qu'ils doivent respecter."
+updated: 2026-12-27
 order: 1
 placeholder: true
 ---
 
-Le NIC .dj propose des noms directement sous **.dj** et sous plusieurs extensions de second niveau. La liste et les conditions ci-dessous sont provisoires et seront confirmées par la charte de nommage.
+Le NIC .dj enregistre des noms **directement sous .dj**, sous la forme `nom.dj`. Il n'existe pas aujourd'hui d'extension de second niveau ouverte à l'enregistrement (voir la [charte de nommage](/fr/policies/naming-charter)).
 
 | Extension | Pour qui | Exemple |
 |---|---|---|
-| **.dj** | Tout le monde : entreprises, associations, particuliers | `monentreprise.dj` |
-| **.com.dj** | Activités commerciales | `boutique.com.dj` |
-| **.org.dj** | Associations et organisations à but non lucratif | `association.org.dj` |
-| **.net.dj** | Fournisseurs de services Internet et réseaux | `reseau.net.dj` |
-| **.info.dj** | Sites d'information | `actualites.info.dj` |
+| **.dj** | Tout le monde, sans condition de nationalité ni de résidence : entreprises, associations, particuliers | `monentreprise.dj` |
+
+## Extensions de second niveau
+
+Les codes **com.dj**, **org.dj**, **edu.dj** et **gouv.dj** sont réservés par le registre pour d'éventuelles zones futures. Un nom comme `boutique.com.dj` ne peut donc pas être enregistré. Si le registre ouvre de nouvelles zones, elles seront annoncées sur ce site.
 
 ## Règles communes
 
-- De 2 à 63 caractères : lettres a–z, chiffres et tirets.
-- Pas de tiret au début ni à la fin.
+- De 3 à 63 caractères : lettres a–z sans accent, chiffres et tirets.
+- Pas de tiret au début ni à la fin, ni en troisième et quatrième positions à la fois.
+- Les noms avec accents (IDN) ne sont pas acceptés.
 - Certains noms sont réservés : voir les [règles d'enregistrement](/fr/policies/registration-rules).
-- Les noms avec accents (IDN) ne sont pas encore proposés.
+- Durée d'enregistrement : de 1 à 5 ans, renouvelable.
 
 ## Vérifier un nom
 
-Utilisez la [recherche de domaine](/fr/search) pour savoir si un nom est disponible dans chaque extension, puis choisissez un [registrar accrédité](/fr/registrars) pour l'enregistrer.
+Utilisez la [recherche de domaine](/fr/search) pour savoir si un nom est disponible, puis choisissez un [registrar accrédité](/fr/registrars) pour l'enregistrer.

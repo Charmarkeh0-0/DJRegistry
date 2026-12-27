@@ -1,6 +1,6 @@
-import { defaultZone, type Zone, zones } from "./zones";
+import { defaultZone, reservedSecondLevel, type Zone, zones } from "./zones";
 
-export const LABEL_MIN_LENGTH = 2;
+export const LABEL_MIN_LENGTH = 3;
 export const LABEL_MAX_LENGTH = 63;
 
 export type DomainError =
@@ -10,27 +10,29 @@ export type DomainError =
   | "invalidCharacters"
   | "hyphenPosition"
   | "notDj"
+  | "secondLevel"
   | "idnNotSupported";
 
 export interface ParsedDomain {
-  /** The registrable part, e.g. "example" in "example.com.dj". */
+  /** The registrable part, e.g. "example" in "example.dj". */
   label: string;
   zone: Zone;
-  /** Full name, e.g. "example.com.dj". */
+  /** Full name, e.g. "example.dj". */
   fqdn: string;
 }
 
 export type ParseResult = { ok: true; domain: ParsedDomain } | { ok: false; error: DomainError };
 
-// Longest zones first, so "example.com.dj" matches "com.dj" before "dj".
+// Longest zones first, in case second-level zones are added later.
 const zonesBySpecificity = [...zones].sort((a, b) => b.length - a.length);
 
 /**
- * Turns what a visitor typed ("Example", "example.dj", "https://www.example.com.dj/page")
+ * Turns what a visitor typed ("Example", "example.dj", "https://www.example.dj/page")
  * into a validated .dj domain name.
  *
- * Rules (placeholders until the naming charter is written): letters a–z, digits and hyphens,
- * 2–63 characters, no hyphen at the start or end, internationalised names (IDN) not supported yet.
+ * Rules from the registry policy (draft v0.1, Article 15): letters a–z, digits and hyphens,
+ * 3–63 characters, no hyphen at the start or end nor in both the 3rd and 4th positions,
+ * no internationalised names (IDN). Only names of the form "name.dj" (Article 1.2).
  */
 export function parseDomain(input: string, fallbackZone: Zone = defaultZone): ParseResult {
   let name = input.trim().toLowerCase();
@@ -52,8 +54,10 @@ export function parseDomain(input: string, fallbackZone: Zone = defaultZone): Pa
     return { ok: false, error: "notDj" };
   }
 
-  // "shop.example.dj" → the registrable name is "example.dj".
-  label = label.split(".").pop() ?? "";
+  // "shop.example.dj" → the registrable name is "example.dj"; "example.com.dj" is refused.
+  const parts = label.split(".");
+  label = parts.pop() ?? "";
+  if (parts.length > 0 && reservedSecondLevel.includes(label)) return { ok: false, error: "secondLevel" };
 
   if (label === "") return { ok: false, error: "empty" };
   if (label.length < LABEL_MIN_LENGTH) return { ok: false, error: "tooShort" };

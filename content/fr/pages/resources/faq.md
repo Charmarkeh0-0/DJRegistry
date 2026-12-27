@@ -27,7 +27,7 @@ placeholder: true
 <details class="faq-item">
 <summary><span>Qui peut enregistrer un nom en .dj ?</span></summary>
 <div class="faq-answer">
-<p>Tout le monde peut enregistrer un nom directement sous .dj : entreprises, associations et particuliers. Les extensions de second niveau (.com.dj, .org.dj, .net.dj, .info.dj) sont destinées à des usages précis. Voir <a href="/fr/domains/extensions">les extensions .dj</a>.</p>
+<p>Toute personne physique ou morale peut enregistrer un nom en .dj, sans condition de nationalité ni de résidence : entreprises, associations et particuliers. Les noms s'enregistrent directement sous .dj (nom.dj) ; les extensions comme .com.dj ne sont pas ouvertes. Voir <a href="/fr/domains/extensions">les extensions .dj</a>.</p>
 </div>
 </details>
 
@@ -48,14 +48,14 @@ placeholder: true
 <details class="faq-item">
 <summary><span>Pour combien de temps un nom est-il enregistré ?</span></summary>
 <div class="faq-answer">
-<p>Un nom en .dj s'enregistre pour une durée de 1 à 3 ans, renouvelable. Pensez à le renouveler avant sa date d'expiration.</p>
+<p>Un nom en .dj s'enregistre pour une durée de 1 à 5 ans, renouvelable. Pensez à le renouveler avant sa date d'expiration.</p>
 </div>
 </details>
 
 <details class="faq-item">
 <summary><span>Quels caractères puis-je utiliser ?</span></summary>
 <div class="faq-answer">
-<p>Un nom peut contenir de 2 à 63 caractères : lettres de a à z, chiffres et tirets. Il ne peut pas commencer ni finir par un tiret. Les noms avec accents ne sont pas encore proposés, et certains noms sont réservés : voir les <a href="/fr/policies/registration-rules">règles d'enregistrement</a>.</p>
+<p>Un nom peut contenir de 3 à 63 caractères : lettres de a à z, chiffres et tirets. Il ne peut pas commencer ni finir par un tiret. Les noms avec accents ne sont pas acceptés, et certains noms sont réservés : voir les <a href="/fr/policies/registration-rules">règles d'enregistrement</a>.</p>
 </div>
 </details>
 

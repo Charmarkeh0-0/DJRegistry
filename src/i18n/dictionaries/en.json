@@ -121,30 +121,38 @@
     "statusReserved": "reserved",
     "priceNote": "The registry does not sell names directly: prices are set by registrars.",
     "invalidTitle": "This name is not valid",
-    "rules": "Allowed: letters a–z, digits, hyphens (not at the start or end), 2 to 63 characters.",
+    "rules": "Allowed: letters a–z, digits, hyphens (not at the start or end), 3 to 63 characters.",
     "errors": {
       "empty": "Enter a domain name.",
-      "tooShort": "The name is too short (2 characters minimum).",
+      "tooShort": "The name is too short (3 characters minimum).",
       "tooLong": "The name is too long (63 characters maximum).",
       "invalidCharacters": "The name contains characters that are not allowed.",
       "hyphenPosition": "The name cannot start or end with a hyphen.",
       "notDj": "This is not a .dj name.",
+      "secondLevel": "Only names of the form name.dj can be registered: extensions such as .com.dj or .org.dj are not open.",
       "idnNotSupported": "Names with accents or special characters are not supported yet."
     },
-    "zonesTitle": "Available extensions",
-    "zones": {
-      "dj": "For everyone: businesses, associations, individuals.",
-      "com": "Commercial activities.",
-      "org": "Associations and non-profit organisations.",
-      "net": "Internet service providers and networks.",
-      "info": "Information websites."
-    },
-    "zonesLink": "Conditions per extension",
+    "zonesTitle": ".dj at a glance",
+    "facts": [
+      {
+        "value": "name.dj",
+        "text": "Open to everyone, with no nationality or residence requirement: businesses, associations, individuals."
+      },
+      {
+        "value": "3 to 63",
+        "text": "Characters: letters a–z without accents, digits and hyphens."
+      },
+      {
+        "value": "1 to 5 years",
+        "text": "Registration term, renewable through your registrar."
+      }
+    ],
+    "zonesLink": "More about the .dj extension",
     "stepsTitle": "How to get your .dj name",
     "steps": [
       {
         "title": "Search",
-        "text": "Check that the name you want is free, in one or more extensions."
+        "text": "Check that the name you want is free."
       },
       {
         "title": "Choose a registrar",
@@ -160,7 +168,7 @@
       "Short, easy to say and to remember.",
       "Avoid multiple hyphens and easy misspellings.",
       "Check that it does not copy a trademark or a protected name.",
-      "Protect your brand by registering several extensions."
+      "Consider variants of your name: abbreviations, with or without a hyphen."
     ],
     "ctaTitle": "Is your name available?",
     "ctaText": "Register it now with an accredited registrar.",
@@ -292,8 +300,8 @@
       "conditionsTitle": "Registration conditions",
       "conditions": [
         "The name must be unique and follow the NIC rules.",
-        "It can contain letters, digits and hyphens.",
-        "Registration lasts from 1 to 3 years."
+        "It has 3 to 63 characters: letters, digits and hyphens.",
+        "Registration lasts from 1 to 5 years."
       ],
       "conditionsButton": "See the conditions",
       "stepsTitle": "The steps",

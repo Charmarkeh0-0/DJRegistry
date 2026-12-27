@@ -1,38 +1,35 @@
 ---
 title: "Downloads"
-description: "Policies, registrar documents and forms to download."
+description: "The .dj registry's reference documents: policy, accreditation agreement and application form."
 updated: 2026-12-27
 order: 2
 placeholder: true
 ---
 
-Find the official NIC .dj documents here. PDF files will be added before launch; until then, links go to the online version where it exists.
+Here are the three reference documents of the .dj registry, in French and English. They are **working drafts (version 0.1 of 27 December 2026)** and may still change before they are adopted.
 
-## Policies
+<div class="doc-cards">
+<article class="doc-card">
+<p class="doc-card-tag">Everyone</p>
+<h2>.dj Registry Policy</h2>
+<p>The reference text for .dj: who may register a name, naming rules, reserved names, the life cycle of a name, registrar accreditation, anti-abuse measures and dispute resolution. The <a href="/en/resources#documents">Policies</a> pages give a summary.</p>
+<p class="doc-card-meta">Version 0.1 · 27/12/2026 · EN 20 pages · FR 21 pages</p>
+<p class="doc-card-actions"><a class="doc-btn" href="/downloads/Registry-policy-dj_EN.pdf">English (PDF, 99 KB)</a> <a class="doc-btn doc-btn-alt" href="/downloads/Politique-registre-dj_FR.pdf" hreflang="fr">Français (PDF, 103 KB)</a></p>
+</article>
+<article class="doc-card">
+<p class="doc-card-tag">Registrars</p>
+<h2>Registry–registrar agreement</h2>
+<p>The agreement signed between NIC .dj and each accredited registrar: system access, prepaid account, obligations towards registrants, security, data protection, suspension and termination. It includes the minimum clauses of the registrant agreement.</p>
+<p class="doc-card-meta">Version 0.1 · 27/12/2026 · 12 pages</p>
+<p class="doc-card-actions"><a class="doc-btn" href="/downloads/Registry-registrar-agreement-dj_EN.pdf">English (PDF, 134 KB)</a> <a class="doc-btn doc-btn-alt" href="/downloads/Contrat-registre-bureau-enregistrement-dj_FR.pdf" hreflang="fr">Français (PDF, 135 KB)</a></p>
+</article>
+<article class="doc-card">
+<p class="doc-card-tag">Accreditation applicants</p>
+<h2>Accreditation application form</h2>
+<p>The form to fill in to become a .dj registrar: company details, contacts, technical and security resources, and the list of documents to attach. Reviewing an application is free; see the <a href="/en/policies/accreditation">accreditation policy</a>.</p>
+<p class="doc-card-meta">Version 0.1 · 27/12/2026 · 5 pages</p>
+<p class="doc-card-actions"><a class="doc-btn" href="/downloads/Accreditation-application-form-dj_EN.pdf">English (PDF, 90 KB)</a> <a class="doc-btn doc-btn-alt" href="/downloads/Formulaire-accreditation-dj_FR.pdf" hreflang="fr">Français (PDF, 91 KB)</a></p>
+</article>
+</div>
 
-| Document | Format | Version |
-|---|---|---|
-| [Naming charter](/en/policies/naming-charter) | PDF coming soon | — |
-| [Registration rules and reserved names](/en/policies/registration-rules) | PDF coming soon | — |
-| [Dispute resolution](/en/policies/dispute-resolution) | PDF coming soon | — |
-| [Data protection](/en/policies/data-protection) | PDF coming soon | — |
-| [Terms and conditions](/en/policies/terms) | PDF coming soon | — |
-| [Abuse policy](/en/policies/abuse) | PDF coming soon | — |
-| [Acceptable use](/en/policies/acceptable-use) | PDF coming soon | — |
-
-## Registrars
-
-| Document | Format | Version |
-|---|---|---|
-| Accreditation application pack | PDF coming soon | — |
-| Registry-registrar agreement | PDF coming soon | — |
-| [Analysis of the registry-registrar agreement: existing and proposed articles](/downloads/analyse-contrat-registre-registrar.pdf) | PDF, 37 KB (in French) | Working document, December 2026 |
-| Technical guide to connecting to the registry | PDF coming soon | — |
-
-## Holders
-
-| Document | Format | Version |
-|---|---|---|
-| Change of holder form | PDF coming soon | — |
-| Complaint form | PDF coming soon | — |
-| "Get a .dj name" guide | PDF coming soon | — |
+If the versions differ, the French version prevails. For any question, [contact us](/en/contact).

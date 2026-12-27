@@ -1,19 +1,14 @@
 ---
 title: "Contact"
-description: "Comment joindre NIC Djibouti."
-updated: 2026-12-16
+description: "Comment joindre le NIC .dj : coordonnées, assistance et formulaire de contact."
+updated: 2026-12-22
 placeholder: true
 ---
 
-Les coordonnées ci-dessous sont provisoires.
-
-## NIC Djibouti
-
-- **Adresse :** à compléter
-- **Téléphone :** à compléter
-- **E-mail :** à compléter
-- **Horaires :** à compléter
-
 ## Vous cherchez un nom de domaine ?
 
-NIC Djibouti ne vend pas de noms de domaine directement. [Contactez un registrar accrédité](/fr/registrars).
+Le NIC .dj ne vend pas de noms de domaine directement. Pour enregistrer, renouveler ou transférer un nom en .dj, [contactez un registrar accrédité](/fr/registrars).
+
+## Presse
+
+Pour les demandes des médias, utilisez le formulaire ci-dessus avec le sujet « Presse et partenariats ».

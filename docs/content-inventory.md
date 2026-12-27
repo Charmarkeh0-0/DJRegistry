@@ -1,6 +1,6 @@
 # Content inventory (E-07)
 
-Status of every text, data file and document on the site. Last checked: 2026-12-20.
+Status of every text, data file and document on the site. Last checked: 2026-12-23.
 
 Each page exists twice, in `content/fr/` and `content/en/`; paths below are relative to those folders. A page's frontmatter keeps `placeholder: true` until its text has been validated (E-25); then set it to `false`. The site no longer shows a "provisional text" notice (removed 2026-12-20), so this field and this inventory are the only record of what is still provisional.
 
@@ -10,8 +10,6 @@ Each page exists twice, in `content/fr/` and `content/en/`; paths below are rela
 
 | Page | File | Source / owner | Notes |
 |---|---|---|---|
-| About | `pages/about.md` | Communication | History of .dj, NIC Djibouti's mission |
-| Get a .dj domain | `pages/get-a-domain.md` | Communication | Body text under the steps |
 | Naming charter | `pages/policies/naming-charter.md` | Legal | Main policy; other pages refer to it |
 | Registration rules & reserved names | `pages/policies/registration-rules.md` | Legal | List of reserved names |
 | Dispute resolution | `pages/policies/dispute-resolution.md` | Legal | Procedure, who decides, deadlines |
@@ -20,16 +18,16 @@ Each page exists twice, in `content/fr/` and `content/en/`; paths below are rela
 | Legal notice | `pages/legal-notice.md` | Legal | Publisher, host, director of publication |
 | Privacy | `pages/privacy.md` | Legal | Cookies, analytics, contact form data |
 | Accessibility | `pages/accessibility.md` | WS7 + Legal | Write after the accessibility audit (E-20/E-21) |
-| FAQ | `pages/resources/faq.md` | Communication | 3 questions with stub answers; aim for 10–15. Each question is a `<details class="faq-item">` block (accordion): copy an existing one |
 | News (×3) | `news/website-launch.md`, `news/registrar-accreditation.md`, `news/dns-workshop.md` | Communication | Replace with real articles, or delete before go-live |
 
 ## 2. Drafted pages, facts to confirm 🟠
 
 | Page | File | To confirm |
 |---|---|---|
-| Contact | `pages/contact.md` | Address, phone, email, opening hours (all "à compléter") |
-| Governance | `pages/governance.md` | Legal framework and delegation; "Organisation" section (management, advisory committee) |
-| Partners | `pages/partners.md` | Role of the Présidence de la République and D-Money; whether the digital ministry is a partner |
+| Contact | `content/data/contact.json` (+ `pages/contact.md`) | Phone numbers are made up; street (rue de Genève), hours (Sunday–Thursday, 8:00–17:00) and nic@djibouti.dj to confirm. Shown in the footer and on the contact page |
+| Governance | `pages/governance.md` | Legal framework and delegation. Organisation: run by the Service Hébergement et Gestion DNS (Division Systèmes, Sécurité et Hébergement, DGS) |
+| FAQ | `pages/resources/faq.md` | 15 answers written from the rest of the site; they repeat facts still to confirm (1–3 year registration, WHOIS privacy, DNSSEC). Each question is a `<details class="faq-item">` block: copy one to add a question |
+| Partners | `pages/partners.md` | Role of ANSIE; whether the digital ministry is a partner |
 | .dj extensions | `pages/domains/extensions.md` | List of second-level zones and who can register them (open question 2); IDN support |
 | Renewal & transfer | `pages/domains/renewal-transfer.md` | Grace period length, transfer delay |
 | Abuse | `pages/policies/abuse.md` | abuse@ address, acknowledgement delay, appeal deadlines (10/15 working days) |
@@ -44,6 +42,7 @@ Each page exists twice, in `content/fr/` and `content/en/`; paths below are rela
 |---|---|---|
 | Documentation | `pages/resources/documentation.md` | Written by Kadir; to proofread with the rest (E-25) |
 | Glossary | `pages/resources/glossary.md` | Same |
+| About, Get a .dj | `pages/about.md`, `pages/get-a-domain.md` | Texts are in the dictionaries (`pages.about`, `pages.getDomain`); the Markdown files only hold the title. Any text added to them shows in a section at the bottom of the page |
 
 ## 4. Documents and data
 

@@ -137,3 +137,28 @@ export function getRegistrars(): Registrar[] {
   const registrars = z.array(registrarSchema).parse(JSON.parse(fs.readFileSync(file, "utf8")));
   return registrars.sort((a, b) => a.name.localeCompare(b.name));
 }
+
+// ---------- Contact details ----------
+
+const localized = z.object({ fr: z.string().min(1), en: z.string().min(1) });
+
+export const contactSchema = z.object({
+  email: z.email(),
+  phones: z.array(z.string().regex(/^\+253( \d{2}){4}$/)).min(1),
+  physicalAddress: localized,
+  hours: localized,
+});
+
+export type ContactDetails = {
+  email: string;
+  phones: string[];
+  physicalAddress: string;
+  hours: string;
+};
+
+/** Registry contact details (content/data/contact.json), used by the footer and the contact page. */
+export function getContact(locale: Locale): ContactDetails {
+  const file = path.join(CONTENT_DIR, "data", "contact.json");
+  const data = contactSchema.parse(JSON.parse(fs.readFileSync(file, "utf8")));
+  return { ...data, physicalAddress: data.physicalAddress[locale], hours: data.hours[locale] };
+}

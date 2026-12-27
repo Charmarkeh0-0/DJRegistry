@@ -1,5 +1,5 @@
 ---
-title: "Launch of the new NIC Djibouti website"
+title: "Launch of the new NIC .dj website"
 description: "The .dj registry gets an official website."
 date: 2026-12-16
 category: registry

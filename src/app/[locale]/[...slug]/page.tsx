@@ -11,7 +11,7 @@ import { getPage, listPageSlugs, listSection } from "@/lib/content";
  *   content/fr/pages/policies/naming-charter.md → /fr/policies/naming-charter
  * Some pages have their own route with a custom layout, and are skipped here.
  */
-const OWN_ROUTE = new Set(["registrars", "about", "get-a-domain"]);
+const OWN_ROUTE = new Set(["registrars", "about", "get-a-domain", "contact"]);
 
 export const dynamicParams = false;
 

@@ -22,6 +22,8 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
   const t = dict.pages.about;
   const page = getPage(locale, ["about"]);
   if (!page) notFound();
+  // Extra text from about.md, shown (with its "more" button) only if the file has a body.
+  const hasDetails = page.html.trim() !== "";
 
   const cards = [
     { key: "mission", Icon: ShieldCheckIcon, iconClass: "bg-secondary-500 text-white", ...t.cards.mission },
@@ -35,7 +37,6 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         title={page.title}
         subtitle={t.subtitle}
         image="/images/banners/about.jpeg"
-        imagePosition="70% 55%"
         placeholderLabel={dict.content.imagePlaceholder}
       />
 
@@ -46,13 +47,15 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
               {paragraph}
             </p>
           ))}
-          <a
-            href="#details"
-            className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary-700 px-5 py-2.5 font-semibold text-white hover:bg-primary-900"
-          >
-            {t.more}
-            <ArrowRightIcon />
-          </a>
+          {hasDetails && (
+            <a
+              href="#details"
+              className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary-700 px-5 py-2.5 font-semibold text-white hover:bg-primary-900"
+            >
+              {t.more}
+              <ArrowRightIcon />
+            </a>
+          )}
         </div>
         <ul className="grid gap-4 sm:grid-cols-3">
           {cards.map(({ key, Icon, iconClass, title, text }) => (
@@ -70,11 +73,13 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         </ul>
       </section>
 
-      <section id="details" className="scroll-mt-4 border-t border-line">
-        <div className="mx-auto max-w-6xl px-4 py-10">
-          <MarkdownBody locale={locale} dict={dict} page={page} />
-        </div>
-      </section>
+      {hasDetails && (
+        <section id="details" className="scroll-mt-4 border-t border-line">
+          <div className="mx-auto max-w-6xl px-4 py-10">
+            <MarkdownBody locale={locale} dict={dict} page={page} />
+          </div>
+        </section>
+      )}
     </>
   );
 }

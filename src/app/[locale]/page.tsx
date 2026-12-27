@@ -14,7 +14,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const home = dict.home;
   const news = listNews(locale).slice(0, 3);
 
-  // "NIC Djibouti" → "NIC" in blue, "Djibouti" in green.
+  // "NIC .dj" → "NIC" in blue, ".dj" in green.
   const [brandFirst, ...brandRestWords] = dict.site.name.split(" ");
   const brandRest = brandRestWords.join(" ");
 
@@ -67,7 +67,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             <div className="absolute inset-[8%] rounded-full bg-linear-to-br from-primary-500/40 to-secondary-500/40 blur-2xl motion-safe:animate-halo" />
             <NetworkHub className="absolute inset-0 h-full w-full motion-safe:animate-spin-slow" />
             <Image
-              src="/images/logos/dj.png"
+              src="/images/logos/dj-logo.png"
               alt=""
               width={420}
               height={393}
@@ -84,7 +84,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 md:grid-cols-2 md:gap-10">
           <div className="group relative aspect-video overflow-hidden rounded-2xl shadow-lg">
             <Image
-              src="/images/banners/about.jpeg"
+              src="/images/banners/start_page_about.jpeg"
               alt=""
               fill
               sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"

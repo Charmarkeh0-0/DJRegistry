@@ -1,10 +1,26 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { getContact } from "@/lib/content";
 import { DjiboutiMap } from "./DjiboutiMap";
+import { MailIcon, MapPinIcon, PhoneIcon } from "./Icons";
+
+/** "+253 21 35 72 48" → "tel:+25321357248" */
+const telHref = (phone: string) => `tel:${phone.replace(/\s/g, "")}`;
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const f = dict.footer;
+  const contact = getContact(locale);
+  const contactItems = [
+    { key: "address", Icon: MapPinIcon, label: f.address, lines: [{ text: contact.physicalAddress }] },
+    {
+      key: "phone",
+      Icon: PhoneIcon,
+      label: f.phone,
+      lines: contact.phones.map((phone) => ({ text: phone, href: telHref(phone) })),
+    },
+    { key: "email", Icon: MailIcon, label: f.email, lines: [{ text: contact.email, href: `mailto:${contact.email}` }] },
+  ];
   const columns = [
     {
       title: f.domainTitle,
@@ -35,12 +51,33 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
   return (
     <footer className="relative isolate mt-16 overflow-hidden bg-primary-900 text-white">
-      <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-4 lg:pr-72">
+      <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-8 sm:grid-cols-2 lg:grid-cols-4 lg:pr-72">
         {/* Map of Djibouti: its own space on large screens, a faint background on smaller ones. */}
         <DjiboutiMap className="pointer-events-none absolute right-0 top-1/2 -z-10 w-48 -translate-y-1/2 opacity-30 lg:w-64 lg:opacity-100" />
         <div>
-          <p className="text-lg font-bold">{dict.site.name}</p>
-          <p className="mt-2 text-sm text-white/80">{dict.site.tagline}</p>
+          {/* Compact contact details, as on kenic.or.ke. Data: content/data/contact.json. */}
+          <h2 className="text-sm font-semibold uppercase tracking-wide text-white/70">{f.contactTitle}</h2>
+          <ul className="mt-3 space-y-2 text-sm text-white/85">
+            {contactItems.map(({ key, Icon, label, lines }) => (
+              <li key={key} className="flex items-start gap-2">
+                <Icon width={16} height={16} className="mt-0.5 shrink-0 text-secondary-500" />
+                <span className="sr-only">{label}</span>
+                <span className="min-w-0">
+                  {lines.map((line) =>
+                    "href" in line && line.href ? (
+                      <a key={line.text} href={line.href} className="block break-words hover:underline">
+                        {line.text}
+                      </a>
+                    ) : (
+                      <span key={line.text} className="block">
+                        {line.text}
+                      </span>
+                    ),
+                  )}
+                </span>
+              </li>
+            ))}
+          </ul>
         </div>
         {columns.map((column) => (
           <div key={column.title}>

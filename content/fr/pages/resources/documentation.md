@@ -2,15 +2,13 @@
 title: "Documentation"
 description: "Guides, procédures et ressources techniques du registre national .dj."
 updated: "2026-12-20"
-order: 2
+order: 3
 placeholder: false
 ---
 
-Bienvenue dans le centre de documentation du NIC Djibouti.
+Bienvenue dans le centre de documentation du NIC .dj.
 
 Cette rubrique rassemble les informations utiles aux titulaires de noms de domaine, aux bureaux d'enregistrement (registrars) et aux partenaires techniques pour comprendre et utiliser les services liés à l'extension nationale `.dj`.
-
-![Infrastructure numérique et ressources Internet](/images/banners/resources.jpeg)
 
 ## Nos ressources documentaires
 
@@ -81,8 +79,8 @@ Une configuration DNSSEC doit être réalisée avec attention afin d'éviter les
 - [Recherche WHOIS](/fr/whois)
 - [Glossaire des noms de domaine et du DNS](/fr/resources/glossary)
 - [Questions fréquentes](/fr/resources/faq)
-- [Contact NIC Djibouti](/fr/contact)
+- [Contact NIC .dj](/fr/contact)
 
 ---
 
-**Note :** cette documentation présente des informations générales. Les procédures, tarifs et conditions officiels doivent être confirmés auprès du NIC Djibouti ou d'un registrar accrédité.
+**Note :** cette documentation présente des informations générales. Les procédures, tarifs et conditions officiels doivent être confirmés auprès du NIC .dj ou d'un registrar accrédité.

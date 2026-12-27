@@ -5,7 +5,7 @@ updated: 2026-12-20
 placeholder: true
 ---
 
-Les registrars sont les entreprises autorisées par le NIC Djibouti à enregistrer et gérer des noms en .dj pour le compte de leurs clients. Leurs relations avec le registre sont définies par le **contrat registre-registrar**, signé avec Djibouti Telecom, opérateur du registre.
+Les registrars sont les entreprises autorisées par le NIC .dj à enregistrer et gérer des noms en .dj pour le compte de leurs clients. Leurs relations avec le registre sont définies par le **contrat registre-registrar**, signé avec Djibouti Telecom, opérateur du registre.
 
 ## Conditions d'accréditation
 
@@ -59,7 +59,7 @@ Le contrat est conclu pour **2 ans, renouvelable**. Le registre peut y mettre fi
 
 ## Procédure
 
-1. **Prise de contact** : écrivez au NIC Djibouti via la page [Contact](/fr/contact).
+1. **Prise de contact** : écrivez au NIC .dj via la page [Contact](/fr/contact).
 2. **Dossier** : transmettez les justificatifs légaux, techniques et financiers demandés.
 3. **Contrat** : signature du contrat registre-registrar et, le cas échéant, dépôt de la garantie.
 4. **Tests techniques** : connexion à l'environnement de test (OT&E) et validation des opérations EPP.

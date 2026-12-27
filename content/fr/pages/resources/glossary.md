@@ -1,5 +1,5 @@
 ---
-title: "Glossaire des noms de domaine et du DNS"
+title: "Glossaire"
 description: "Référentiel des termes techniques liés aux noms de domaine, au DNS, à DNSSEC et au registre .dj."
 updated: "2026-12-20"
 order: 5
@@ -130,4 +130,4 @@ placeholder: false
 
 **Besoin d'informations complémentaires ?**
 
-Consultez notre [documentation technique](/fr/resources/documentation), notre [FAQ](/fr/resources/faq) ou [contactez le NIC Djibouti](/fr/contact).
+Consultez notre [documentation technique](/fr/resources/documentation), notre [FAQ](/fr/resources/faq) ou [contactez le NIC .dj](/fr/contact).

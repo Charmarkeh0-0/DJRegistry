@@ -96,7 +96,7 @@ Il doit être **bilingue (FR/EN)**, accessible, rapide, sécurisé et maintenabl
 | Langage | **TypeScript** | Un seul langage typé pour tout le projet |
 | Framework | **Next.js** (App Router) | Pages pré-générées (rapide, SEO), petite partie serveur pour recherche/WHOIS, routage i18n intégré (`/fr`, `/en`) |
 | Contenu | **Markdown + JSON/YAML** dans `content/` | Versionné et relu comme le code |
-| Styles | **Tailwind CSS** + composants internes | Charte NIC Djibouti appliquée de façon cohérente ([guide de marque](docs/design/brand.md)) |
+| Styles | **Tailwind CSS** + composants internes | Charte NIC .dj appliquée de façon cohérente ([guide de marque](docs/design/brand.md)) |
 | Tests | **Vitest**, **Playwright**, **axe** | Unitaires, bout en bout, accessibilité |
 | Déploiement | **Script de déploiement** (build, copie, redémarrage) + **Nginx** (TLS, limitation de débit) | Simple, aucun outil supplémentaire sur le serveur |
 | CI | **GitHub Actions** | Lint, types, tests, build à chaque pull request |
@@ -143,7 +143,7 @@ Chaque chantier (WS) a un responsable.
 | ID | Chantier | Responsable | Livrables |
 |---|---|---|---|
 | WS1 | DevOps | _À définir_ | Dépôt, CI, script de déploiement, configuration du serveur (Nginx, TLS), supervision |
-| WS2 | Design & UX | _À définir_ | Wireframes, maquettes, charte NIC Djibouti, composants, accessibilité |
+| WS2 | Design & UX | _À définir_ | Wireframes, maquettes, charte NIC .dj, composants, accessibilité |
 | WS3 | Front-end & i18n | _À définir_ | Pages, FR/EN, SEO |
 | WS4 | Structure du contenu | _À définir_ | Format de `content/`, validation, contrôle de complétude FR/EN, guide de contribution |
 | WS5 | Services registre | _À définir_ | Adaptateur, mock, recherche & WHOIS, anti-abus, intégration CoCCA |
@@ -169,7 +169,7 @@ Pas de dates. Tailles : **S** ≈ quelques semaines, **M** ≈ 1 à 2 mois, **L*
 > **État actuel (2026-12-20) : Phase 1 en cours — le site fonctionne en local et sur le serveur de test dgstest.dj ; la plupart des textes sont encore provisoires ([inventaire du contenu](docs/content-inventory.md)).** La Phase 0 n'attend plus que la vérification de l'analyse comparative, la protection de branche et les responsables du contenu. Détail par épopée dans la colonne Statut du §8.
 
 **Phase 0 — Mise en place (S)** — 🟡 en cours
-Dépôt, modèles, CI sur une application vide ; premiers ADR ; guide de marque NIC Djibouti ; wireframes ; infrastructure demandée à la DSI ; inventaire du contenu lancé avec le juridique.
+Dépôt, modèles, CI sur une application vide ; premiers ADR ; guide de marque NIC .dj ; wireframes ; infrastructure demandée à la DSI ; inventaire du contenu lancé avec le juridique.
 *Terminée quand :* la CI tourne, les wireframes sont validés, l'infra est demandée, les responsables du contenu sont nommés.
 
 *Avancement :*
@@ -192,7 +192,7 @@ Squelette Next.js FR/EN ; design system ; structure de `content/` ; adaptateur r
 - ✅ La recherche de domaine et le WHOIS fonctionnent avec le registre simulé (essayez `example.dj`, `boutique.dj`, `nic.dj`), aussi en JSON via `/api/search` et `/api/whois`.
 - ✅ Le contenu de `content/` est vérifié par des tests : mêmes fichiers en FR et EN, en-têtes valides, liste des registrars valide.
 - ✅ 43 tests unitaires ; lint, types et build passent.
-- ⬜ Reste à faire : captcha et limitation de débit (E-14), flux RSS (E-17), formulaire de contact (E-18), polices auto-hébergées et logo SVG (E-10), tests bout en bout et d'accessibilité (E-20).
+- ⬜ Reste à faire : captcha et limitation de débit (E-14), flux RSS (E-17), envoi par e-mail des messages du formulaire de contact (E-18 ; le formulaire et ses contrôles existent), polices auto-hébergées et logo SVG (E-10), tests bout en bout et d'accessibilité (E-20).
 
 **Phase 2 — Mise en ligne (M)**
 Audits sécurité, accessibilité (WCAG 2.1 AA), performance et SEO ; script de déploiement et configuration du serveur, supervision, runbooks ; pages DNSSEC/techniques ; contenu validé par le juridique ; guide de contribution.
@@ -287,7 +287,7 @@ Chaque épopée devient un jalon ou une issue parente sur GitHub. Les identifian
 
 **À décider en Phase 0 :**
 
-1. ~~Domaine du site ?~~ Décidé : **`nic.dj`**, sous la marque **NIC Djibouti**.
+1. ~~Domaine du site ?~~ Décidé : **`nic.dj`**, sous la marque **NIC .dj**.
 2. Quelles zones de second niveau existent et qui peut y enregistrer ?
 3. Les tarifs sont-ils publiés ou fixés uniquement par les registrars ?
 4. Que montrent la recherche et le WHOIS en production avant CoCCA : mock, « bientôt disponible » ou lien vers les registrars ?

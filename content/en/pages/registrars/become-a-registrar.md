@@ -5,7 +5,7 @@ updated: 2026-12-20
 placeholder: true
 ---
 
-Registrars are the companies authorised by NIC Djibouti to register and manage .dj names on behalf of their customers. Their relationship with the registry is set by the **registry-registrar agreement**, signed with Djibouti Telecom, the registry operator.
+Registrars are the companies authorised by NIC .dj to register and manage .dj names on behalf of their customers. Their relationship with the registry is set by the **registry-registrar agreement**, signed with Djibouti Telecom, the registry operator.
 
 ## Accreditation conditions
 
@@ -59,7 +59,7 @@ The agreement lasts **2 years and is renewable**. The registry may end it for ma
 
 ## Procedure
 
-1. **First contact**: write to NIC Djibouti through the [Contact](/en/contact) page.
+1. **First contact**: write to NIC .dj through the [Contact](/en/contact) page.
 2. **Application**: send the legal, technical and financial documents requested.
 3. **Agreement**: sign the registry-registrar agreement and, if required, pay the guarantee.
 4. **Technical tests**: connect to the test environment (OT&E) and validate the EPP operations.

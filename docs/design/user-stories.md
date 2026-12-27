@@ -40,7 +40,7 @@ Each story becomes one or more GitHub issues under its epic.
 | US-31 | As a journalist, I want a press contact and recent news, so that I can write about .dj. | Must | E-18 |
 | US-32 | As a researcher, I want statistics on .dj domains, so that I can follow the growth of the Djiboutian internet. | Could | E-29 |
 
-## Registry staff (NIC Djibouti)
+## Registry staff (NIC .dj)
 
 | ID | Story | Priority | Epic |
 |---|---|---|---|

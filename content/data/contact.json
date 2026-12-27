@@ -1,0 +1,15 @@
+{
+  "email": "nic@djibouti.dj",
+  "phones": [
+    "+253 21 35 72 48",
+    "+253 77 84 15 63"
+  ],
+  "physicalAddress": {
+    "fr": "Djibouti Telecom, rue de Genève, Djibouti",
+    "en": "Djibouti Telecom, Rue de Genève, Djibouti"
+  },
+  "hours": {
+    "fr": "Du dimanche au jeudi, 8 h 00 – 17 h 00",
+    "en": "Sunday to Thursday, 8:00 am – 5:00 pm"
+  }
+}

@@ -20,7 +20,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         { href: `${l}/domains/extensions`, label: n.extensions },
         { href: `${l}/domains/renewal-transfer`, label: n.renewal },
         { href: `${l}/search`, label: n.search },
-        { href: `${l}/whois`, label: n.whois },
       ],
     },
     {

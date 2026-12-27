@@ -6,6 +6,17 @@ import type { Page, PageMeta } from "@/lib/content";
 import { Breadcrumbs, type Crumb } from "./Breadcrumbs";
 import { PageBanner } from "./PageBanner";
 
+/** Banner photo of a Markdown page, by menu section (see the header). */
+function bannerFor(slug: string[]): string | undefined {
+  const [section, sub] = slug;
+  if (section === "resources" && sub === "downloads") return "/images/banners/downloads.jpg";
+  if (section === "resources" || section === "policies") return "/images/banners/ressources_policies.jpg";
+  if (section === "domains") return "/images/banners/get-a-dj.jpeg";
+  if (section === "registrars") return "/images/banners/registrars.jpeg";
+  if (["governance", "partners", "contact"].includes(section)) return "/images/banners/about.jpeg";
+  return undefined;
+}
+
 export function ContentPage({
   locale,
   dict,
@@ -22,24 +33,7 @@ export function ContentPage({
   const hasMenu = section.length > 1;
   const currentPath = page.slug.join("/");
 
-  const isWideResourcePage = [
-    "resources/documentation",
-    "resources/glossary",
-    "resources/faq",
-  ].includes(currentPath);
-
-  const bannerImage =
-    currentPath === "resources/documentation"
-      ? "/images/banners/data-center.jpg"
-      : currentPath === "resources/glossary"
-        ? "/images/banners/lac-assal.jpg"
-        : currentPath === "resources/faq"
-          ? "/images/banners/grand-bara.jpg"
-          : currentPath === "resources/downloads"
-            ? "/images/banners/downloads.jpg"
-            : currentPath === "partners"
-              ? "/images/banners/djibouti-telecom.jpg"
-              : undefined;
+  const bannerImage = bannerFor(page.slug);
 
   return (
     <>
@@ -52,9 +46,7 @@ export function ContentPage({
       />
 
       <div
-        className={`resource-page mx-auto w-full px-4 py-8 sm:px-6 lg:px-8 ${
-          isWideResourcePage ? "max-w-[1600px]" : "max-w-6xl"
-        }`}
+        className="resource-page mx-auto w-full max-w-6xl px-4 py-8"
       >
         <Breadcrumbs items={breadcrumbs} label={dict.nav.breadcrumb} />
 

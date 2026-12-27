@@ -6,7 +6,7 @@ order: 1
 placeholder: true
 ---
 
-Le NIC Djibouti propose des noms directement sous **.dj** et sous plusieurs extensions de second niveau. La liste et les conditions ci-dessous sont provisoires et seront confirmées par la charte de nommage.
+Le NIC .dj propose des noms directement sous **.dj** et sous plusieurs extensions de second niveau. La liste et les conditions ci-dessous sont provisoires et seront confirmées par la charte de nommage.
 
 | Extension | Pour qui | Exemple |
 |---|---|---|

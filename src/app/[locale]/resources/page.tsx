@@ -4,7 +4,7 @@ import { ArrowRightIcon, FileTextIcon, MailIcon } from "@/components/Icons";
 import { PageBanner } from "@/components/PageBanner";
 import { getDictionary } from "@/i18n/dictionaries";
 import { requireLocale } from "@/i18n/locale";
-import { getPage, listSection } from "@/lib/content";
+import { listSection } from "@/lib/content";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/resources">): Promise<Metadata> {
   return { title: getDictionary(requireLocale((await params).locale)).pages.resources.title };
@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/resource
 
 /**
  * Hub for policies and resources. Lists the Markdown pages of content/{locale}/pages/policies/
- * (documents) and resources/ (quick links), so a new file appears here automatically.
+ * (documents), so a new file appears here automatically. Resources are reached from the menu.
  */
 export default async function ResourcesPage({ params }: PageProps<"/[locale]/resources">) {
   const locale = requireLocale((await params).locale);
@@ -20,23 +20,17 @@ export default async function ResourcesPage({ params }: PageProps<"/[locale]/res
   const t = dict.pages.resources;
 
   const documents = listSection(locale, "policies");
-  const contact = getPage(locale, ["contact"]);
-  const links = [
-    ...listSection(locale, "resources").map((page) => ({ href: `/${locale}/${page.slug.join("/")}`, label: page.title })),
-    ...(contact ? [{ href: `/${locale}/contact`, label: contact.title }] : []),
-  ];
 
   return (
     <>
       <PageBanner
         title={t.title}
         subtitle={t.subtitle}
-        image="/images/banners/resources.jpeg"
-        imagePosition="center 35%"
+        image="/images/banners/ressources_policies.jpg"
         placeholderLabel={dict.content.imagePlaceholder}
       />
 
-      <div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 lg:grid-cols-[1.6fr_1fr_1fr]">
+      <div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 lg:grid-cols-[2fr_1fr]">
         <section id="documents" aria-labelledby="documents-title" className="scroll-mt-4">
           <h2 id="documents-title" className="text-xl font-bold text-primary-900">
             {t.documentsTitle}
@@ -54,22 +48,6 @@ export default async function ResourcesPage({ params }: PageProps<"/[locale]/res
                     <span className="block text-sm text-muted">{page.description}</span>
                   </span>
                   <ArrowRightIcon className="mt-0.5 shrink-0 text-muted group-hover:text-primary-700" />
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section aria-labelledby="links-title" className="self-start rounded-2xl bg-primary-50 p-6">
-          <h2 id="links-title" className="text-xl font-bold text-primary-900">
-            {t.linksTitle}
-          </h2>
-          <ul className="mt-4 space-y-3">
-            {links.map((link) => (
-              <li key={link.href}>
-                <Link href={link.href} className="flex items-center gap-3 text-ink hover:text-primary-700 hover:underline">
-                  <FileTextIcon width={18} height={18} className="shrink-0 text-primary-600" />
-                  {link.label}
                 </Link>
               </li>
             ))}

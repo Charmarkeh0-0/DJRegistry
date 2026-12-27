@@ -96,7 +96,7 @@ To be re-checked in Phase 0.
 | Language | **TypeScript** | One typed language for the whole project |
 | Framework | **Next.js** (App Router) | Pre-rendered pages (fast, SEO), small server part for search/WHOIS, built-in i18n routing (`/fr`, `/en`) |
 | Content | **Markdown + JSON/YAML** in `content/` | Versioned and reviewed like code |
-| Styling | **Tailwind CSS** + internal components | Consistent NIC Djibouti branding ([brand guide](docs/design/brand.md)) |
+| Styling | **Tailwind CSS** + internal components | Consistent NIC .dj branding ([brand guide](docs/design/brand.md)) |
 | Tests | **Vitest**, **Playwright**, **axe** | Unit, end-to-end, accessibility |
 | Deployment | **Deploy script** (build, copy, restart) + **Nginx** (TLS, rate limiting) | Simple, no extra tooling on the server |
 | CI | **GitHub Actions** | Lint, typecheck, tests, build on every pull request |
@@ -143,7 +143,7 @@ Each workstream (WS) has one owner.
 | ID | Workstream | Owner | Deliverables |
 |---|---|---|---|
 | WS1 | DevOps | _TBD_ | Repo, CI, deploy script, server setup (Nginx, TLS), monitoring |
-| WS2 | Design & UX | _TBD_ | Wireframes, mockups, NIC Djibouti branding, components, accessibility |
+| WS2 | Design & UX | _TBD_ | Wireframes, mockups, NIC .dj branding, components, accessibility |
 | WS3 | Front-end & i18n | _TBD_ | Pages, FR/EN, SEO |
 | WS4 | Content structure | _TBD_ | `content/` format, validation, FR/EN completeness check, contribution guide |
 | WS5 | Registry services | _TBD_ | Adapter, mock, search & WHOIS, anti-abuse, CoCCA integration |
@@ -169,7 +169,7 @@ No dates. Sizes: **S** ≈ weeks, **M** ≈ 1–2 months, **L** ≈ 2+ months.
 > **Current status (2026-12-20): Phase 1 in progress — the site runs locally and on the dgstest.dj test server; most texts are still placeholders ([content inventory](docs/content-inventory.md)).** Phase 0 only waits for the benchmark check, branch protection and content owners. Epic-level detail in the Status column of §8.
 
 **Phase 0 — Setup (S)** — 🟡 in progress
-Repo, templates, CI on an empty app; initial ADRs; NIC Djibouti brand guide; wireframes; infrastructure requested from DT IT; content inventory started with legal.
+Repo, templates, CI on an empty app; initial ADRs; NIC .dj brand guide; wireframes; infrastructure requested from DT IT; content inventory started with legal.
 *Done when:* CI runs, wireframes approved, infra requested, content owners named.
 
 *Progress:*
@@ -192,7 +192,7 @@ Next.js skeleton with FR/EN; design system; `content/` structure; registry adapt
 - ✅ Domain search and WHOIS work against the mock registry (try `example.dj`, `boutique.dj`, `nic.dj`), also as JSON at `/api/search` and `/api/whois`.
 - ✅ Content in `content/` is checked by tests: same files in FR and EN, valid frontmatter, valid registrar list.
 - ✅ 43 unit tests; lint, typecheck and build pass.
-- ⬜ Still to do: captcha and rate limiting (E-14), RSS feed (E-17), contact form (E-18), self-hosted fonts and SVG logo (E-10), end-to-end and accessibility tests (E-20).
+- ⬜ Still to do: captcha and rate limiting (E-14), RSS feed (E-17), delivery of contact form messages by email (E-18; the form and its checks exist), self-hosted fonts and SVG logo (E-10), end-to-end and accessibility tests (E-20).
 
 **Phase 2 — Go-live (M)**
 Security, accessibility (WCAG 2.1 AA), performance and SEO audits; deploy script and server setup, monitoring, runbooks; DNSSEC/technical pages; content validated by legal; contribution guide.
@@ -287,7 +287,7 @@ Each epic becomes a GitHub milestone or parent issue. IDs are never reused. Stat
 
 **To decide in Phase 0:**
 
-1. ~~Site domain?~~ Decided: **`nic.dj`**, under the **NIC Djibouti** brand.
+1. ~~Site domain?~~ Decided: **`nic.dj`**, under the **NIC .dj** brand.
 2. Which second-level zones exist and who can register them?
 3. Are prices published, or set only by registrars?
 4. What do search/WHOIS show in production before CoCCA: mock, "coming soon", or a link to registrars?

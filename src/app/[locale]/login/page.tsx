@@ -31,7 +31,7 @@ export default async function LoginPage({ params }: PageProps<"/[locale]/login">
             <p className="mt-3 text-lg text-white/85">{t.subtitle}</p>
             <div aria-hidden="true" className="mt-5 h-1 w-16 rounded-full bg-secondary-500" />
           </div>
-          <Image src="/images/logos/dj.png" alt="" width={220} height={206} className="self-center rounded-full bg-white p-3" />
+          <Image src="/images/logos/dj-logo.png" alt="" width={220} height={206} className="self-center rounded-full bg-white p-3" />
         </div>
 
         <div className="rounded-2xl bg-white p-6 shadow-lg ring-1 ring-line sm:p-10 lg:rounded-l-none">

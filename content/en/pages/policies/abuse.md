@@ -6,7 +6,7 @@ order: 6
 placeholder: true
 ---
 
-NIC Djibouti protects the security, stability and reputation of the .dj domain. This policy applies to all .dj names, accredited registrars, holders and the registry infrastructure.
+NIC .dj protects the security, stability and reputation of the .dj domain. This policy applies to all .dj names, accredited registrars, holders and the registry infrastructure.
 
 ## Reporting abuse
 

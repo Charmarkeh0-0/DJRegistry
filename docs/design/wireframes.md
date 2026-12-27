@@ -12,7 +12,7 @@ Contents: [Layout](#1-global-layout) · [Home](#2-home) · [Domain search](#3-do
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
-│ [LOGO NIC Djibouti]   Get a .dj   Registrars   Policies   Resources   │
+│ [LOGO NIC .dj]   Get a .dj   Registrars   Policies   Resources   │
 │                       News   About                 [WHOIS]   FR | EN   │
 ├────────────────────────────────────────────────────────────────────────┤
 │                                                                        │
@@ -21,11 +21,11 @@ Contents: [Layout](#1-global-layout) · [Home](#2-home) · [Domain search](#3-do
 ├────────────────────────────────────────────────────────────────────────┤
 │ FOOTER (dark blue)                                                     │
 │ [Logo white]        The .dj domain    Registrars     Help              │
-│ NIC Djibouti        How it works      Directory      FAQ               │
+│ NIC .dj        How it works      Directory      FAQ               │
 │ address, phone      Policies          Become one     Contact           │
 │ email               Statistics        Documentation  Legal notice      │
 │                                                                        │
-│ © NIC Djibouti — a Djibouti Telecom service   Privacy · Accessibility  │
+│ © NIC .dj — a Djibouti Telecom service   Privacy · Accessibility  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -242,7 +242,7 @@ List                                         Article
 ┌────────────────────────────────────────────────────────────────────────┐
 │ Contact us                                                             │
 ├───────────────────────────────────────┬────────────────────────────────┤
-│ Subject [General ▾]                   │ NIC Djibouti                   │
+│ Subject [General ▾]                   │ NIC .dj                   │
 │   (General · Registrar · Abuse ·      │ Address                        │
 │    Press · Legal)                     │ Phone · Email                  │
 │ Name    [_____________]               │ Opening hours                  │

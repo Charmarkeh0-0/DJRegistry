@@ -1,12 +1,12 @@
 ---
 title: "Téléchargements"
 description: "Formulaires, politiques et supports techniques à télécharger."
-updated: 2026-12-20
-order: 3
+updated: 2026-12-23
+order: 2
 placeholder: true
 ---
 
-Retrouvez ici les documents officiels du NIC Djibouti. Les fichiers PDF seront ajoutés avant la mise en ligne ; en attendant, les liens mènent à la version en ligne quand elle existe.
+Retrouvez ici les documents officiels du NIC .dj. Les fichiers PDF seront ajoutés avant la mise en ligne ; en attendant, les liens mènent à la version en ligne quand elle existe.
 
 ## Politiques
 
@@ -26,6 +26,7 @@ Retrouvez ici les documents officiels du NIC Djibouti. Les fichiers PDF seront a
 |---|---|---|
 | Dossier de demande d'accréditation | PDF à venir | — |
 | Contrat registre-registrar | PDF à venir | — |
+| [Analyse du contrat registre-registrar : articles existants et à ajouter](/downloads/analyse-contrat-registre-registrar.pdf) | PDF, 37 Ko (en français) | Document de travail, décembre 2026 |
 | Guide technique de connexion au registre | PDF à venir | — |
 | Logo « Registrar accrédité .dj » | PNG / SVG à venir | — |
 

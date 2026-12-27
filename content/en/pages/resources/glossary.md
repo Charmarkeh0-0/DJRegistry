@@ -1,5 +1,5 @@
 ---
-title: "Domain Names and DNS Glossary"
+title: "Glossary"
 description: "Reference guide to technical terms related to domain names, DNS, DNSSEC and the .dj registry."
 updated: "2026-12-20"
 order: 5
@@ -129,4 +129,4 @@ placeholder: false
 
 **Need more information?**
 
-Explore our [technical documentation](/en/resources/documentation), our [FAQ](/en/resources/faq), or [contact NIC Djibouti](/en/contact).
+Explore our [technical documentation](/en/resources/documentation), our [FAQ](/en/resources/faq), or [contact NIC .dj](/en/contact).

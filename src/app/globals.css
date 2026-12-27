@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 /*
- * NIC Djibouti brand tokens — see docs/design/brand.md.
+ * NIC .dj brand tokens — see docs/design/brand.md.
  * Use them as Tailwind classes, e.g. `bg-primary-700`, `text-secondary-700`.
  */
 @theme {
-  /* Primary — blue from the "NIC Djibouti" wordmark */
+  /* Primary — blue from the "NIC .dj" wordmark */
   --color-primary-900: #012150;
   --color-primary-700: #013a87;
   --color-primary-600: #0150ad;
@@ -75,9 +75,12 @@ body {
   background: #ffffff;
 }
 
-:focus-visible {
-  outline: 3px solid var(--color-primary-600);
-  outline-offset: 2px;
+/* In the base layer, so a component can replace it (e.g. focus-visible:outline-none + a ring). */
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-primary-600);
+    outline-offset: 2px;
+  }
 }
 
 /* Styles for HTML generated from Markdown content (pages, news). */
@@ -127,53 +130,71 @@ body {
   color: var(--color-muted);
 }
 
-/* Professional tables for NIC Djibouti */
+/* Tables: one design for every page. No animation. */
 .prose table {
   width: 100%;
-  margin: 1.5rem 0 2.5rem;
+  margin: 1.5rem 0 2rem;
   border-collapse: separate;
   border-spacing: 0;
-  border: 1px solid #d8e3f0;
+  border: 1px solid #d7e3f1;
   border-radius: 12px;
   overflow: hidden;
   background: #fff;
   font-size: 0.94rem;
-  line-height: 1.6;
-  box-shadow: 0 4px 14px rgb(1 33 80 / 6%);
+  line-height: 1.55;
+  box-shadow: 0 1px 3px rgb(1 33 80 / 6%), 0 6px 18px rgb(1 33 80 / 5%);
 }
 
 .prose thead th {
+  padding: 0.8rem 1rem;
+  border: 0;
+  border-bottom: 3px solid var(--color-secondary-500);
   background: #013a87;
   color: #fff;
+  font-size: 0.8rem;
   font-weight: 700;
-  padding: 15px 18px;
+  letter-spacing: 0.04em;
   text-align: left;
-  border: none;
+  text-transform: uppercase;
 }
 
 .prose tbody td {
-  padding: 14px 18px;
-  border: none;
-  border-bottom: 1px solid #e2eaf3;
+  padding: 0.8rem 1rem;
+  border: 0;
+  border-bottom: 1px solid #e6edf5;
   color: #26364b;
   vertical-align: top;
 }
 
 .prose tbody tr:nth-child(even) {
-  background: #f1f6fc;
+  background: #f6f9fd;
 }
 
 .prose tbody tr:hover {
-  background: #e6f1ff;
+  background: #eaf2fc;
 }
 
 .prose tbody tr:last-child td {
-  border-bottom: none;
+  border-bottom: 0;
 }
 
 .prose tbody td:first-child {
   color: #013a87;
-  font-weight: 700;
+  font-weight: 600;
+}
+
+/* Small screens: wide tables scroll sideways instead of overflowing the page. */
+@media (max-width: 700px) {
+  .prose table {
+    display: block;
+    overflow-x: auto;
+    font-size: 0.85rem;
+  }
+
+  .prose thead th,
+  .prose tbody td {
+    padding: 0.65rem 0.75rem;
+  }
 }
 
 /* Inline code */
@@ -233,7 +254,7 @@ body {
 }
 
 /* =====================================================
-   NIC DJIBOUTI - RESOURCE PAGES DESIGN
+   NIC .DJ - RESOURCE PAGES DESIGN
    Documentation / Glossary / FAQ
 ===================================================== */
 
@@ -333,53 +354,6 @@ body {
   box-shadow: 0 4px 14px rgb(15 55 110 / 5%);
 }
 
-.resource-prose table {
-  display: table;
-  width: 100%;
-  min-width: 680px;
-  margin: 1.5rem 0;
-  overflow: hidden;
-  border: 1px solid #d7e5f7;
-  border-collapse: separate;
-  border-spacing: 0;
-  border-radius: 1rem;
-  background: #fff;
-  box-shadow: 0 10px 28px rgb(15 55 110 / 9%);
-  font-size: 0.94rem;
-}
-
-.resource-prose th {
-  padding: 1rem 1.1rem;
-  border: 0;
-  background: linear-gradient(110deg, #073879, #0869c8);
-  color: #fff;
-  font-weight: 750;
-  text-align: left;
-}
-
-.resource-prose td {
-  padding: 0.95rem 1.1rem;
-  border: 0;
-  border-bottom: 1px solid #e2ebf7;
-  vertical-align: middle;
-}
-
-.resource-prose tbody tr:nth-child(even) {
-  background: #edf5ff;
-}
-
-.resource-prose tbody tr {
-  transition: background 180ms ease;
-}
-
-.resource-prose tbody tr:hover {
-  background: #dcecff;
-}
-
-.resource-prose tbody tr:last-child td {
-  border-bottom: 0;
-}
-
 .resource-prose img {
   display: block;
   width: 100%;
@@ -436,14 +410,6 @@ body {
     overflow-wrap: anywhere;
   }
 
-  .resource-prose table {
-    font-size: 0.85rem;
-  }
-
-  .resource-prose th,
-  .resource-prose td {
-    padding: 0.7rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -555,7 +521,7 @@ body {
 
 
 /* ======================================================
-   NIC DJIBOUTI - FLAG ANIMATIONS V1
+   NIC .DJ - FLAG ANIMATIONS V1
    Ressources : Documentation, Glossaire, DNS, Downloads
    Couleurs : bleu, vert, rouge et blanc
    ====================================================== */
@@ -590,69 +556,6 @@ body {
   animation: nic-flag-line 5s linear infinite;
 }
 
-.resource-prose table {
-  border-collapse: separate;
-  border-spacing: 0;
-  border: 1px solid #dce8f8;
-  border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 8px 24px rgba(7, 47, 100, 0.08);
-  overflow: hidden;
-}
-
-.resource-prose thead th {
-  background: linear-gradient(
-    110deg,
-    #073879,
-    #087fc4,
-    #159447,
-    #073879
-  );
-  background-size: 300% 100%;
-  animation: nic-header-flow 9s ease infinite;
-  color: #fff;
-  border: 0;
-}
-
-.resource-prose tbody tr {
-  opacity: 0;
-  animation: nic-row-appear 650ms ease forwards;
-  transition:
-    background 250ms ease,
-    box-shadow 250ms ease,
-    transform 250ms ease;
-}
-
-.resource-prose tbody tr:nth-child(1) { animation-delay: 80ms; }
-.resource-prose tbody tr:nth-child(2) { animation-delay: 150ms; }
-.resource-prose tbody tr:nth-child(3) { animation-delay: 220ms; }
-.resource-prose tbody tr:nth-child(4) { animation-delay: 290ms; }
-.resource-prose tbody tr:nth-child(5) { animation-delay: 360ms; }
-.resource-prose tbody tr:nth-child(6) { animation-delay: 430ms; }
-.resource-prose tbody tr:nth-child(7) { animation-delay: 500ms; }
-.resource-prose tbody tr:nth-child(n+8) { animation-delay: 560ms; }
-
-.resource-prose tbody tr:nth-child(3n+1) td:first-child {
-  border-left: 4px solid #0798d1;
-}
-
-.resource-prose tbody tr:nth-child(3n+2) td:first-child {
-  border-left: 4px solid #159447;
-}
-
-.resource-prose tbody tr:nth-child(3n) td:first-child {
-  border-left: 4px solid #d62828;
-}
-
-.resource-prose tbody tr:hover {
-  background: #eef7ff;
-  box-shadow: inset 4px 0 0 #0798d1;
-}
-
-.resource-prose tbody tr:hover td {
-  color: #073879;
-}
-
 .resource-prose a {
   transition:
     color 200ms ease,
@@ -676,36 +579,16 @@ body {
   box-shadow: 0 10px 28px rgba(7, 47, 100, 0.13);
 }
 
-@keyframes nic-row-appear {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes nic-header-flow {
-  0% { background-position: 0% 50%; }
-  100% { background-position: 300% 50%; }
-}
-
 @keyframes nic-flag-line {
   0% { background-position: 0% 50%; }
   100% { background-position: 200% 50%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .resource-prose tbody tr,
-  .resource-prose thead th,
   .resource-prose h2::after {
     animation: none !important;
-    opacity: 1;
   }
 
-  .resource-prose tbody tr,
   .resource-prose a,
   .resource-prose .faq-item {
     transition: none !important;

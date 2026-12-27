@@ -1,12 +1,12 @@
-# NIC Djibouti — Brand guide
+# NIC .dj — Brand guide
 
-Status: **draft**, derived from the NIC Djibouti logo. To be validated by management.
+Status: **draft**, derived from the NIC .dj logo. To be validated by management.
 
 ## Logo
 
-> The site header now uses the Djibouti Telecom logo (`public/images/logos/djibouti-telecom.png`) and the home page the .dj logo (`public/images/logos/dj.png`). The NIC Djibouti logo below is archived; the colours are still derived from it.
+> The site header now uses the Djibouti Telecom logo (`public/images/logos/djibouti-telecom.png`) and the home page the .dj logo (`public/images/logos/dj-logo.png`). The NIC .dj logo below is archived; the colours are still derived from it.
 
-![NIC Djibouti logo](archive/logo-nic-djibouti.jpeg)
+![NIC .dj logo](archive/logo-nic-djibouti.jpeg)
 
 File: [`docs/design/archive/logo-nic-djibouti.jpeg`](archive/logo-nic-djibouti.jpeg) (1600 × 800, white background).
 
@@ -17,7 +17,7 @@ File: [`docs/design/archive/logo-nic-djibouti.jpeg`](archive/logo-nic-djibouti.j
 **Needed from the logo designer (blocking for Phase 1):**
 
 - [ ] Vector version (**SVG**), with transparent background.
-- [ ] Horizontal compact version for the header (emblem + "NIC Djibouti" on one line).
+- [ ] Horizontal compact version for the header (emblem + "NIC .dj" on one line).
 - [ ] Emblem only (square), for the favicon and social media.
 - [ ] Single-colour white version for dark backgrounds (footer).
 

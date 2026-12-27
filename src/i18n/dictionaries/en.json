@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "NIC Djibouti",
+    "name": "NIC .dj",
     "tagline": "The official registry for .dj domain names"
   },
   "nav": {
@@ -54,7 +54,11 @@
     "accessibility": "Accessibility",
     "operatedBy": "A Djibouti Telecom service",
     "slogan": "A safe and open Internet for Djibouti",
-    "reportAbuse": "Report abuse"
+    "reportAbuse": "Report abuse",
+    "contactTitle": "Contact us",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email"
   },
   "home": {
     "heroTitle": "Your national domain name registry",
@@ -84,8 +88,8 @@
       }
     },
     "about": {
-      "title": "About NIC Djibouti",
-      "text": "NIC Djibouti is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
+      "title": "About NIC .dj",
+      "text": "NIC .dj is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
       "button": "Discover NIC"
     },
     "latestNews": "Latest news",
@@ -126,7 +130,43 @@
       "hyphenPosition": "The name cannot start or end with a hyphen.",
       "notDj": "This is not a .dj name.",
       "idnNotSupported": "Names with accents or special characters are not supported yet."
-    }
+    },
+    "zonesTitle": "Available extensions",
+    "zones": {
+      "dj": "For everyone: businesses, associations, individuals.",
+      "com": "Commercial activities.",
+      "org": "Associations and non-profit organisations.",
+      "net": "Internet service providers and networks.",
+      "info": "Information websites."
+    },
+    "zonesLink": "Conditions per extension",
+    "stepsTitle": "How to get your .dj name",
+    "steps": [
+      {
+        "title": "Search",
+        "text": "Check that the name you want is free, in one or more extensions."
+      },
+      {
+        "title": "Choose a registrar",
+        "text": "The registry does not sell names: go through an accredited registrar."
+      },
+      {
+        "title": "Register and use it",
+        "text": "The registrar registers the name for you: then set up your website and email addresses."
+      }
+    ],
+    "tipsTitle": "Choosing a good name",
+    "tips": [
+      "Short, easy to say and to remember.",
+      "Avoid multiple hyphens and easy misspellings.",
+      "Check that it does not copy a trademark or a protected name.",
+      "Protect your brand by registering several extensions."
+    ],
+    "ctaTitle": "Is your name available?",
+    "ctaText": "Register it now with an accredited registrar.",
+    "ctaButton": "Find a registrar",
+    "whoisText": "Name already taken?",
+    "whoisLink": "Look it up in WHOIS"
   },
   "whois": {
     "title": "WHOIS lookup",
@@ -162,7 +202,7 @@
   },
   "registrars": {
     "title": "Accredited registrars",
-    "intro": "NIC Djibouti only allows accredited registrars to register, manage and renew .dj domain names. Placeholder list.",
+    "intro": "NIC .dj only allows accredited registrars to register, manage and renew .dj domain names. Placeholder list.",
     "filterCountry": "Country",
     "allCountries": "All countries",
     "searchLabel": "Search",
@@ -183,7 +223,7 @@
     "listTitle": "List of accredited registrars",
     "accredited": "Accredited",
     "portalTitle": "Registrar area",
-    "portalText": "Accredited registrars manage their domain names, contacts and account from the NIC Djibouti registration platform.",
+    "portalText": "Accredited registrars manage their domain names, contacts and account from the NIC .dj registration platform.",
     "portalButton": "Log in",
     "portalLinksTitle": "Resources for registrars",
     "portalLinks": {
@@ -194,7 +234,7 @@
   },
   "news": {
     "title": "News",
-    "intro": "Stay up to date with the latest news from NIC Djibouti",
+    "intro": "Stay up to date with the latest news from NIC .dj",
     "back": "Back to news",
     "categories": {
       "registry": "Registry",
@@ -218,9 +258,9 @@
   },
   "pages": {
     "about": {
-      "subtitle": "NIC Djibouti, working for a reliable and secure Internet",
+      "subtitle": "NIC .dj, working for a reliable and secure Internet",
       "intro": [
-        "NIC Djibouti is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
+        "NIC .dj is the official body managing the .dj national domain, ensuring a reliable, secure and accessible Internet for everyone in Djibouti's digital ecosystem.",
         "Our mission is to develop and promote the use of the .dj domain name, supporting public and private actors in their digital transformation."
       ],
       "more": "Learn more",
@@ -262,7 +302,6 @@
       "title": "Resources & Policies",
       "subtitle": "Everything you need to understand and use the .dj domain",
       "documentsTitle": "Useful documents",
-      "linksTitle": "Quick links",
       "newsletterTitle": "Stay informed",
       "newsletterText": "Get our news by email.",
       "newsletterLabel": "Your email address",
@@ -272,7 +311,7 @@
   },
   "login": {
     "title": "Log in",
-    "subtitle": "Access the NIC Djibouti registrar area",
+    "subtitle": "Access the NIC .dj registrar area",
     "formTitle": "Registrar area",
     "email": "Username or email address",
     "password": "Password",
@@ -282,5 +321,67 @@
     "demoNotice": "Demo page: logging in is not active yet.",
     "noAccount": "Not a registrar yet?",
     "becomeLink": "Become an accredited registrar"
+  },
+  "contactPage": {
+    "subtitle": "A question about .dj? We are here to help.",
+    "introTitle": "Contact us",
+    "intro": "Are you an accredited registrar? Log in to your registrar area to send a support request. Before writing to us, please check our resources and the FAQ: the answer may already be there.",
+    "helpTitle": "How can we help?",
+    "help": {
+      "support": {
+        "title": "Registrar support",
+        "text": "Accredited registrar? Log in to send a support request.",
+        "link": "Go to the registrar area"
+      },
+      "general": {
+        "title": "General queries",
+        "text": "For any general enquiry, email us at:"
+      },
+      "question": {
+        "title": "Have a question?",
+        "text": "Have a look at our FAQ.",
+        "link": "View the FAQ"
+      }
+    },
+    "infoTitle": "Info",
+    "physicalAddress": "Physical address",
+    "email": "Email",
+    "phone": "Phone",
+    "hours": "Opening hours",
+    "abuseTitle": "Report abuse",
+    "abuseText": "Phishing, malware or illegal content on a .dj name:",
+    "abuseLink": "see the procedure",
+    "form": {
+      "title": "Send us a message",
+      "demoNotice": "Test version: messages are not delivered yet. To reach us now, email {email}.",
+      "name": "Full name",
+      "email": "Email address",
+      "organisation": "Organisation (optional)",
+      "subject": "Subject",
+      "chooseSubject": "Choose a subject",
+      "subjects": {
+        "general": "General question",
+        "registrar": "Becoming a registrar",
+        "technical": "Technical question (DNS, DNSSEC)",
+        "abuse": "Report abuse",
+        "press": "Press and partnerships"
+      },
+      "message": "Message",
+      "required": "required",
+      "consent": "I agree that this information may be used to answer my request.",
+      "privacyLink": "Privacy policy",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Thank you, your message has been received.",
+      "invalid": "The message was not sent: please correct the fields shown.",
+      "failed": "Sending failed. Please try again later or email us at {email}.",
+      "errors": {
+        "name": "Enter your name.",
+        "email": "Enter a valid email address.",
+        "subject": "Choose a subject.",
+        "message": "Write a message of at least 10 characters.",
+        "consent": "Tick this box to send the message."
+      }
+    }
   }
 }

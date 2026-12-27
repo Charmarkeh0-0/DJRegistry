@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "NIC Djibouti",
+    "name": "NIC .dj",
     "tagline": "Le registre officiel des noms de domaine en .dj"
   },
   "nav": {
@@ -54,7 +54,11 @@
     "accessibility": "Accessibilité",
     "operatedBy": "Un service de Djibouti Telecom",
     "slogan": "Un Internet sûr et ouvert pour Djibouti",
-    "reportAbuse": "Signaler un abus"
+    "reportAbuse": "Signaler un abus",
+    "contactTitle": "Nous contacter",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "E-mail"
   },
   "home": {
     "heroTitle": "Votre registre national des noms de domaine",
@@ -84,8 +88,8 @@
       }
     },
     "about": {
-      "title": "À propos de NIC Djibouti",
-      "text": "NIC Djibouti est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
+      "title": "À propos de NIC .dj",
+      "text": "NIC .dj est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
       "button": "Découvrir le NIC"
     },
     "latestNews": "Dernières actualités",
@@ -126,7 +130,43 @@
       "hyphenPosition": "Le nom ne peut pas commencer ni finir par un tiret.",
       "notDj": "Ce n'est pas un nom en .dj.",
       "idnNotSupported": "Les noms avec accents ou caractères spéciaux ne sont pas encore pris en charge."
-    }
+    },
+    "zonesTitle": "Les extensions disponibles",
+    "zones": {
+      "dj": "Pour tous : entreprises, associations, particuliers.",
+      "com": "Activités commerciales.",
+      "org": "Associations et organisations à but non lucratif.",
+      "net": "Fournisseurs d'accès et réseaux.",
+      "info": "Sites d'information."
+    },
+    "zonesLink": "Conditions par extension",
+    "stepsTitle": "Comment obtenir votre nom en .dj",
+    "steps": [
+      {
+        "title": "Recherchez",
+        "text": "Vérifiez que le nom souhaité est libre, dans une ou plusieurs extensions."
+      },
+      {
+        "title": "Choisissez un registrar",
+        "text": "Le registre ne vend pas de noms : passez par un registrar accrédité."
+      },
+      {
+        "title": "Enregistrez et utilisez",
+        "text": "Le registrar enregistre le nom pour vous : créez ensuite votre site et vos adresses e-mail."
+      }
+    ],
+    "tipsTitle": "Bien choisir votre nom",
+    "tips": [
+      "Court, facile à prononcer et à retenir.",
+      "Évitez les tirets multiples et les fautes d'orthographe faciles.",
+      "Vérifiez qu'il ne reprend pas une marque ou un nom protégé.",
+      "Protégez votre marque en réservant plusieurs extensions."
+    ],
+    "ctaTitle": "Votre nom est disponible ?",
+    "ctaText": "Enregistrez-le dès maintenant auprès d'un registrar accrédité.",
+    "ctaButton": "Trouver un registrar",
+    "whoisText": "Le nom est déjà pris ?",
+    "whoisLink": "Consulter le WHOIS"
   },
   "whois": {
     "title": "Recherche WHOIS",
@@ -162,7 +202,7 @@
   },
   "registrars": {
     "title": "Registrars accrédités",
-    "intro": "Le NIC Djibouti autorise uniquement les registrars accrédités à enregistrer, gérer et renouveler les noms de domaine en .dj. Liste provisoire.",
+    "intro": "Le NIC .dj autorise uniquement les registrars accrédités à enregistrer, gérer et renouveler les noms de domaine en .dj. Liste provisoire.",
     "filterCountry": "Pays",
     "allCountries": "Tous les pays",
     "searchLabel": "Rechercher",
@@ -183,7 +223,7 @@
     "listTitle": "Liste des registrars accrédités",
     "accredited": "Accrédité",
     "portalTitle": "Espace registrar",
-    "portalText": "Les registrars accrédités gèrent leurs noms de domaine, leurs contacts et leur compte depuis la plateforme d'enregistrement du NIC Djibouti.",
+    "portalText": "Les registrars accrédités gèrent leurs noms de domaine, leurs contacts et leur compte depuis la plateforme d'enregistrement du NIC .dj.",
     "portalButton": "Se connecter",
     "portalLinksTitle": "Ressources pour les registrars",
     "portalLinks": {
@@ -194,7 +234,7 @@
   },
   "news": {
     "title": "Actualités",
-    "intro": "Restez informé sur les dernières actualités du NIC Djibouti",
+    "intro": "Restez informé sur les dernières actualités du NIC .dj",
     "back": "Retour aux actualités",
     "categories": {
       "registry": "Registre",
@@ -218,9 +258,9 @@
   },
   "pages": {
     "about": {
-      "subtitle": "Le NIC Djibouti, au service d'un Internet fiable et sécurisé",
+      "subtitle": "Le NIC .dj, au service d'un Internet fiable et sécurisé",
       "intro": [
-        "Le NIC Djibouti est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
+        "Le NIC .dj est l'organisme officiel chargé de la gestion du domaine national .dj, garantissant un Internet fiable, sécurisé et accessible pour tous les acteurs du numérique à Djibouti.",
         "Notre mission est de développer et de promouvoir l'usage du nom de domaine .dj, en accompagnant les acteurs publics et privés dans leur transformation numérique."
       ],
       "more": "En savoir plus",
@@ -262,7 +302,6 @@
       "title": "Ressources & Politiques",
       "subtitle": "Tout ce dont vous avez besoin pour comprendre et utiliser le domaine .dj",
       "documentsTitle": "Documents utiles",
-      "linksTitle": "Liens rapides",
       "newsletterTitle": "Restez informé",
       "newsletterText": "Recevez nos actualités par e-mail.",
       "newsletterLabel": "Votre adresse e-mail",
@@ -272,7 +311,7 @@
   },
   "login": {
     "title": "Connexion",
-    "subtitle": "Accédez à l'espace registrar du NIC Djibouti",
+    "subtitle": "Accédez à l'espace registrar du NIC .dj",
     "formTitle": "Espace registrar",
     "email": "Identifiant ou adresse e-mail",
     "password": "Mot de passe",
@@ -282,5 +321,67 @@
     "demoNotice": "Page de démonstration : la connexion n'est pas encore active.",
     "noAccount": "Pas encore registrar ?",
     "becomeLink": "Devenir registrar accrédité"
+  },
+  "contactPage": {
+    "subtitle": "Une question sur le .dj ? Nous sommes là pour vous aider.",
+    "introTitle": "Contactez-nous",
+    "intro": "Vous êtes registrar accrédité ? Connectez-vous à votre espace registrar pour envoyer une demande d'assistance. Avant de nous écrire, pensez à consulter nos ressources et la foire aux questions : la réponse s'y trouve peut-être déjà.",
+    "helpTitle": "Comment pouvons-nous vous aider ?",
+    "help": {
+      "support": {
+        "title": "Assistance registrars",
+        "text": "Registrar accrédité ? Connectez-vous pour envoyer une demande d'assistance.",
+        "link": "Accéder à l'espace registrar"
+      },
+      "general": {
+        "title": "Questions générales",
+        "text": "Pour toute question générale, écrivez-nous à :"
+      },
+      "question": {
+        "title": "Une question ?",
+        "text": "Consultez notre foire aux questions.",
+        "link": "Voir la FAQ"
+      }
+    },
+    "infoTitle": "Informations",
+    "physicalAddress": "Adresse physique",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "hours": "Horaires",
+    "abuseTitle": "Signaler un abus",
+    "abuseText": "Hameçonnage, logiciel malveillant ou contenu illicite sur un nom en .dj :",
+    "abuseLink": "voir la procédure",
+    "form": {
+      "title": "Envoyez-nous un message",
+      "demoNotice": "Version de test : les messages ne sont pas encore transmis. Pour nous joindre dès maintenant, écrivez à {email}.",
+      "name": "Nom complet",
+      "email": "Adresse e-mail",
+      "organisation": "Organisation (facultatif)",
+      "subject": "Sujet",
+      "chooseSubject": "Choisissez un sujet",
+      "subjects": {
+        "general": "Question générale",
+        "registrar": "Devenir registrar",
+        "technical": "Question technique (DNS, DNSSEC)",
+        "abuse": "Signaler un abus",
+        "press": "Presse et partenariats"
+      },
+      "message": "Message",
+      "required": "obligatoire",
+      "consent": "J'accepte que ces informations soient utilisées pour répondre à ma demande.",
+      "privacyLink": "Politique de confidentialité",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours…",
+      "success": "Merci, votre message a bien été reçu.",
+      "invalid": "Le message n'a pas été envoyé : corrigez les champs signalés.",
+      "failed": "L'envoi a échoué. Réessayez plus tard ou écrivez-nous à {email}.",
+      "errors": {
+        "name": "Indiquez votre nom.",
+        "email": "Indiquez une adresse e-mail valide.",
+        "subject": "Choisissez un sujet.",
+        "message": "Écrivez un message d'au moins 10 caractères.",
+        "consent": "Cochez cette case pour envoyer le message."
+      }
+    }
   }
 }

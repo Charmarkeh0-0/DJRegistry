@@ -34,7 +34,6 @@ export default async function RegistrarsPage({ params, searchParams }: PageProps
         title={dict.nav.registrars}
         subtitle={t.subtitle}
         image="/images/banners/registrars.jpeg"
-        imagePosition="center 45%"
         placeholderLabel={dict.content.imagePlaceholder}
       />
 

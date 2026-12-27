@@ -2,15 +2,13 @@
 title: "Documentation"
 description: "Guides, procedures and technical resources for the national .dj registry."
 updated: "2026-12-20"
-order: 2
+order: 3
 placeholder: false
 ---
 
-Welcome to the NIC Djibouti Documentation Centre.
+Welcome to the NIC .dj Documentation Centre.
 
 This section brings together useful information for domain holders, registrars and technical partners to understand and use services related to the national `.dj` extension.
-
-![Digital infrastructure and Internet resources](/images/banners/resources.jpeg)
 
 ## Our documentation resources
 
@@ -81,8 +79,8 @@ DNSSEC must be configured carefully to avoid validation errors.
 - [WHOIS lookup](/en/whois)
 - [Domain Names and DNS Glossary](/en/resources/glossary)
 - [Frequently asked questions](/en/resources/faq)
-- [Contact NIC Djibouti](/en/contact)
+- [Contact NIC .dj](/en/contact)
 
 ---
 
-**Note:** This documentation provides general information. Official procedures, fees and registration conditions should be confirmed with NIC Djibouti or an accredited registrar.
+**Note:** This documentation provides general information. Official procedures, fees and registration conditions should be confirmed with NIC .dj or an accredited registrar.

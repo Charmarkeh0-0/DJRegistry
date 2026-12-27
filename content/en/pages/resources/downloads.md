@@ -1,12 +1,12 @@
 ---
 title: "Downloads"
 description: "Forms, policies and technical material to download."
-updated: 2026-12-20
-order: 3
+updated: 2026-12-23
+order: 2
 placeholder: true
 ---
 
-Find the official NIC Djibouti documents here. PDF files will be added before launch; until then, links go to the online version where it exists.
+Find the official NIC .dj documents here. PDF files will be added before launch; until then, links go to the online version where it exists.
 
 ## Policies
 
@@ -26,6 +26,7 @@ Find the official NIC Djibouti documents here. PDF files will be added before la
 |---|---|---|
 | Accreditation application pack | PDF coming soon | — |
 | Registry-registrar agreement | PDF coming soon | — |
+| [Analysis of the registry-registrar agreement: existing and proposed articles](/downloads/analyse-contrat-registre-registrar.pdf) | PDF, 37 KB (in French) | Working document, December 2026 |
 | Technical guide to connecting to the registry | PDF coming soon | — |
 | "Accredited .dj registrar" logo | PNG / SVG coming soon | — |
 

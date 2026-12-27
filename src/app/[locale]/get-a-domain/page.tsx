@@ -31,8 +31,7 @@ export default async function GetADomainPage({ params }: PageProps<"/[locale]/ge
       <PageBanner
         title={dict.nav.getDomain}
         subtitle={t.subtitle}
-        image="/images/banners/get-a-domain.jpeg"
-        imagePosition="center 40%"
+        image="/images/banners/get-a-dj.jpeg"
         placeholderLabel={dict.content.imagePlaceholder}
       />
 
@@ -97,11 +96,14 @@ export default async function GetADomainPage({ params }: PageProps<"/[locale]/ge
         </div>
       </section>
 
-      <section className="border-t border-line">
-        <div className="mx-auto max-w-6xl px-4 py-10">
-          <MarkdownBody locale={locale} dict={dict} page={page} />
-        </div>
-      </section>
+      {/* Extra text from get-a-domain.md, shown only if the file has a body. */}
+      {page.html.trim() && (
+        <section className="border-t border-line">
+          <div className="mx-auto max-w-6xl px-4 py-10">
+            <MarkdownBody locale={locale} dict={dict} page={page} />
+          </div>
+        </section>
+      )}
     </>
   );
 }

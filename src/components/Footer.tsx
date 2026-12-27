@@ -35,34 +35,34 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   ];
 
   return (
-    <footer className="relative mt-20 overflow-hidden border-t border-white/20 bg-[#062653] text-white">
+    <footer className="relative mt-10 overflow-hidden border-t border-white/20 bg-[#062653] text-white">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_10%_10%,rgba(25,130,220,0.09),transparent_40%),radial-gradient(ellipse_at_90%_90%,rgba(20,160,90,0.07),transparent_35%)]" />
 
-      <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 py-14 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_1fr_1.3fr] lg:gap-8 lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-7 px-6 py-9 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_1fr_1.3fr] lg:gap-8 lg:px-8">
 
         <div className="flex flex-col items-start">
-          <div className="w-full max-w-[260px] overflow-hidden rounded-2xl border border-white/20 bg-white p-2 shadow-sm">
+          <div className="w-full max-w-[210px] overflow-hidden rounded-2xl border border-white/20 bg-white p-2 shadow-sm">
             <DjiboutiMap className="w-full" />
           </div>
 
-          <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-white">
+          <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-white">
             NIC <span className="text-[#159447]">.DJ</span>
           </h2>
 
-          <p className="mt-3 max-w-xs text-sm leading-7 text-slate-200">
+          <p className="mt-2 max-w-xs text-sm leading-6 text-slate-200">
             {dict.site.tagline}
           </p>
 
-          <div className="mt-5 h-1 w-16 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500" />
+          <div className="mt-3 h-1 w-16 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500" />
         </div>
 
         {columns.map((column) => (
-          <div key={column.title} className="min-w-0 border-t border-white/20 pt-6 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
-            <h2 className="border-b border-white/20 pb-4 text-sm font-extrabold uppercase tracking-wide text-white">
+          <div key={column.title} className="min-w-0 border-t border-white/20 pt-4 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
+            <h2 className="border-b border-white/20 pb-3 text-sm font-extrabold uppercase tracking-wide text-white">
               {column.title}
             </h2>
 
-            <ul className="mt-6 space-y-5 text-sm text-slate-200">
+            <ul className="mt-4 space-y-3 text-sm text-slate-200">
               {column.links.map((link) => (
                 <li key={link.href}>
                   <Link
@@ -77,12 +77,12 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           </div>
         ))}
 
-        <div className="rounded-2xl border border-sky-300/30 bg-[#104783] p-6 text-white shadow-xl shadow-blue-950/30">
+        <div className="rounded-2xl border border-sky-300/30 bg-[#104783] p-5 text-white shadow-xl shadow-blue-950/30">
           <h2 className="border-b border-white/20 pb-4 text-sm font-bold uppercase tracking-wider">
             📩 Contact NIC .DJ
           </h2>
 
-          <ul className="mt-6 space-y-5 text-sm leading-6 text-slate-200">
+          <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-200">
             <li>
               <a href="mailto:info@nicdj.dj" className="hover:text-emerald-300">
                 ✉️ info@nicdj.dj
@@ -105,7 +105,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
           <Link
             href={`/${locale}/contact`}
-            className="mt-7 inline-flex items-center gap-3 rounded-full bg-white px-5 py-3 text-sm font-bold text-[#062653] shadow-md transition-all hover:bg-emerald-100 hover:shadow-lg"
+            className="mt-5 inline-flex items-center gap-3 rounded-full bg-white px-5 py-2.5 text-sm font-bold text-[#062653] shadow-md transition-all hover:bg-emerald-100 hover:shadow-lg"
           >
             {f.contact} <span>→</span>
           </Link>
@@ -113,7 +113,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       </div>
 
       <div className="relative bg-[#062653] text-white">
-        <div className="mx-auto flex max-w-7xl flex-col gap-5 px-6 py-6 text-sm sm:px-8 lg:flex-row lg:items-center lg:justify-between">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-4 text-sm sm:px-8 lg:flex-row lg:items-center lg:justify-between">
 
           <div>
             <p className="font-bold">NIC .DJ</p>

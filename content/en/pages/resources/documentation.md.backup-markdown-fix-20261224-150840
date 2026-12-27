@@ -1,0 +1,183 @@
+---
+title: "Documentation"
+description: "Documentation centre, guides and technical resources for the national .DJ domain."
+updated: "2026-12-24"
+order: 2
+placeholder: false
+---
+
+<div class="nic-doc-hub">
+
+<div class="nic-doc-intro-grid">
+  <div class="nic-doc-intro-copy">
+    <span class="nic-doc-eyebrow">DOCUMENTATION PORTAL · NIC .DJ</span>
+    <h2>Welcome to the Documentation Centre</h2>
+    <p class="nic-doc-lead">Find the information you need to register, manage, administer and secure domain names under Djibouti's national .DJ extension.</p>
+    <p>NIC .DJ provides domain holders, registrars, technical administrators and organisations with guides, procedures and resources dedicated to the domain-name ecosystem.</p>
+    <div class="nic-doc-intro-actions">
+      <a href="/en/get-a-domain">Get a domain name <span>↗</span></a>
+      <a href="/en/resources/faq">Browse the FAQ <span>→</span></a>
+    </div>
+  </div>
+  <div class="nic-doc-intro-image">
+    <img src="/images/banners/resources.jpeg" alt="Digital infrastructure and environment in Djibouti" />
+    <div class="nic-doc-image-caption">
+      <span>NIC .DJ</span>
+      <strong>Your reference for .DJ domain names</strong>
+    </div>
+  </div>
+</div>
+
+<section class="nic-doc-audience">
+  <div class="nic-doc-section-heading">
+    <span class="nic-doc-eyebrow">BROWSE BY AUDIENCE</span>
+    <h2>What are you looking for?</h2>
+    <p>Access information tailored to your needs and activities.</p>
+  </div>
+
+  <div class="nic-doc-audience-grid">
+
+    <article class="nic-doc-audience-card">
+      <span class="nic-doc-number">01</span>
+      <div class="nic-doc-symbol">DH</div>
+      <h3>Domain holders</h3>
+      <p>Learn how to choose, register, renew and manage your .DJ domain name.</p>
+      <a href="/en/get-a-domain">Holder's guide <span>→</span></a>
+    </article>
+
+    <article class="nic-doc-audience-card">
+      <span class="nic-doc-number">02</span>
+      <div class="nic-doc-symbol">RG</div>
+      <h3>Registrars</h3>
+      <p>Find information about accreditation, integration and Registry services.</p>
+      <a href="/en/registrars">Registrar area <span>→</span></a>
+    </article>
+
+    <article class="nic-doc-audience-card">
+      <span class="nic-doc-number">03</span>
+      <div class="nic-doc-symbol">IT</div>
+      <h3>Technical administrators</h3>
+      <p>Explore resources on DNS, DNSSEC, name servers and security.</p>
+      <a href="/en/resources/dns-dnssec">Technical documentation <span>→</span></a>
+    </article>
+
+    <article class="nic-doc-audience-card">
+      <span class="nic-doc-number">04</span>
+      <div class="nic-doc-symbol">OR</div>
+      <h3>Organisations and institutions</h3>
+      <p>Access policies, institutional information and NIC .DJ reference documents.</p>
+      <a href="/en/about">Discover NIC .DJ <span>→</span></a>
+    </article>
+
+  </div>
+</section>
+
+<section class="nic-doc-resources">
+  <div class="nic-doc-section-heading">
+    <span class="nic-doc-eyebrow">DOCUMENTATION LIBRARY</span>
+    <h2>Explore our resources</h2>
+    <p>Documentation organised to support every stage of a domain name's lifecycle.</p>
+  </div>
+
+  <div class="nic-doc-resource-grid">
+
+    <article class="nic-doc-resource-card">
+      <div class="nic-doc-resource-top"><span class="nic-doc-resource-index">01</span><span class="nic-doc-resource-tag">HOLDERS</span></div>
+      <div class="nic-doc-resource-icon">01</div>
+      <h3>Domain registration</h3>
+      <p>Understand the Registry's role, choose a domain name, check availability and contact a registrar.</p>
+      <a href="/en/get-a-domain">Read the guide <span>↗</span></a>
+    </article>
+
+    <article class="nic-doc-resource-card">
+      <div class="nic-doc-resource-top"><span class="nic-doc-resource-index">02</span><span class="nic-doc-resource-tag">MANAGEMENT</span></div>
+      <div class="nic-doc-resource-icon">02</div>
+      <h3>Domain lifecycle and management</h3>
+      <p>Explore renewal, transfer, registrant information changes and domain monitoring.</p>
+      <a href="/en/resources/faq">Understand the process <span>↗</span></a>
+    </article>
+
+    <article class="nic-doc-resource-card">
+      <div class="nic-doc-resource-top"><span class="nic-doc-resource-index">03</span><span class="nic-doc-resource-tag">TECHNICAL</span></div>
+      <div class="nic-doc-resource-icon">03</div>
+      <h3>DNS and DNSSEC</h3>
+      <p>Understand DNS records, configure name servers and learn the security principles of DNSSEC.</p>
+      <a href="/en/resources/dns-dnssec">Explore DNS and DNSSEC <span>↗</span></a>
+    </article>
+
+    <article class="nic-doc-resource-card">
+      <div class="nic-doc-resource-top"><span class="nic-doc-resource-index">04</span><span class="nic-doc-resource-tag">LOOKUP</span></div>
+      <div class="nic-doc-resource-icon">04</div>
+      <h3>WHOIS and domain information</h3>
+      <p>Access available information about a domain name and understand registration data.</p>
+      <a href="/en/whois">Search a domain <span>↗</span></a>
+    </article>
+
+    <article class="nic-doc-resource-card">
+      <div class="nic-doc-resource-top"><span class="nic-doc-resource-index">05</span><span class="nic-doc-resource-tag">SECURITY</span></div>
+      <div class="nic-doc-resource-icon">05</div>
+      <h3>Security and abuse reporting</h3>
+      <p>Identify domain-related risks, understand abuse and learn how to report suspicious activity.</p>
+      <a href="/en/policies/abuse">Read the abuse policy <span>↗</span></a>
+    </article>
+
+    <article class="nic-doc-resource-card">
+      <div class="nic-doc-resource-top"><span class="nic-doc-resource-index">06</span><span class="nic-doc-resource-tag">REFERENCE</span></div>
+      <div class="nic-doc-resource-icon">06</div>
+      <h3>Policies and documents</h3>
+      <p>Find applicable policies, reference documents, forms and available technical material.</p>
+      <a href="/en/resources/downloads">View downloads <span>↗</span></a>
+    </article>
+
+  </div>
+</section>
+
+<section class="nic-doc-start">
+  <div class="nic-doc-section-heading">
+    <span class="nic-doc-eyebrow">PRACTICAL GUIDE</span>
+    <h2>Steps to obtain a .DJ domain</h2>
+    <p>A simple overview to help you get started.</p>
+  </div>
+
+  <div class="nic-doc-steps">
+    <div class="nic-doc-step"><span>01</span><div><h3>Choose a name</h3><p>Select a name that reflects your identity, organisation or project.</p></div></div>
+    <div class="nic-doc-step"><span>02</span><div><h3>Check availability</h3><p>Use the search tool or contact a registrar offering the .DJ extension.</p></div></div>
+    <div class="nic-doc-step"><span>03</span><div><h3>Contact a registrar</h3><p>Choose an accredited registrar and review its terms and conditions.</p></div></div>
+    <div class="nic-doc-step"><span>04</span><div><h3>Complete your application</h3><p>Provide the information and supporting documents requested as part of the process.</p></div></div>
+    <div class="nic-doc-step"><span>05</span><div><h3>Configure your services</h3><p>Set up the DNS settings required for your website and email services.</p></div></div>
+  </div>
+
+  <div class="nic-doc-note">
+    <strong>Important</strong>
+    <p>Registration conditions, required documents and applicable fees are communicated by the registrar. The official .DJ policies published by NIC are authoritative.</p>
+  </div>
+</section>
+
+<section class="nic-doc-quick">
+  <div class="nic-doc-section-heading">
+    <span class="nic-doc-eyebrow">QUICK ACCESS</span>
+    <h2>NIC .DJ tools and services</h2>
+  </div>
+
+  <div class="nic-doc-quick-grid">
+    <a href="/en/registrars"><span>01</span><strong>Registrar directory</strong><small>Choose an accredited registrar</small><b>↗</b></a>
+    <a href="/en/whois"><span>02</span><strong>WHOIS lookup</strong><small>Search for a domain name</small><b>↗</b></a>
+    <a href="/en/resources/faq"><span>03</span><strong>Frequently asked questions</strong><small>Find quick answers</small><b>↗</b></a>
+    <a href="/en/resources/glossary"><span>04</span><strong>Technical glossary</strong><small>Understand DNS terminology</small><b>↗</b></a>
+    <a href="/en/resources/downloads"><span>05</span><strong>Downloads</strong><small>Browse available documents</small><b>↗</b></a>
+    <a href="/en/contact"><span>06</span><strong>Contact NIC .DJ</strong><small>Request further information</small><b>↗</b></a>
+  </div>
+</section>
+
+<section class="nic-doc-contact">
+  <div>
+    <span>INFORMATION AND SUPPORT</span>
+    <h2>Need help or further information?</h2>
+    <p>NIC .DJ can direct you to the appropriate resources and contacts for matters relating to the national domain.</p>
+  </div>
+  <a href="/en/contact">Contact NIC .DJ <span>↗</span></a>
+</section>
+
+<p class="nic-doc-disclaimer">The information provided in this documentation centre is for general guidance. Official policies and procedures published by NIC .DJ prevail for operations relating to the national domain.</p>
+
+</div>

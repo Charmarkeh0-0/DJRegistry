@@ -7,7 +7,7 @@ import { SearchIcon } from "./Icons";
 /**
  * Search bar used on the home page ("hero" style) and the search page ("default" style).
  * Submits to /[locale]/search?q=…&zone=…
- * While .dj is the only zone, the zone menu is replaced by a fixed ".dj" suffix.
+ * The zone menu lists the open extensions; it is replaced by a fixed suffix if only one exists.
  */
 export function DomainSearchForm({
   locale,
@@ -15,18 +15,21 @@ export function DomainSearchForm({
   defaultQuery = "",
   zone = defaultZone,
   variant = "default",
+  uppercaseDj = false,
 }: {
   locale: Locale;
   dict: Dictionary;
   defaultQuery?: string;
   zone?: Zone;
   variant?: "default" | "hero";
+  uppercaseDj?: boolean;
 }) {
   const hero = variant === "hero";
+  const display = (text: string) => (uppercaseDj ? text.replace(/\.dj\b/g, ".dj") : text);
   const singleZone = zones.length === 1;
   const zoneOptions = zones.map((z) => (
     <option key={z} value={z}>
-      .{z}
+      {display(`.${z}`)}
     </option>
   ));
 
@@ -46,7 +49,7 @@ export function DomainSearchForm({
           name="q"
           type="text"
           defaultValue={defaultQuery}
-          placeholder={dict.home.searchPlaceholder}
+          placeholder={display(dict.home.searchPlaceholder)}
           autoComplete="off"
           autoCapitalize="none"
           spellCheck={false}
@@ -55,7 +58,7 @@ export function DomainSearchForm({
         />
         {singleZone ? (
           <span aria-hidden="true" className="border-l border-line px-3 py-2.5 font-semibold text-ink sm:text-lg">
-            .{zones[0]}
+            {display(`.${zones[0]}`)}
           </span>
         ) : (
           <>

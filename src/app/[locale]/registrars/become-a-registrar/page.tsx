@@ -50,11 +50,23 @@ function DetailTile({
   label,
   title,
   body,
+  emphasis = false,
 }: {
   label: string;
   title: string;
   body: string;
+  emphasis?: boolean;
 }) {
+  if (emphasis) {
+    return (
+      <div className="rounded-2xl border-2 border-[#009B4D] bg-[#EAF7F0] p-5 shadow-sm sm:col-span-2">
+        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#07824A]">{label}</p>
+        <h3 className="mt-2 text-lg font-extrabold text-[#062653]">{title}</h3>
+        <p className="mt-2 text-sm leading-7 text-slate-700">{body}</p>
+      </div>
+    );
+  }
+
   return (
     <div className="rounded-2xl border border-slate-200 bg-[#F8FAFD] p-5">
       <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#07824A]">{label}</p>
@@ -108,6 +120,8 @@ export default async function BecomeRegistrarPage({
         introNote: "Les bureaux d’enregistrement contribuent au développement de l’écosystème numérique national en offrant un service de proximité, une assistance aux titulaires et une gestion fiable des noms de domaine .dj.",
         eligibilityTitle: "Conditions d’éligibilité",
         eligibilityIntro: "L’accréditation est ouverte aux organisations disposant d’une existence juridique régulière, de capacités techniques adaptées, d’une situation financière satisfaisante et s’engageant à respecter les politiques du Registre. Une garantie financière ou un dépôt peut être demandé selon les conditions applicables.",
+        icann: "Accréditation ICANN",
+        icannBody: "Le candidat doit être officiellement accrédité par l’ICANN.",
         legal: "Existence juridique",
         legalBody: "L’organisation doit être légalement constituée et en situation régulière.",
         tech: "Capacité technique",
@@ -200,6 +214,8 @@ export default async function BecomeRegistrarPage({
         introNote: "Accredited registrars contribute to the development of the national digital ecosystem by providing customer support, reliable domain management and accessible services to registrants.",
         eligibilityTitle: "Eligibility requirements",
         eligibilityIntro: "Accreditation is open to organizations that are legally established and in good standing, have appropriate technical capabilities, maintain financial solvency and undertake to comply with Registry policies. A financial guarantee or deposit may be required under the applicable conditions.",
+        icann: "ICANN accreditation",
+        icannBody: "The applicant must be officially accredited by ICANN.",
         legal: "Legal existence",
         legalBody: "The organization must be legally established and in good standing.",
         tech: "Technical capability",
@@ -362,10 +378,11 @@ export default async function BecomeRegistrarPage({
           <div className="space-y-7">
             <SectionCard number="section-01" title={t.eligibilityTitle} intro={t.eligibilityIntro}>
               <div className="grid gap-4 sm:grid-cols-2">
-                <DetailTile label="01" title={t.legal} body={t.legalBody} />
-                <DetailTile label="02" title={t.tech} body={t.techBody} />
-                <DetailTile label="03" title={t.solvency} body={t.solvencyBody} />
-                <DetailTile label="04" title={t.policy} body={t.policyBody} />
+                <DetailTile label="01" title={t.icann} body={t.icannBody} emphasis />
+                <DetailTile label="02" title={t.legal} body={t.legalBody} />
+                <DetailTile label="03" title={t.tech} body={t.techBody} />
+                <DetailTile label="04" title={t.solvency} body={t.solvencyBody} />
+                <DetailTile label="05" title={t.policy} body={t.policyBody} />
               </div>
             </SectionCard>
 
@@ -407,12 +424,12 @@ export default async function BecomeRegistrarPage({
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="rounded-2xl bg-[#062653] p-6 text-white">
                   <p className="text-xs font-bold uppercase tracking-[.16em] text-blue-200">{t.draftRate}</p>
-                  <p className="mt-4 text-5xl font-black tracking-tight">35 <span className="text-2xl">USD</span></p>
+                  <p className="mt-4 text-5xl font-black tracking-tight">45 <span className="text-2xl">USD</span></p>
                   <p className="mt-2 text-sm text-blue-100">{t.oneYear}</p>
                 </div>
                 <div className="rounded-2xl border border-emerald-200 bg-[#EAF7F0] p-6 text-[#062653]">
                   <p className="text-xs font-bold uppercase tracking-[.16em] text-emerald-800">{t.draftRate}</p>
-                  <p className="mt-4 text-5xl font-black tracking-tight">30 <span className="text-2xl">USD</span></p>
+                  <p className="mt-4 text-5xl font-black tracking-tight">40 <span className="text-2xl">USD</span></p>
                   <p className="mt-2 text-sm font-semibold text-emerald-900">{t.perYear} · {t.upTo3}</p>
                   <p className="mt-1 text-xs text-slate-600">{t.multiYear}</p>
                 </div>

@@ -6,11 +6,15 @@ import { redact, searchDomain, whoisLookup } from "@/lib/registry/service";
 const registry = new MockProvider();
 
 describe("searchDomain", () => {
-  it("reports an available name, with no alternatives while .dj is the only zone", async () => {
+  it("reports an available name with alternatives in the other zones", async () => {
     const response = await searchDomain("free-name", "dj", registry);
     expect(response).toMatchObject({ ok: true, result: { domain: "free-name.dj", status: "available" } });
     if (!response.ok) return;
-    expect(response.alternatives).toEqual([]);
+    expect(response.alternatives.map((alt) => alt.domain)).toEqual([
+      "free-name.com.dj",
+      "free-name.org.dj",
+      "free-name.gouv.dj",
+    ]);
   });
 
   it("reports a reserved future zone label", async () => {

@@ -29,7 +29,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       children: [
         { href: `${l}/registrars`, label: n.registrarsList },
         { href: `${l}/registrars/become-a-registrar`, label: n.becomeRegistrar },
-        { href: `${l}/login`, label: n.registrarArea },
       ],
     },
     {

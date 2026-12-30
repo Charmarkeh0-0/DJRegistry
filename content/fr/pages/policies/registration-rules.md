@@ -1,7 +1,7 @@
 ---
 title: "Règles d'enregistrement et noms réservés"
 description: "Procédure d'enregistrement, données demandées, cycle de vie d'un nom et noms réservés."
-updated: 2026-12-27
+updated: 2026-12-30
 order: 2
 placeholder: true
 ---
@@ -39,7 +39,7 @@ Le registre tient une liste de noms réservés. Un nom réservé ne peut être a
 | Collectivités et lieux | djibouti.dj, ali-sabieh.dj, tadjourah.dj, obock.dj |
 | Services d'urgence et services publics | police.dj, pompiers.dj, urgence.dj |
 | Noms techniques | nic.dj, whois.dj, rdap.dj, dns.dj |
-| Codes pouvant servir de zones futures | com.dj, gouv.dj, edu.dj, org.dj |
+| Codes pouvant servir de zones futures | com.dj, gouv.dj, org.dj |
 
 La liste complète est tenue par le registre.
 

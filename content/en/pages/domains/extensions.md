@@ -1,7 +1,7 @@
 ---
 title: "The .dj extensions"
 description: "The names open for registration under .dj and the rules they must follow."
-updated: 2026-12-27
+updated: 2026-12-30
 order: 1
 placeholder: true
 ---
@@ -14,7 +14,15 @@ NIC .dj registers names **directly under .dj**, in the form `name.dj`. No second
 
 ## Second-level extensions
 
-The codes **com.dj**, **org.dj**, **edu.dj** and **gouv.dj** are reserved by the registry for possible future zones. A name such as `shop.com.dj` therefore cannot be registered. If the registry opens new zones, they will be announced on this site.
+Second-level extensions are not yet open for registration. The registry plans the following conditions; they will be confirmed when the zones open officially.
+
+| Extension | For whom | Conditions for obtaining |
+|---|---|---|
+| **.com.dj** | Businesses and commercial activities | Be a registered business or professional and provide a valid proof of registration. |
+| **.org.dj** | Associations, NGOs and non-profit organizations | Provide evidence of non-profit status (articles of association, registration receipt). |
+| **.gouv.dj** | Public institutions and bodies | Be a Djiboutian public institution and apply in writing; allocation is subject to the registry's approval. |
+
+A name such as `shop.com.dj` cannot be registered yet. The opening of these zones and the documents required will be announced on this site.
 
 ## Common rules
 

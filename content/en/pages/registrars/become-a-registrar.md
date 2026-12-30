@@ -1,7 +1,7 @@
 ---
 title: "Become an accredited .dj registrar"
 description: "Learn about the conditions, technical requirements and steps for applying for accreditation with NIC .dj."
-updated: 2026-12-24
+updated: 2026-12-30
 placeholder: false
 ---
 
@@ -29,6 +29,7 @@ The draft agreements provide for accreditation by NIC .dj following an applicati
 
 The English draft agreement lists the following elements among its accreditation conditions:
 
+- be officially accredited by ICANN;
 - legal existence and good standing of the organization;
 - technical capability to connect to Registry systems;
 - financial solvency;

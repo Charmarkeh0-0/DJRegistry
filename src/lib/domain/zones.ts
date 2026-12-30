@@ -1,9 +1,14 @@
 /**
- * .dj zones the site accepts.
- * The registry policy (draft v0.1, Article 1.2) only covers names of the form "name.dj".
- * The list is kept so that second-level zones can be added later if the registry opens some.
+ * .dj zones offered in the search form.
+ * The draft policy only covers "name.dj"; the second-level zones are listed for the
+ * dropdown and may be adjusted when their official opening conditions are confirmed.
  */
-export const zoneDefinitions = [{ name: "dj", open: true }] as const;
+export const zoneDefinitions = [
+  { name: "dj", open: true },
+  { name: "com.dj", open: true },
+  { name: "org.dj", open: true },
+  { name: "gouv.dj", open: true },
+] as const;
 
 export type Zone = (typeof zoneDefinitions)[number]["name"];
 

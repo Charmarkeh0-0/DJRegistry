@@ -1,7 +1,7 @@
 ---
 title: "Registration rules and reserved names"
 description: "Registration procedure, required data, the life cycle of a name and reserved names."
-updated: 2026-12-27
+updated: 2026-12-30
 order: 2
 placeholder: true
 ---
@@ -39,7 +39,7 @@ The registry keeps a list of reserved names. A reserved name can only be allocat
 | Local authorities and places | djibouti.dj, ali-sabieh.dj, tadjourah.dj, obock.dj |
 | Emergency and public services | police.dj, pompiers.dj, urgence.dj |
 | Technical names | nic.dj, whois.dj, rdap.dj, dns.dj |
-| Codes that could serve as future zones | com.dj, gouv.dj, edu.dj, org.dj |
+| Codes that could serve as future zones | com.dj, gouv.dj, org.dj |
 
 The full list is kept by the registry.
 

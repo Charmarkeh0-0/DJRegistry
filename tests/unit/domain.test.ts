@@ -12,6 +12,9 @@ describe("parseDomain", () => {
     ["my-site-2", "my-site-2.dj"],
     ["abc", "abc.dj"],
     ["com.dj", "com.dj"],
+    ["example.com.dj", "example.com.dj"],
+    ["www.example.org.dj", "example.org.dj"],
+    ["example.gouv.dj", "example.gouv.dj"],
     ["a".repeat(63), `${"a".repeat(63)}.dj`],
   ])("accepts %j as %s", (input, fqdn) => {
     const result = parseDomain(input);
@@ -39,8 +42,6 @@ describe("parseDomain", () => {
     ["example.fr", "notDj"],
     ["café", "idnNotSupported"],
     ["xn--caf-dma", "idnNotSupported"],
-    ["example.com.dj", "secondLevel"],
-    ["www.example.org.dj", "secondLevel"],
     ["example.edu.dj", "secondLevel"],
   ])("rejects %j with %s", (input, error) => {
     expect(parseDomain(input)).toEqual({ ok: false, error });

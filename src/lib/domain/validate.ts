@@ -54,7 +54,7 @@ export function parseDomain(input: string, fallbackZone: Zone = defaultZone): Pa
     return { ok: false, error: "notDj" };
   }
 
-  // "shop.example.dj" → the registrable name is "example.dj"; "example.com.dj" is refused.
+  // "shop.example.dj" → the registrable name is "example.dj"; "example.com" is refused.
   const parts = label.split(".");
   label = parts.pop() ?? "";
   if (parts.length > 0 && reservedSecondLevel.includes(label)) return { ok: false, error: "secondLevel" };

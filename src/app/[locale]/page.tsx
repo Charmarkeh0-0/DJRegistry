@@ -8,15 +8,20 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { requireLocale } from "@/i18n/locale";
 import { listNews } from "@/lib/content";
 
+/** Upper-case .dj in visible homepage copy. */
+function up(text: string): string {
+  return text.replace(/\.dj\b/g, ".DJ");
+}
+
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const locale = requireLocale((await params).locale);
   const dict = getDictionary(locale);
   const home = dict.home;
   const news = listNews(locale).slice(0, 3);
 
-  // "NIC .dj" → "NIC" in blue, ".dj" in green.
+  // "NIC .dj" → "NIC" in blue, ".DJ" in green on the home hero.
   const [brandFirst, ...brandRestWords] = dict.site.name.split(" ");
-  const brandRest = brandRestWords.join(" ");
+  const brandRest = brandRestWords.join(" ").replace(/\.dj$/i, ".DJ");
 
   const cards = [
     { ...home.cards.getDomain, href: `/${locale}/get-a-domain` },
@@ -48,17 +53,17 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
               </span>
             </h1>
             <p className="mt-3 max-w-2xl text-2xl font-bold text-primary-900 motion-safe:animate-fade-up motion-safe:[animation-delay:120ms] sm:text-3xl">
-              {home.heroTitle}
+              {up(home.heroTitle)}
             </p>
             <p className="mt-2 max-w-2xl text-lg text-ink motion-safe:animate-fade-up motion-safe:[animation-delay:220ms] sm:text-xl">
-              {home.heroSubtitle}
+              {up(home.heroSubtitle)}
             </p>
             <div aria-hidden="true" className="mt-5 flex h-1 w-28 overflow-hidden rounded-full">
               <span className="w-2/3 bg-primary-600" />
               <span className="flex-1 bg-secondary-500" />
             </div>
             <div className="mt-8 w-full motion-safe:animate-fade-up motion-safe:[animation-delay:320ms] lg:max-w-xl">
-              <DomainSearchForm locale={locale} dict={dict} variant="hero" />
+              <DomainSearchForm locale={locale} dict={dict} variant="hero" uppercaseDj />
             </div>
           </div>
 
@@ -67,7 +72,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             <div className="absolute inset-[8%] rounded-full bg-linear-to-br from-primary-500/40 to-secondary-500/40 blur-2xl motion-safe:animate-halo" />
             <NetworkHub className="absolute inset-0 h-full w-full motion-safe:animate-spin-slow" />
             {/* The logo is a transparent PNG: no disc behind it, only a shadow that follows its outline. */}
-            <div className="absolute inset-[8%] flex items-center justify-center p-[4%] drop-shadow-xl motion-safe:animate-float">
+            <div className="absolute inset-[8%] flex items-center justify-center p-[4%] drop-shadow-xl">
               <Image
                 src="/images/logos/nic-dj-new.png"
                 alt=""
@@ -96,13 +101,13 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
           <div>
             <div aria-hidden="true" className="h-1 w-12 rounded-full bg-secondary-500" />
-            <h2 className="mt-3 text-2xl font-bold text-primary-900 sm:text-3xl">{home.about.title}</h2>
-            <p className="mt-3 text-lg text-ink">{home.about.text}</p>
+            <h2 className="mt-3 text-2xl font-bold text-primary-900 sm:text-3xl">{up(home.about.title)}</h2>
+            <p className="mt-3 text-lg text-ink">{up(home.about.text)}</p>
             <Link
               href={`/${locale}/about`}
               className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary-900 px-5 py-2.5 font-semibold text-white hover:bg-primary-700"
             >
-              {home.about.button}
+              {up(home.about.button)}
               <ArrowRightIcon />
             </Link>
           </div>
@@ -115,13 +120,13 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             key={card.href}
             className="rounded-2xl border border-line bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-primary-600 hover:shadow-xl hover:shadow-primary-900/10"
           >
-            <h2 className="text-xl font-semibold text-primary-900">{card.title}</h2>
-            <p className="mt-2 text-muted">{card.text}</p>
+            <h2 className="text-xl font-semibold text-primary-900">{up(card.title)}</h2>
+            <p className="mt-2 text-muted">{up(card.text)}</p>
             <Link
               href={card.href}
               className="mt-4 inline-flex items-center gap-1 font-semibold text-primary-700 hover:text-primary-900"
             >
-              {card.link}
+              {up(card.link)}
               <ArrowRightIcon />
             </Link>
           </div>
@@ -130,14 +135,14 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
       <section className="mx-auto max-w-6xl px-4 py-12">
         <div className="flex items-baseline justify-between gap-4">
-          <h2 className="text-2xl font-bold text-primary-900">{home.latestNews}</h2>
+          <h2 className="text-2xl font-bold text-primary-900">{up(home.latestNews)}</h2>
           <Link href={`/${locale}/news`} className="font-semibold text-primary-700 hover:text-primary-900">
-            {home.allNews}
+            {up(home.allNews)}
           </Link>
         </div>
         <div className="mt-6 grid gap-6 md:grid-cols-3">
           {news.map((item) => (
-            <NewsCard key={item.slug} locale={locale} dict={dict} item={item} />
+            <NewsCard key={item.slug} locale={locale} dict={dict} item={item} uppercaseDj />
           ))}
         </div>
       </section>
@@ -145,14 +150,14 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <section className="mx-auto max-w-6xl px-4">
         <div className="flex flex-col items-start gap-4 rounded-lg bg-primary-700 p-8 text-white sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h2 className="text-xl font-bold">{home.registrarCtaTitle}</h2>
-            <p className="mt-1 text-white/85">{home.registrarCtaText}</p>
+            <h2 className="text-xl font-bold">{up(home.registrarCtaTitle)}</h2>
+            <p className="mt-1 text-white/85">{up(home.registrarCtaText)}</p>
           </div>
           <Link
             href={`/${locale}/registrars/become-a-registrar`}
             className="rounded-lg bg-white px-5 py-3 font-semibold text-primary-700 hover:bg-primary-50"
           >
-            {home.registrarCtaButton}
+            {up(home.registrarCtaButton)}
           </Link>
         </div>
       </section>

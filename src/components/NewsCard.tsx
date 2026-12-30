@@ -5,7 +5,18 @@ import { formatDate } from "@/i18n/format";
 import type { NewsMeta } from "@/lib/content";
 import { ArrowRightIcon, CalendarIcon, ImageIcon } from "./Icons";
 
-export function NewsCard({ locale, dict, item }: { locale: Locale; dict: Dictionary; item: NewsMeta }) {
+export function NewsCard({
+  locale,
+  dict,
+  item,
+  uppercaseDj = false,
+}: {
+  locale: Locale;
+  dict: Dictionary;
+  item: NewsMeta;
+  uppercaseDj?: boolean;
+}) {
+  const up = (text: string) => (uppercaseDj ? text.replace(/\.dj\b/g, ".DJ") : text);
   return (
     <article className="relative flex h-full gap-4 rounded-2xl border border-line bg-white p-3 shadow-sm hover:border-primary-600">
       {/* PLACEHOLDER: article photo, to be added as an `image` field in the news frontmatter. */}
@@ -26,10 +37,10 @@ export function NewsCard({ locale, dict, item }: { locale: Locale; dict: Diction
         <h3 className="mt-1 font-bold leading-snug text-primary-900">
           {/* The ::after makes the whole card clickable while keeping one link. */}
           <Link href={`/${locale}/news/${item.slug}`} className="after:absolute after:inset-0">
-            {item.title}
+            {up(item.title)}
           </Link>
         </h3>
-        <p className="mt-1 text-sm text-muted">{item.description}</p>
+        <p className="mt-1 text-sm text-muted">{up(item.description)}</p>
         <p aria-hidden="true" className="mt-auto inline-flex items-center gap-1 pt-2 text-sm font-semibold text-primary-700">
           {dict.news.readMore}
           <ArrowRightIcon width={16} height={16} />

@@ -1,7 +1,7 @@
 ---
 title: "Devenir bureau d’enregistrement accrédité .dj"
 description: "Conditions, exigences techniques et étapes pour demander une accréditation auprès de NIC .dj."
-updated: 2026-12-24
+updated: 2026-12-30
 placeholder: false
 ---
 
@@ -29,6 +29,7 @@ Les projets de contrat prévoient une accréditation accordée par NIC .dj aprè
 
 Le projet de contrat anglais mentionne notamment les éléments suivants comme conditions d’accréditation :
 
+- être officiellement accrédité par l'ICANN ;
 - existence légale et situation régulière de l’organisation ;
 - capacité technique à se connecter aux systèmes du registre ;
 - solvabilité financière ;

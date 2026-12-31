@@ -51,9 +51,9 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
   return (
     <footer className="relative isolate mt-16 overflow-hidden bg-primary-900 text-white">
-      <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-8 sm:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1fr] lg:pr-72">
-        {/* Map of Djibouti: its own space on large screens, a faint background on smaller ones. */}
-        <DjiboutiMap className="pointer-events-none absolute right-0 top-1/2 -z-10 w-48 -translate-y-1/2 opacity-30 lg:w-64 lg:opacity-100" />
+      <div className="relative mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-2 sm:gap-8 lg:grid-cols-[1.35fr_1fr_1fr_1fr] lg:pr-72">
+        {/* Map of Djibouti: its own space on large screens, hidden on phones where the footer is already dense. */}
+        <DjiboutiMap className="pointer-events-none absolute right-0 top-1/2 -z-10 hidden w-48 -translate-y-1/2 opacity-30 sm:block lg:w-64 lg:opacity-100" />
         <div>
           {/* Compact contact details, as on kenic.or.ke. Data: content/data/contact.json. */}
           <h2 className="text-sm font-semibold uppercase tracking-wide text-white/70">{f.contactTitle}</h2>
@@ -95,7 +95,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         ))}
       </div>
       <div className="border-t border-white/15">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-5 text-sm md:flex-row md:items-center md:justify-between">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-5 text-sm md:flex-row md:items-center md:justify-between md:gap-4">
           <div>
             <p className="font-bold">{dict.site.name}</p>
             <p className="text-white/80">{f.slogan}</p>

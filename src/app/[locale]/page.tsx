@@ -46,7 +46,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 pb-20 pt-12 sm:pb-24 sm:pt-16 lg:grid-cols-[3fr_2fr]">
           <div>
-            <h1 className="text-5xl font-extrabold tracking-tight motion-safe:animate-fade-up sm:text-7xl">
+            <h1 className="text-4xl font-extrabold tracking-tight motion-safe:animate-fade-up sm:text-6xl lg:text-7xl">
               <span className="text-primary-900">{brandFirst}</span>{" "}
               <span className="bg-linear-to-r from-secondary-500 to-secondary-700 bg-clip-text text-transparent">
                 {brandRest}
@@ -134,7 +134,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-12">
-        <div className="flex items-baseline justify-between gap-4">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
           <h2 className="text-2xl font-bold text-primary-900">{up(home.latestNews)}</h2>
           <Link href={`/${locale}/news`} className="font-semibold text-primary-700 hover:text-primary-900">
             {up(home.allNews)}
@@ -148,7 +148,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       </section>
 
       <section className="mx-auto max-w-6xl px-4">
-        <div className="flex flex-col items-start gap-4 rounded-lg bg-primary-700 p-8 text-white sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col items-start gap-4 rounded-lg bg-primary-700 p-6 text-white sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <div>
             <h2 className="text-xl font-bold">{up(home.registrarCtaTitle)}</h2>
             <p className="mt-1 text-white/85">{up(home.registrarCtaText)}</p>

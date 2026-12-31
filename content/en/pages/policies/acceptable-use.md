@@ -1,12 +1,12 @@
 ---
 title: "Acceptable use"
 description: "The commitments of anyone who registers or uses a .dj name."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 4
 placeholder: true
 ---
 
-This page brings together the usage rules in the [.dj Registry Policy](/downloads/Registry-policy-dj_EN.pdf) (Articles 15, 17, 19, 21, 31 and 32) and in Annex 3 of the [registry–registrar agreement](/downloads/Registry-registrar-agreement-dj_EN.pdf) (working drafts, version 0.1). If there is any difference, those documents prevail.
+This page brings together the usage rules in the [.dj Registry Policy](/downloads/Registry-policy-dj_EN.pdf) (Articles 15, 17, 19, 21, 30 and 31) and in Annex 3 of the [registry–registrar agreement](/downloads/Registry-registrar-agreement-dj_EN.pdf) (working drafts, version 0.1). If there is any difference, those documents prevail.
 
 ## Your commitments as a registrant
 

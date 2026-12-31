@@ -70,9 +70,30 @@
   --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   color: var(--color-ink);
   background: #ffffff;
+  overflow-x: clip;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+/* Small controls and dense horizontal rows (tables, long e-mails/domains) must not widen the page on phones. */
+@media (max-width: 640px) {
+  .prose,
+  .resource-prose {
+    overflow-wrap: anywhere;
+  }
 }
 
 /* In the base layer, so a component can replace it (e.g. focus-visible:outline-none + a ring). */

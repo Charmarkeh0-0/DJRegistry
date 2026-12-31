@@ -1,7 +1,7 @@
 ---
 title: "Naming charter"
 description: "Who may register a .dj name and the rules a name must follow."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 1
 placeholder: true
 ---
@@ -21,7 +21,7 @@ The charter applies to names registered directly under the extension, in the for
 
 ## Who may register a name
 
-Any natural or legal person with legal capacity may register a .dj name, **with no nationality or residence requirement**. Registration goes through an [accredited registrar](/en/registrars) or the Djibouti Telecom platform.
+Any natural or legal person with legal capacity may register a .dj name, **with no nationality or residence requirement**. Registration goes through an [accredited registrar](/en/registrars).
 
 ## Naming rules
 

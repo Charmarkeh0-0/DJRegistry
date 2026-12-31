@@ -1,12 +1,12 @@
 ---
 title: "Dispute resolution"
 description: "Challenging a domain name or a registry decision."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 6
 placeholder: true
 ---
 
-This page summarises Articles 26, 33 and 34 of the [.dj Registry Policy](/downloads/Registry-policy-dj_EN.pdf) (working draft, version 0.1). If there is any difference, the full document prevails.
+This page summarises Articles 26, 32 and 33 of the [.dj Registry Policy](/downloads/Registry-policy-dj_EN.pdf) (working draft, version 0.1). If there is any difference, the full document prevails.
 
 ## Disputes between a registrant and a third party
 
@@ -32,6 +32,6 @@ A registrant, an accreditation applicant or a registrar may challenge a registry
 | Written challenge, from notification of the decision | 15 calendar days |
 | Review by someone not involved in the original decision, reasoned answer | 15 working days |
 
-If the disagreement continues, the person concerned may refer the matter to the Multisector Regulatory Authority of Djibouti (ARMD, to be confirmed) or the competent courts of Djibouti.
+If the disagreement continues, the person concerned may refer the matter to the Djibouti Telecom Legal Department or the competent courts of Djibouti.
 
 A challenge does not suspend a measure taken to protect the security or stability of .dj.

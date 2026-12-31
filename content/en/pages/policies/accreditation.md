@@ -1,7 +1,7 @@
 ---
 title: "Accreditation policy"
 description: "Criteria, procedure and obligations for accredited .dj registrars."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 3
 placeholder: true
 ---
@@ -31,7 +31,7 @@ The applicant shows that it:
 
 1. The applicant fills in the [accreditation application form](/downloads/Accreditation-application-form-dj_EN.pdf) and attaches: an extract from the trade register, the identity and powers of its legal representative, a tax compliance certificate, a description of its technical and security measures, and its terms and conditions.
 2. Reviewing the application is **free of charge**. If the file is incomplete, the applicant has 15 days to complete it.
-3. The registry decides **within 15 working days** of receiving the complete file. Any refusal is reasoned and can be challenged.
+3. The registry decides **within 30 working days** of receiving the complete file. Any refusal is reasoned and can be challenged.
 4. Access to the system is opened once the [registry–registrar agreement](/downloads/Registry-registrar-agreement-dj_EN.pdf) is signed and the prepaid account is funded.
 
 ## Effects of accreditation

@@ -1,12 +1,12 @@
 ---
 title: "Politique de lutte contre les abus"
 description: "Ce qui constitue un abus, comment le signaler et comment le registre le traite."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 5
 placeholder: true
 ---
 
-Cette page résume les articles 26, 32 et 34 de la [Politique du registre .dj](/downloads/Politique-registre-dj_FR.pdf) (projet de travail, version 0.1). En cas de différence, le document complet fait foi.
+Cette page résume les articles 26, 31 et 33 de la [Politique du registre .dj](/downloads/Politique-registre-dj_FR.pdf) (projet de travail, version 0.1). En cas de différence, le document complet fait foi.
 
 ## Ce qui constitue un abus
 

@@ -46,7 +46,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 lg:grid-cols-[1.5fr_0.8fr] lg:gap-16">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.18em] text-secondary-700">{t.director.label}</p>
-            <h2 id="director-title" className="mt-3 text-3xl font-extrabold tracking-tight text-primary-900 sm:text-4xl">
+            <h2 id="director-title" className="mt-3 text-2xl font-extrabold tracking-tight text-primary-900 sm:text-4xl">
               {t.director.title}
             </h2>
             <div aria-hidden="true" className="mt-5 h-1 w-20 rounded-full bg-secondary-500" />

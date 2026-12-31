@@ -1,12 +1,12 @@
 ---
 title: "Résolution des litiges"
 description: "Contester un nom de domaine ou une décision du registre."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 6
 placeholder: true
 ---
 
-Cette page résume les articles 26, 33 et 34 de la [Politique du registre .dj](/downloads/Politique-registre-dj_FR.pdf) (projet de travail, version 0.1). En cas de différence, le document complet fait foi.
+Cette page résume les articles 26, 32 et 33 de la [Politique du registre .dj](/downloads/Politique-registre-dj_FR.pdf) (projet de travail, version 0.1). En cas de différence, le document complet fait foi.
 
 ## Litige entre un titulaire et un tiers
 
@@ -32,6 +32,6 @@ Un titulaire, un candidat à l'accréditation ou un bureau d'enregistrement peut
 | Contestation écrite, à compter de la notification de la décision | 15 jours calendaires |
 | Réexamen par une personne n'ayant pas participé à la décision initiale, réponse motivée | 15 jours ouvrables |
 
-Si le désaccord persiste, l'intéressé peut saisir l'Autorité de régulation multisectorielle de Djibouti (ARMD, à confirmer) ou les juridictions compétentes de Djibouti.
+Si le désaccord persiste, l'intéressé peut saisir la Direction juridique de Djibouti Telecom ou les juridictions compétentes de Djibouti.
 
 Une contestation ne suspend pas une mesure prise pour protéger la sécurité ou la stabilité du .dj.

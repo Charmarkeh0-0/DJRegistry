@@ -22,7 +22,7 @@ export function NewsCard({
       {/* PLACEHOLDER: article photo, to be added as an `image` field in the news frontmatter. */}
       <div
         aria-hidden="true"
-        className="flex w-24 shrink-0 items-center justify-center rounded-xl bg-linear-to-br from-primary-50 to-primary-600/30 text-primary-700 sm:w-28"
+        className="flex w-20 shrink-0 items-center justify-center rounded-xl bg-linear-to-br from-primary-50 to-primary-600/30 text-primary-700 sm:w-28"
       >
         <ImageIcon width={28} height={28} />
       </div>

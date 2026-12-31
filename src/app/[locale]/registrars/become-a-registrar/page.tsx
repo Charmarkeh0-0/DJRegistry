@@ -297,7 +297,7 @@ export default async function BecomeRegistrarPage({
                 <span className="size-2 rounded-full bg-emerald-300" />
                 {t.eyebrow}
               </span>
-              <h1 className="mt-6 max-w-4xl text-4xl font-black leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+              <h1 className="mt-6 max-w-4xl text-3xl font-black leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
                 {page.title}
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-blue-100 sm:text-xl">
@@ -314,7 +314,7 @@ export default async function BecomeRegistrarPage({
               </div>
             </div>
             <div className="relative">
-              <div className="rounded-[2rem] border border-white/15 bg-white/[0.08] p-6 shadow-2xl backdrop-blur-md sm:p-8">
+              <div className="rounded-[2rem] border border-white/15 bg-white/[0.08] p-5 shadow-2xl backdrop-blur-md sm:p-8">
                 <div className="flex items-center justify-between gap-4">
                   <span className="text-xs font-bold uppercase tracking-[.18em] text-emerald-200">{t.heroCard}</span>
                   <span className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/80">.dj</span>
@@ -356,11 +356,25 @@ export default async function BecomeRegistrarPage({
           <p className="mt-4 rounded-xl border-l-4 border-amber-400 bg-amber-50 px-4 py-3 text-sm leading-7 text-amber-950">{t.introNote}</p>
         </section>
 
-        <div className="grid items-start gap-8 lg:grid-cols-[260px_minmax(0,1fr)]">
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[260px_minmax(0,1fr)]">
           <aside className="space-y-5 lg:sticky lg:top-24">
             <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
-              <h2 className="text-sm font-extrabold uppercase tracking-[.12em] text-[#062653]">{t.navTitle}</h2>
-              <nav className="mt-4 space-y-1">
+              <h2 className="hidden text-sm font-extrabold uppercase tracking-[.12em] text-[#062653] lg:block">{t.navTitle}</h2>
+              {/* Collapsible on phones to keep the page short; always visible on large screens. */}
+              <details className="lg:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-2 text-sm font-extrabold uppercase tracking-[.12em] text-[#062653] [&::-webkit-details-marker]:hidden">
+                  {t.navTitle}
+                  <span aria-hidden="true" className="text-base">▾</span>
+                </summary>
+                <nav className="mt-4 space-y-1">
+                  {t.nav.map(([id, label]) => (
+                    <a key={id} href={`#${id}`} className="group flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-[#EDF5FF] hover:text-[#07529A]">
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#009B4D] transition group-hover:scale-150" />{label}
+                    </a>
+                  ))}
+                </nav>
+              </details>
+              <nav className="mt-4 hidden space-y-1 lg:block">
                 {t.nav.map(([id, label]) => (
                   <a key={id} href={`#${id}`} className="group flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-[#EDF5FF] hover:text-[#07529A]">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#009B4D] transition group-hover:scale-150" />{label}

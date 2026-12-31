@@ -69,6 +69,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             alt={`Djibouti Telecom — ${dict.site.name} — ${dict.nav.home}`}
             width={60}
             height={60}
+            className="h-10 w-10 sm:h-[60px] sm:w-[60px]"
           />
         </Link>
 

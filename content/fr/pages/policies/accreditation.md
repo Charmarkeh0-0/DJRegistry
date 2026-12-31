@@ -1,7 +1,7 @@
 ---
 title: "Politique d'accréditation"
 description: "Conditions, procédure et obligations des bureaux d'enregistrement accrédités .dj."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 3
 placeholder: true
 ---
@@ -31,7 +31,7 @@ Le candidat démontre qu'il :
 
 1. Le candidat remplit le [formulaire de demande d'accréditation](/downloads/Formulaire-accreditation-dj_FR.pdf) et joint : un extrait du registre du commerce, l'identité et les pouvoirs du représentant légal, une attestation de régularité fiscale, une description de ses moyens techniques et de sécurité, et ses conditions générales.
 2. L'examen de la demande est **gratuit**. Si le dossier est incomplet, le candidat dispose de 15 jours pour le compléter.
-3. Le registre se prononce **sous 15 jours ouvrables** après réception du dossier complet. Tout refus est motivé et peut être contesté.
+3. Le registre se prononce **sous 30 jours ouvrables** après réception du dossier complet. Tout refus est motivé et peut être contesté.
 4. Les accès au système sont ouverts après la signature du [contrat registre–bureau d'enregistrement](/downloads/Contrat-registre-bureau-enregistrement-dj_FR.pdf) et l'approvisionnement du compte prépayé.
 
 ## Effets de l'accréditation

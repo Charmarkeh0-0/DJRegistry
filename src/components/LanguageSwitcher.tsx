@@ -26,7 +26,7 @@ export function LanguageSwitcher({
       <div className="flex rounded-full bg-primary-50 p-0.5 ring-1 ring-line">
         {locales.map((target) => {
           const label = target.toUpperCase();
-          const base = "rounded-full px-3 py-1 text-sm font-semibold";
+          const base = "rounded-full px-2.5 py-1.5 text-sm font-semibold sm:px-3 sm:py-1";
 
           if (target === locale) {
             return (

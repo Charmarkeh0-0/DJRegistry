@@ -31,7 +31,7 @@ Thumbs.db
 next-env.d.ts
 
 # Contracts and legal documents: kept locally, never committed
-docs/legal/**/*.pdf
+docs/legal/
 
 # Editor/manual backup files
 *.backup

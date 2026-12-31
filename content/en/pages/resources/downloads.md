@@ -1,7 +1,7 @@
 ---
 title: "Downloads"
 description: "The .dj registry's reference documents: policy, accreditation agreement and application form."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 2
 placeholder: true
 ---
@@ -14,7 +14,7 @@ Here are the three reference documents of the .dj registry, in French and Englis
 <h2>.dj Registry Policy</h2>
 <p>The reference text for .dj: who may register a name, naming rules, reserved names, the life cycle of a name, registrar accreditation, anti-abuse measures and dispute resolution. The <a href="/en/resources#documents">Policies</a> pages give a summary.</p>
 <p class="doc-card-meta">Version 0.1 · 27/12/2026 · EN 20 pages · FR 21 pages</p>
-<p class="doc-card-actions"><a class="doc-btn" href="/downloads/Registry-policy-dj_EN.pdf">English (PDF, 99 KB)</a> <a class="doc-btn doc-btn-alt" href="/downloads/Politique-registre-dj_FR.pdf" hreflang="fr">Français (PDF, 103 KB)</a></p>
+<p class="doc-card-actions"><a class="doc-btn" href="/downloads/Registry-policy-dj_EN.pdf">English (PDF, 97 KB)</a> <a class="doc-btn doc-btn-alt" href="/downloads/Politique-registre-dj_FR.pdf" hreflang="fr">Français (PDF, 101 KB)</a></p>
 </article>
 <article class="doc-card">
 <p class="doc-card-tag">Registrars</p>

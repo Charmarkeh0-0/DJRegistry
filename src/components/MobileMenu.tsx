@@ -26,7 +26,7 @@ export function MobileMenu({ label, items }: { label: string; items: NavItem[] }
       </summary>
       <nav
         aria-label={label}
-        className="absolute right-0 z-30 mt-2 max-h-[75vh] w-72 overflow-y-auto rounded-lg border border-line bg-white p-2 shadow-lg"
+        className="absolute right-0 z-30 mt-2 max-h-[75vh] w-[min(18rem,calc(100vw-2rem))] overflow-y-auto rounded-lg border border-line bg-white p-2 shadow-lg"
       >
         <ul>
           {items.map((item) => (

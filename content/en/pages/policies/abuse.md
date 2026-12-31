@@ -1,12 +1,12 @@
 ---
 title: "Anti-abuse policy"
 description: "What counts as abuse, how to report it and how the registry handles it."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 5
 placeholder: true
 ---
 
-This page summarises Articles 26, 32 and 34 of the [.dj Registry Policy](/downloads/Registry-policy-dj_EN.pdf) (working draft, version 0.1). If there is any difference, the full document prevails.
+This page summarises Articles 26, 31 and 33 of the [.dj Registry Policy](/downloads/Registry-policy-dj_EN.pdf) (working draft, version 0.1). If there is any difference, the full document prevails.
 
 ## What counts as abuse
 

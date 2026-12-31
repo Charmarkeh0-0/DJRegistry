@@ -124,7 +124,7 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
       {/* Contact us + How can we help? */}
       <section className="mx-auto max-w-6xl px-4 py-12">
         <div className="max-w-3xl">
-          <h2 className="text-3xl font-bold text-primary-900">{t.introTitle}</h2>
+          <h2 className="text-2xl font-bold text-primary-900 sm:text-3xl">{t.introTitle}</h2>
           <div aria-hidden="true" className="mt-3 h-1 w-14 rounded-full bg-secondary-500" />
           <p className="mt-4 text-lg text-ink">{t.intro}</p>
         </div>

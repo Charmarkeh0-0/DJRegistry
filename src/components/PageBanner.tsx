@@ -58,8 +58,8 @@ export function PageBanner({
       />
 
       <div className={`mx-auto max-w-6xl px-4 pt-10 sm:pt-14 ${extraBottom ? "pb-20 sm:pb-24" : "pb-10 sm:pb-14"}`}>
-        <h1 className="text-4xl font-extrabold tracking-tight text-primary-900 sm:text-6xl">{title}</h1>
-        {subtitle && <p className="mt-3 max-w-xl text-lg font-medium text-primary-900 sm:text-2xl">{subtitle}</p>}
+        <h1 className="text-3xl font-extrabold tracking-tight text-primary-900 sm:text-5xl lg:text-6xl">{title}</h1>
+        {subtitle && <p className="mt-3 max-w-xl text-base font-medium text-primary-900 sm:text-2xl">{subtitle}</p>}
         <div aria-hidden="true" className="mt-5 h-1 w-16 rounded-full bg-secondary-500" />
         {children}
       </div>

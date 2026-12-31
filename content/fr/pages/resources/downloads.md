@@ -1,7 +1,7 @@
 ---
 title: "Téléchargements"
 description: "Les documents de référence du registre .dj : politique, contrat d'accréditation et formulaire de demande."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 2
 placeholder: true
 ---
@@ -14,7 +14,7 @@ Retrouvez ici les trois documents de référence du registre .dj, en français e
 <h2>Politique du registre .dj</h2>
 <p>Le texte de référence du .dj : qui peut enregistrer un nom, règles de nommage, noms réservés, cycle de vie d'un nom, accréditation des bureaux d'enregistrement, lutte contre les abus et règlement des litiges. Les pages <a href="/fr/resources#documents">Politiques</a> en présentent un résumé.</p>
 <p class="doc-card-meta">Version 0.1 · 27/12/2026 · FR 21 pages · EN 20 pages</p>
-<p class="doc-card-actions"><a class="doc-btn" href="/downloads/Politique-registre-dj_FR.pdf">Français (PDF, 103 Ko)</a> <a class="doc-btn doc-btn-alt" href="/downloads/Registry-policy-dj_EN.pdf" hreflang="en">English (PDF, 99 Ko)</a></p>
+<p class="doc-card-actions"><a class="doc-btn" href="/downloads/Politique-registre-dj_FR.pdf">Français (PDF, 101 Ko)</a> <a class="doc-btn doc-btn-alt" href="/downloads/Registry-policy-dj_EN.pdf" hreflang="en">English (PDF, 97 Ko)</a></p>
 </article>
 <article class="doc-card">
 <p class="doc-card-tag">Bureaux d'enregistrement</p>

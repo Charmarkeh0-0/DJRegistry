@@ -1,12 +1,12 @@
 ---
 title: "Utilisation acceptable"
 description: "Les engagements de toute personne qui enregistre ou utilise un nom en .dj."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 4
 placeholder: true
 ---
 
-Cette page rassemble les règles d'usage prévues par la [Politique du registre .dj](/downloads/Politique-registre-dj_FR.pdf) (articles 15, 17, 19, 21, 31 et 32) et par l'annexe 3 du [contrat registre–bureau d'enregistrement](/downloads/Contrat-registre-bureau-enregistrement-dj_FR.pdf) (projets de travail, version 0.1). En cas de différence, ces documents font foi.
+Cette page rassemble les règles d'usage prévues par la [Politique du registre .dj](/downloads/Politique-registre-dj_FR.pdf) (articles 15, 17, 19, 21, 30 et 31) et par l'annexe 3 du [contrat registre–bureau d'enregistrement](/downloads/Contrat-registre-bureau-enregistrement-dj_FR.pdf) (projets de travail, version 0.1). En cas de différence, ces documents font foi.
 
 ## Vos engagements en tant que titulaire
 

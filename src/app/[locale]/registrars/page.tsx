@@ -49,7 +49,7 @@ export default async function RegistrarsPage({
                 {isFrench ? "Réseau officiel NIC .dj" : "NIC .dj official network"}
               </p>
 
-              <h2 className="mt-3 max-w-3xl text-3xl font-extrabold tracking-tight text-primary-900 sm:text-4xl">
+              <h2 className="mt-3 max-w-3xl text-2xl font-extrabold tracking-tight text-primary-900 sm:text-4xl">
                 {isFrench
                   ? "Trouvez votre bureau d'enregistrement .dj"
                   : "Find your .dj domain registrar"}
@@ -74,7 +74,7 @@ export default async function RegistrarsPage({
               </Link>
             </div>
 
-            <div className="rounded-3xl bg-[#062653] p-7 text-white shadow-xl">
+            <div className="rounded-3xl bg-[#062653] p-6 text-white shadow-xl sm:p-7">
               <div className="flex size-14 items-center justify-center rounded-2xl bg-white/10">
                 <GlobeIcon width={30} height={30} />
               </div>
@@ -151,7 +151,7 @@ export default async function RegistrarsPage({
             aria-labelledby="portal-title"
             className="mt-12 grid overflow-hidden rounded-3xl bg-[#062653] text-white shadow-lg md:grid-cols-[3fr_2fr]"
           >
-            <div className="flex gap-5 p-7 sm:p-9">
+            <div className="flex flex-col gap-4 p-6 min-[480px]:flex-row sm:p-9">
               <span
                 aria-hidden="true"
                 className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-white/10"
@@ -188,7 +188,7 @@ export default async function RegistrarsPage({
               </div>
             </div>
 
-            <div className="border-t border-white/15 bg-[#0B3673] p-7 sm:p-9 md:border-l md:border-t-0">
+            <div className="border-t border-white/15 bg-[#0B3673] p-6 sm:p-9 md:border-l md:border-t-0">
               <h3 className="text-sm font-bold uppercase tracking-wider text-sky-200">
                 {t.portalLinksTitle}
               </h3>
@@ -257,7 +257,7 @@ export default async function RegistrarsPage({
               <p className="text-sm font-bold uppercase tracking-[0.18em] text-emerald-700">
                 {isFrench ? "Un réseau de partenaires" : "A partner network"}
               </p>
-              <h2 className="mt-2 text-3xl font-extrabold text-primary-900">
+              <h2 className="mt-2 text-2xl font-extrabold text-primary-900 sm:text-3xl">
                 {isFrench
                   ? "Pourquoi choisir un registrar accrédité ?"
                   : "Why choose an accredited registrar?"}

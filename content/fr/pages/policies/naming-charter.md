@@ -1,7 +1,7 @@
 ---
 title: "Charte de nommage"
 description: "Qui peut enregistrer un nom en .dj et quelles règles le nom doit respecter."
-updated: 2026-12-27
+updated: 2026-12-31
 order: 1
 placeholder: true
 ---
@@ -21,7 +21,7 @@ La charte s'applique aux noms enregistrés directement sous l'extension, sous la
 
 ## Qui peut enregistrer un nom
 
-Toute personne physique ou morale ayant la capacité juridique peut enregistrer un nom en .dj, **sans condition de nationalité ni de résidence**. L'enregistrement passe par un [bureau d'enregistrement accrédité](/fr/registrars) ou par la plateforme de Djibouti Telecom.
+Toute personne physique ou morale ayant la capacité juridique peut enregistrer un nom en .dj, **sans condition de nationalité ni de résidence**. L'enregistrement passe par un [bureau d'enregistrement accrédité](/fr/registrars).
 
 ## Règles de nommage
 

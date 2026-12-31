@@ -38,26 +38,31 @@ export function DomainSearchForm({
       <Form
         action={`/${locale}/search`}
         role="search"
-        className="flex w-full items-center rounded-full bg-white p-1.5 shadow-lg ring-1 ring-line focus-within:ring-2 focus-within:ring-primary-600"
+        className="flex w-full flex-wrap items-center gap-2 rounded-2xl bg-white p-2 shadow-lg ring-1 ring-line focus-within:ring-2 focus-within:ring-primary-600 sm:flex-nowrap sm:gap-0 sm:rounded-full sm:p-1.5"
       >
-        <SearchIcon className="ml-3 shrink-0 text-muted" />
-        <label htmlFor="domain-query" className="sr-only">
-          {dict.search.inputLabel}
-        </label>
-        <input
-          id="domain-query"
-          name="q"
-          type="text"
-          defaultValue={defaultQuery}
-          placeholder={display(dict.home.searchPlaceholder)}
-          autoComplete="off"
-          autoCapitalize="none"
-          spellCheck={false}
-          // The whole bar shows the focus ring (focus-within), so the input's own outline is removed.
-          className="min-w-0 flex-1 bg-transparent px-3 py-2.5 text-base text-ink placeholder:text-muted focus-visible:outline-none sm:text-lg"
-        />
+        <div className="flex min-w-0 flex-1 basis-full items-center sm:basis-0">
+          <SearchIcon className="ml-2 shrink-0 text-muted sm:ml-3" />
+          <label htmlFor="domain-query" className="sr-only">
+            {dict.search.inputLabel}
+          </label>
+          <input
+            id="domain-query"
+            name="q"
+            type="text"
+            defaultValue={defaultQuery}
+            placeholder={display(dict.home.searchPlaceholder)}
+            autoComplete="off"
+            autoCapitalize="none"
+            spellCheck={false}
+            // The whole bar shows the focus ring (focus-within), so the input's own outline is removed.
+            className="min-w-0 flex-1 bg-transparent px-3 py-2.5 text-base text-ink placeholder:text-muted focus-visible:outline-none sm:text-lg"
+          />
+        </div>
         {singleZone ? (
-          <span aria-hidden="true" className="border-l border-line px-3 py-2.5 font-semibold text-ink sm:text-lg">
+          <span
+            aria-hidden="true"
+            className="px-2 py-1.5 font-semibold text-ink sm:border-l sm:border-line sm:px-3 sm:py-2.5 sm:text-lg"
+          >
             {display(`.${zones[0]}`)}
           </span>
         ) : (
@@ -69,7 +74,7 @@ export function DomainSearchForm({
               id="domain-zone"
               name="zone"
               defaultValue={zone}
-              className="border-l border-line bg-transparent px-2 py-2.5 font-semibold text-ink focus-visible:outline-none sm:px-3 sm:text-lg"
+              className="min-w-0 rounded-lg border border-line bg-transparent px-2 py-2 font-semibold text-ink focus-visible:outline-none sm:rounded-none sm:border-0 sm:border-l sm:border-line sm:px-3 sm:py-2.5 sm:text-lg"
             >
               {zoneOptions}
             </select>
@@ -77,7 +82,7 @@ export function DomainSearchForm({
         )}
         <button
           type="submit"
-          className="rounded-full bg-primary-700 px-5 py-2.5 font-semibold text-white hover:bg-primary-900 sm:px-8 sm:text-lg"
+          className="flex-1 rounded-full bg-primary-700 px-5 py-2.5 font-semibold text-white hover:bg-primary-900 sm:flex-none sm:px-8 sm:text-lg"
         >
           {dict.home.searchButton}
         </button>
